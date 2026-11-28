@@ -11054,6 +11054,748 @@
       ],
       "type_checked": true,
       "importance_raw": 2
+    },
+    {
+      "id": "c20261029-0323",
+      "headline": "톈마, 샤먼 6세대 플렉시블 OLED 라인 50% 증설",
+      "summary": [
+        "톈마가 샤먼 TM18 6세대 플렉시블 AMOLED 라인의 생산능력을 확대하기로 했다.",
+        "월 기판 투입량을 48,000장으로 늘리며 기존 대비 50% 증가하는 규모다.",
+        "중국 패널업체의 중소형 OLED 공급 능력이 커져 시장 경쟁 구도에 영향을 줄 전망이다."
+      ],
+      "category": "디스플레이",
+      "tags": [
+        "6세대 플렉시블 OLED",
+        "AMOLED",
+        "증설",
+        "톈마",
+        "샤먼"
+      ],
+      "companies": [
+        "톈마"
+      ],
+      "event_type": "설비 투자",
+      "confirmed": false,
+      "parties": [
+        "톈마"
+      ],
+      "importance": 2,
+      "importance_reason": "설비 투자 3점, 미확정 -1 → 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-10-29T13:29:19Z",
+      "updated_at": "2026-10-29T13:29:19Z",
+      "articles": [
+        {
+          "key": "399dfaf532522166",
+          "title": "Tianma to expand its TM18 6-Gen flexible AMOLED line in Xiamen by 50%, to 48,000 monthly substrates",
+          "url": "https://www.oled-info.com/tianma-expand-its-tm18-6-gen-flexible-amoled-line-xiamen-50-48000-monthly",
+          "source": "OLED-info",
+          "lang": "en",
+          "published_at": "2026-10-29T13:29:19Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261029-0309",
+      "headline": "고려아연, 글로벌 반도체 기업과 협력 논의",
+      "summary": [
+        "고려아연이 마이크론, 인텔과 '반도체 황산' 공급 방안을 논의했다.",
+        "논의는 10월 13일부터 15일까지 미국에서 열린 '세미콘 웨스트 2026'에서 진행됐다.",
+        "이번 협력은 고려아연의 미국 반도체 황산 시장 진출을 의미한다."
+      ],
+      "category": "장비/소재/부품",
+      "tags": [
+        "반도체 황산",
+        "고려아연",
+        "마이크론",
+        "인텔",
+        "세미콘 웨스트"
+      ],
+      "companies": [
+        "고려아연",
+        "마이크론",
+        "인텔"
+      ],
+      "event_type": "수주·공급",
+      "confirmed": true,
+      "parties": [
+        "고려아연",
+        "마이크론",
+        "인텔"
+      ],
+      "importance": 3,
+      "importance_reason": "수주·공급 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-10-29T06:31:11Z",
+      "updated_at": "2026-10-29T10:49:05Z",
+      "articles": [
+        {
+          "key": "e24b691f74685a2e",
+          "title": "고려아연, 미국 반도체 황산 시장 공략…마이크론·인텔 면담",
+          "url": "https://www.yna.co.kr/view/AKR20261029150600003",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-10-29T06:31:11Z"
+        },
+        {
+          "key": "45f19fd7d3461ace",
+          "title": "고려아연, 마이크론·인텔 등과 ‘반도체황산’ 협력 논의",
+          "url": "https://www.dt.co.kr/article/12092218",
+          "source": "디지털타임스",
+          "lang": "ko",
+          "published_at": "2026-10-29T10:49:05Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
+    },
+    {
+      "id": "c20261029-0288",
+      "headline": "삼성전자, 3분기 영업이익 107.4조원 달성",
+      "summary": [
+        "삼성전자는 2026년 3분기 매출 195.3조원, 영업이익 107.4조원을 기록했다.",
+        "전년 대비 매출은 14%, 영업이익은 20% 증가하며, 글로벌 기업 중 최초로 분기 영업이익 100조원을 넘겼다.",
+        "AI 반도체 수요 증가로 메모리 부문이 실적을 견인했으며, 내년에도 AI 투자가 예정되어 있다."
+      ],
+      "category": "실적/투자/시장",
+      "tags": [
+        "삼성전자",
+        "영업이익",
+        "AI반도체",
+        "메모리",
+        "3분기 실적"
+      ],
+      "companies": [
+        "삼성전자"
+      ],
+      "event_type": "실적",
+      "confirmed": true,
+      "parties": [
+        "삼성전자"
+      ],
+      "importance": 5,
+      "importance_reason": "실적 3점, 관심 기업(삼성전자) +1, 매체 9곳 보도 +1 → 5점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "both",
+      "first_seen": "2026-10-29T00:52:26Z",
+      "updated_at": "2026-10-29T10:11:56Z",
+      "articles": [
+        {
+          "key": "2dc6228cf001b730",
+          "title": "[1보] 삼성전자 3분기 영업익 107.4조…작년 대비 783%↑",
+          "url": "https://www.yna.co.kr/view/AKR20261029064800527",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-10-29T00:52:26Z"
+        },
+        {
+          "key": "3a78c01d2b78954e",
+          "title": "[속보] 삼성전자, 3분기 영업익 107조4405억원…사상 첫 분기 100조원 돌파",
+          "url": "https://www.inews24.com/view/2020189",
+          "source": "아이뉴스24",
+          "lang": "ko",
+          "published_at": "2026-10-29T00:53:09Z"
+        },
+        {
+          "key": "22886bbc99bcb3a7",
+          "title": "[속보]삼성전자, 3분기 매출 195조·영업익 107조원",
+          "url": "https://www.dt.co.kr/article/12091990",
+          "source": "디지털타임스",
+          "lang": "ko",
+          "published_at": "2026-10-29T00:53:41Z"
+        },
+        {
+          "key": "b226887c519d6334",
+          "title": "[속보] 삼성전자 3분기 반도체 부문 영업익 106.5조",
+          "url": "https://www.yna.co.kr/view/AKR20261029065800003",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-10-29T00:53:53Z"
+        },
+        {
+          "key": "42767742063dab98",
+          "title": "[1보] 삼성전자, 3분기 영업익 107.4조원...반도체만 106.5조원",
+          "url": "https://zdnet.co.kr/view/?no=20261029095456",
+          "source": "ZDNet Korea",
+          "lang": "ko",
+          "published_at": "2026-10-29T00:54:56Z"
+        },
+        {
+          "key": "6d71515d7c4a0748",
+          "title": "[속보]삼성전자, 3분기 주당 4601원 배당…총 30조원",
+          "url": "https://www.dt.co.kr/article/12091991",
+          "source": "디지털타임스",
+          "lang": "ko",
+          "published_at": "2026-10-29T00:55:43Z"
+        },
+        {
+          "key": "6fccf4ffd042d30a",
+          "title": "[속보] 삼성전자, 3분기 현금배당 30조원…주당 4601원",
+          "url": "https://www.inews24.com/view/2020202",
+          "source": "아이뉴스24",
+          "lang": "ko",
+          "published_at": "2026-10-29T00:55:44Z"
+        },
+        {
+          "key": "b1d183ba6f27c729",
+          "title": "[속보] 삼성전자, 주당 4천601원 현금배당…3분기 30조원",
+          "url": "https://www.yna.co.kr/view/AKR20261029067300003",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-10-29T00:58:01Z"
+        },
+        {
+          "key": "a1c51947090df96f",
+          "title": "삼성전자, 3분기 주당 4천601원 현금배당…총 30조원 규모",
+          "url": "https://www.yna.co.kr/view/AKR20261029068900003",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-10-29T00:59:54Z"
+        },
+        {
+          "key": "38237397ebbb6694",
+          "title": "삼성전자 분기 영업익 107조 시대…'75조' 주주환원 향방은",
+          "url": "https://www.etnews.com/20261029000105",
+          "source": "전자신문",
+          "lang": "ko",
+          "published_at": "2026-10-29T01:01:39Z"
+        },
+        {
+          "key": "ed534bcee754b303",
+          "title": "[2보] 삼성전자 3분기 반도체 영업익 106.5조…완제품은 8천억 적자",
+          "url": "https://www.yna.co.kr/view/AKR20261029064851527",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-10-29T01:01:42Z"
+        },
+        {
+          "key": "418379c4397826c5",
+          "title": "[속보]삼성전자, 반도체 영업이익 106.5조원…영업이익률 72.4%",
+          "url": "https://www.dt.co.kr/article/12091992",
+          "source": "디지털타임스",
+          "lang": "ko",
+          "published_at": "2026-10-29T01:04:06Z"
+        },
+        {
+          "key": "0a4a65a927993a6a",
+          "title": "Samsung Electronics approves W30tr dividend on record Q3 profit",
+          "url": "https://www.koreaherald.com/article/10918617",
+          "source": "Korea Herald",
+          "lang": "en",
+          "published_at": "2026-10-29T01:07:13Z"
+        },
+        {
+          "key": "d1465e553068eb05",
+          "title": "[속보] 삼성전자 주주환원 잔여재원 55조∼75조…\"자사주 상당규모소각\"",
+          "url": "https://www.yna.co.kr/view/AKR20261029077700003",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-10-29T01:23:34Z"
+        },
+        {
+          "key": "ae21ef86a0a5f844",
+          "title": "삼성전자 “올해 시설투자 규모 84.4조원”…전년比 67.8% ↑",
+          "url": "https://www.etnews.com/20261029000152",
+          "source": "전자신문",
+          "lang": "ko",
+          "published_at": "2026-10-29T01:27:31Z"
+        },
+        {
+          "key": "e33cdb1a3835bd92",
+          "title": "삼성전자, 잔여 주주환원 “우선주 중심 자사주 소각”…금산법 부담 던다",
+          "url": "https://www.etnews.com/20261029000153",
+          "source": "전자신문",
+          "lang": "ko",
+          "published_at": "2026-10-29T01:29:56Z"
+        },
+        {
+          "key": "48d9a3d471f0c856",
+          "title": "삼성전자, 2026년 3분기 매출 195.3조원, 영업이익 107.4조원 기",
+          "url": "https://www.kipost.net/news/articleView.html?idxno=342801",
+          "source": "KIPOST",
+          "lang": "ko",
+          "published_at": "2026-10-29T01:30:00Z"
+        },
+        {
+          "key": "fed9ec08b4925a51",
+          "title": "삼성전자 \"올해 최대 75조원 추가 주주환원…자사주 매입·소각\"",
+          "url": "https://www.yna.co.kr/view/AKR20261029080700003",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-10-29T01:31:27Z"
+        },
+        {
+          "key": "12d7942d71a42508",
+          "title": "삼성전자 3분기 반도체 영업익만 106조…\"4분기도 실적 성장\"(종합)",
+          "url": "https://www.yna.co.kr/view/AKR20261029064852527",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-10-29T01:33:57Z"
+        },
+        {
+          "key": "97931ed007917ab9",
+          "title": "삼전닉스, 반도체 호황 타고 번 돈 210조 주주에 돌려준다",
+          "url": "https://www.yna.co.kr/view/AKR20261028195100003",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-10-29T01:34:39Z"
+        },
+        {
+          "key": "ef527df7c14a0993",
+          "title": "삼성전자, 3분기 영업이익 107조원…내년까지 성장 이어간다",
+          "url": "https://www.epnc.co.kr/news/articleView.html?idxno=408946",
+          "source": "테크월드뉴스",
+          "lang": "ko",
+          "published_at": "2026-10-29T01:36:06Z"
+        },
+        {
+          "key": "995b71031016f5bb",
+          "title": "삼성전자, 반도체서 106조5000억 수익 냈지만, 완제품 8000억 적자",
+          "url": "https://www.thelec.kr/news/articleView.html?idxno=64510",
+          "source": "디일렉",
+          "lang": "ko",
+          "published_at": "2026-10-29T02:00:50Z"
+        },
+        {
+          "key": "8598f4be644d938e",
+          "title": "Samsung Electronics posts record profit in Q3 on AI chip supercycle",
+          "url": "https://www.koreaherald.com/article/10918815",
+          "source": "Korea Herald",
+          "lang": "en",
+          "published_at": "2026-10-29T02:08:10Z"
+        },
+        {
+          "key": "deba57831124c80c",
+          "title": "삼성전자 3분기 반도체 영업익 106조…\"내년도 기록적 AI투자\"(종합2보)",
+          "url": "https://www.yna.co.kr/view/AKR20261029064853527",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-10-29T02:39:08Z"
+        },
+        {
+          "key": "0f8b303870f242e0",
+          "title": "삼성전자 2026년 3분기 실적발표 컨퍼런스콜 전문",
+          "url": "https://www.thelec.kr/news/articleView.html?idxno=64531",
+          "source": "디일렉",
+          "lang": "ko",
+          "published_at": "2026-10-29T04:27:45Z"
+        },
+        {
+          "key": "862b4a97c566e355",
+          "title": "삼전 주주환원 실망감에 발목 잡힌 코스피…5930선 ‘후퇴’",
+          "url": "https://www.dt.co.kr/article/12092124",
+          "source": "디지털타임스",
+          "lang": "ko",
+          "published_at": "2026-10-29T06:52:47Z"
+        },
+        {
+          "key": "37def85600297384",
+          "title": "역대급 실적·주주환원에도 기대 못미쳤나…삼전 4%대↓(종합2보)",
+          "url": "https://www.yna.co.kr/view/AKR20261029046852008",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-10-29T06:55:20Z"
+        },
+        {
+          "key": "08cd04c6f94e10f4",
+          "title": "Seoul shares down 1.24% as Samsung disappoints on shareholder returns",
+          "url": "https://www.koreaherald.com/article/10919586",
+          "source": "Korea Herald",
+          "lang": "en",
+          "published_at": "2026-10-29T07:52:12Z"
+        },
+        {
+          "key": "5c29de8b4632666e",
+          "title": "삼전, 메모리로 영업익 100조… 폰·가전은 ‘여전히 적자’",
+          "url": "https://www.dt.co.kr/article/12092208",
+          "source": "디지털타임스",
+          "lang": "ko",
+          "published_at": "2026-10-29T09:51:33Z"
+        },
+        {
+          "key": "caa21fb44e223e7a",
+          "title": "[기획] ‘추가 주주환원’ 없었다… 엇갈린 삼전닉스 주가",
+          "url": "https://www.dt.co.kr/article/12092209",
+          "source": "디지털타임스",
+          "lang": "ko",
+          "published_at": "2026-10-29T09:52:26Z"
+        },
+        {
+          "key": "729eb7f5c6a29afb",
+          "title": "삼성전자 3분기 반도체 영업익 106조… 내년 AI 역대급 투자",
+          "url": "https://www.dt.co.kr/article/12092216",
+          "source": "디지털타임스",
+          "lang": "ko",
+          "published_at": "2026-10-29T10:11:56Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 5
+    },
+    {
+      "id": "c20261029-0321",
+      "headline": "국민성장펀드, 1조원 규모 반도체 투자 추진",
+      "summary": [
+        "금융당국이 국민성장펀드를 통해 1조원 규모의 투자를 발표했다.",
+        "주요 투자 분야는 태양광 발전 인프라와 반도체 전공정 설비 확대다.",
+        "이 사업은 국내 반도체 밸류체인 강화에 기여할 것으로 기대된다."
+      ],
+      "category": "정책/무역",
+      "tags": [
+        "국민성장펀드",
+        "반도체",
+        "태양광 발전",
+        "전공정",
+        "투자"
+      ],
+      "companies": [],
+      "event_type": "설비 투자",
+      "confirmed": true,
+      "parties": [],
+      "importance": 3,
+      "importance_reason": "설비 투자 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-10-29T09:48:30Z",
+      "updated_at": "2026-10-29T09:48:30Z",
+      "articles": [
+        {
+          "key": "d581e50da0196839",
+          "title": "국민성장펀드, 국내 최대 태양광 발전소·반도체 밸류체인 투자",
+          "url": "https://www.yna.co.kr/view/AKR20261029196900002",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-10-29T09:48:30Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
+    },
+    {
+      "id": "c20261029-0320",
+      "headline": "아테코, 메모리 후공정 장비로 코스닥 상장 도전",
+      "summary": [
+        "메모리 반도체 후공정 장비 업체 아테코가 코스닥 상장예비심사를 신청했다.",
+        "미래에셋증권과 IBK투자증권이 주관사를 맡아 상장 자금을 통해 제품군을 강화할 예정이다.",
+        "기술특례상장 제도를 활용하여 기술력을 인정받아 상장할 계획이다."
+      ],
+      "category": "장비/소재/부품",
+      "tags": [
+        "메모리 반도체",
+        "기술특례상장",
+        "테스트 핸들러",
+        "코스닥상장"
+      ],
+      "companies": [
+        "아테코",
+        "미래에셋증권",
+        "IBK투자증권"
+      ],
+      "event_type": "소송·특허",
+      "confirmed": true,
+      "parties": [
+        "아테코",
+        "미래에셋증권",
+        "IBK투자증권"
+      ],
+      "importance": 3,
+      "importance_reason": "소송·특허 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-10-29T09:41:47Z",
+      "updated_at": "2026-10-29T09:41:47Z",
+      "articles": [
+        {
+          "key": "c6ef1de5f9545e80",
+          "title": "'메모리 후공정 장비사' 아테코, 코스닥 기술상장 도전",
+          "url": "https://www.thelec.kr/news/articleView.html?idxno=64543",
+          "source": "디일렉",
+          "lang": "ko",
+          "published_at": "2026-10-29T09:41:47Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
+    },
+    {
+      "id": "c20261029-0319",
+      "headline": "이비덴, 1조2800억원 투자해 CPU 기판 확대",
+      "summary": [
+        "이비덴은 AI 서버용 CPU 패키지 기판 생산능력을 늘리기 위해 1조2800억원을 투자한다.",
+        "일본 기후현 가마 공장에서 생산능력을 확대하며, 2029회계연도부터 가동을 시작할 예정이다.",
+        "AI 수요 증가에 따라 CPU 기판의 시장이 커질 것으로 예상된다."
+      ],
+      "category": "장비/소재/부품",
+      "tags": [
+        "CPU 기판",
+        "AI 서버",
+        "반도체 패키지",
+        "투자",
+        "생산능력",
+        "이비덴"
+      ],
+      "companies": [
+        "이비덴"
+      ],
+      "event_type": "설비 투자",
+      "confirmed": true,
+      "parties": [
+        "이비덴"
+      ],
+      "importance": 3,
+      "importance_reason": "설비 투자 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-10-29T09:30:16Z",
+      "updated_at": "2026-10-29T09:30:16Z",
+      "articles": [
+        {
+          "key": "b112d8b19396946b",
+          "title": "이비덴, 1조3000억원 투입해 CPU 기판 생산능력 확충",
+          "url": "https://www.thelec.kr/news/articleView.html?idxno=64567",
+          "source": "디일렉",
+          "lang": "ko",
+          "published_at": "2026-10-29T09:30:16Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
+    },
+    {
+      "id": "c20261029-0318",
+      "headline": "한화세미텍, 반도체 장비 매출 115% 증가",
+      "summary": [
+        "한화세미텍은 2026년 3분기 반도체 장비 매출이 848억원으로 115.2% 급증했다고 발표했다.",
+        "이에 따라 전체 매출은 1698억원으로, 지난해 같은 기간 대비 56% 상승했다.",
+        "이번 성장은 SMT와 공작기계 부문의 성장에 기인하며, 영업흑자를 지속적으로 기록 중이다."
+      ],
+      "category": "장비/소재/부품",
+      "tags": [
+        "반도체 장비",
+        "SMT",
+        "매출 증가",
+        "공작기계",
+        "영업흑자"
+      ],
+      "companies": [
+        "한화세미텍"
+      ],
+      "event_type": "실적",
+      "confirmed": true,
+      "parties": [
+        "한화세미텍"
+      ],
+      "importance": 3,
+      "importance_reason": "실적 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-10-29T09:14:57Z",
+      "updated_at": "2026-10-29T09:14:57Z",
+      "articles": [
+        {
+          "key": "2d0e4ef207b60f22",
+          "title": "한화세미텍, 반도체 장비 매출 115% 폭풍 성장",
+          "url": "https://www.thelec.kr/news/articleView.html?idxno=64563",
+          "source": "디일렉",
+          "lang": "ko",
+          "published_at": "2026-10-29T09:14:57Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
+    },
+    {
+      "id": "c20261029-0317",
+      "headline": "AUO, 타이중 공장을 TSMC에 3,880억 대만달러에 판매",
+      "summary": [
+        "AUO가 타이중 공장을 TSMC에 3,880억 대만달러에 매각했다.",
+        "이 거래는 2026년 10월 29일 발표되었으며, Quanta와의 파트너십은 취소되었다.",
+        "이번 매각은 TSMC의 생산능력 확대 전략의 일환으로 분석된다."
+      ],
+      "category": "장비/소재/부품",
+      "tags": [
+        "TSMC",
+        "AUO",
+        "타이중 공장",
+        "공장 매각"
+      ],
+      "companies": [
+        "TSMC",
+        "AUO"
+      ],
+      "event_type": "인수합병",
+      "confirmed": true,
+      "parties": [
+        "AUO",
+        "TSMC"
+      ],
+      "importance": 2,
+      "importance_reason": "인수합병 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-10-29T09:06:35Z",
+      "updated_at": "2026-10-29T09:06:35Z",
+      "articles": [
+        {
+          "key": "a353d9ef16a41641",
+          "title": "AUO sells Taichung plant to TSMC for NT$38.8B, scraps Quanta deal",
+          "url": "https://www.digitimes.com/news/a20261029PD237/auo-tsmc-plant-infrastructure-development.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-10-29T09:06:35Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261029-0316",
+      "headline": "삼성전자, 가격 인상으로 역대 분기 실적 달성",
+      "summary": [
+        "삼성전자가 지난 분기에 가격 상승으로 역대 최고 실적을 기록했다.",
+        "2028년 이전까지 수요자들에게 부담이 계속될 것으로 예상된다.",
+        "이는 반도체 시장의 가격 변동성이 기업 실적에 큰 영향을 미친다는 것을 보여준다."
+      ],
+      "category": "실적/투자/시장",
+      "tags": [
+        "삼성전자",
+        "반도체",
+        "실적",
+        "가격 인상"
+      ],
+      "companies": [
+        "삼성전자"
+      ],
+      "event_type": "실적",
+      "confirmed": true,
+      "parties": [
+        "삼성전자"
+      ],
+      "importance": 4,
+      "importance_reason": "실적 3점, 관심 기업(삼성전자) +1 → 4점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-10-29T08:30:00Z",
+      "updated_at": "2026-10-29T08:30:00Z",
+      "articles": [
+        {
+          "key": "075f34778b2fb9b6",
+          "title": "Analysis: Samsung's record quarter came from higher prices, not more chips; expects buyers to get no relief before 2028",
+          "url": "https://www.digitimes.com/news/a20261029VL217/samsung-hbm-chips-profit-2028.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-10-29T08:30:00Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 4
+    },
+    {
+      "id": "c20261029-0315",
+      "headline": "경남도, 호남 반도체 전력망 구축 반대",
+      "summary": [
+        "경남도는 호남지역 반도체 전력망 구축에 반대 의견을 밝혔다.",
+        "현재 경남에서 진행 중인 변전소 2곳 건설이 문제로 지적되었다.",
+        "이 문제는 반도체 산업의 전력 공급 안정성에 영향을 미칠 것으로 보인다."
+      ],
+      "category": "정책/무역",
+      "tags": [
+        "반도체 전력망",
+        "변전소",
+        "경남도",
+        "호남지역"
+      ],
+      "companies": [],
+      "event_type": "지역·인프라",
+      "confirmed": true,
+      "parties": [
+        "경남도"
+      ],
+      "importance": 2,
+      "importance_reason": "지역·인프라 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-10-29T08:11:07Z",
+      "updated_at": "2026-10-29T08:11:07Z",
+      "articles": [
+        {
+          "key": "ee67cb5a110e05b6",
+          "title": "경남도, 호남 반도체 전력망 구축에 지역 변압기 전용 반대",
+          "url": "https://www.yna.co.kr/view/AKR20261029180400052",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-10-29T08:11:07Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261029-0314",
+      "headline": "상업용 디스플레이, AI 서비스와 결합 확대",
+      "summary": [
+        "상업용 디스플레이가 콘텐츠 제공을 넘어 AI 서비스와 결합되고 있다.",
+        "호텔, 회의실, 매장에서 다양한 역할을 수행하며 시장을 넓혀가고 있다.",
+        "스마트글라스와 투명 LED 등 혁신 제품 등장으로 경쟁 범위가 확대되고 있다."
+      ],
+      "category": "디스플레이",
+      "tags": [
+        "상업용 디스플레이",
+        "AI 서비스",
+        "스마트글라스",
+        "투명 LED"
+      ],
+      "companies": [
+        "BOE",
+        "스카이워스"
+      ],
+      "event_type": "업계 일반",
+      "confirmed": true,
+      "parties": [],
+      "importance": 2,
+      "importance_reason": "업계 일반 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-10-29T08:00:00Z",
+      "updated_at": "2026-10-29T08:00:00Z",
+      "articles": [
+        {
+          "key": "4fe5a454fbf7dcbc",
+          "title": "[C-TOUCH 현장③] 상업용 디스플레이, AI 서비스 단말로…호텔·회의실·매장까지 확장",
+          "url": "https://www.epnc.co.kr/news/articleView.html?idxno=408965",
+          "source": "테크월드뉴스",
+          "lang": "ko",
+          "published_at": "2026-10-29T08:00:00Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
     }
   ]
 }
