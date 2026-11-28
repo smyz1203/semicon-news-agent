@@ -1,7 +1,182 @@
 {
   "version": 1,
-  "updated_at": "2026-11-28T16:55:05Z",
+  "updated_at": "2026-11-28T22:49:06Z",
   "issues": [
+    {
+      "id": "c20261128-1738",
+      "headline": "메모리 시장 규모 1년 새 4배 확대, 1조 달러 육박 전망",
+      "summary": [
+        "올해 전 세계 메모리 반도체 시장 규모가 전년 대비 4배 넘게 늘어날 전망이다.",
+        "AI 인프라 투자 급증이 성장의 배경으로 꼽히며 시장 규모는 1조 달러에 육박할 것으로 보인다.",
+        "메모리 업계의 공급 확대와 수익성 개선 흐름이 이어질 가능성이 커졌다."
+      ],
+      "category": "메모리",
+      "tags": [
+        "메모리 반도체",
+        "AI 인프라",
+        "시장 전망",
+        "HBM"
+      ],
+      "companies": [
+        "삼성전자",
+        "SK하이닉스",
+        "마이크론"
+      ],
+      "event_type": "시장 전망·통계",
+      "confirmed": false,
+      "parties": [],
+      "importance": 1,
+      "importance_reason": "시장 전망·통계 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-28T22:07:01Z",
+      "updated_at": "2026-11-28T22:07:01Z",
+      "articles": [
+        {
+          "key": "614f2843cdbdc745",
+          "title": "1년새 4배로 불어난 메모리 시장…올해 1조 달러 육박할 듯",
+          "url": "https://www.yna.co.kr/view/AKR20261127140200003",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-28T22:07:01Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261128-1737",
+      "headline": "메모리 초호황 과실, 주주 현금배당으로 환원",
+      "summary": [
+        "AI발 메모리 반도체 초호황의 수익이 주주들에게 돌아가기 시작했다고 보도됐다.",
+        "메모리 기업들이 이례적 규모의 현금배당을 실시하며 특수 실적을 주주 환원으로 잇고 있다.",
+        "메모리 업계의 수익 구조가 투자 확대에서 주주 환원 중심으로 옮겨가는 신호로 읽힌다."
+      ],
+      "category": "실적/투자/시장",
+      "tags": [
+        "메모리",
+        "AI 반도체",
+        "현금배당",
+        "주주환원"
+      ],
+      "companies": [],
+      "event_type": "재무·주주",
+      "confirmed": true,
+      "parties": [],
+      "importance": 2,
+      "importance_reason": "재무·주주 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-28T22:00:00Z",
+      "updated_at": "2026-11-28T22:00:00Z",
+      "articles": [
+        {
+          "key": "f40833264d820895",
+          "title": "[사이드B] 메모리 초호황의 과실, 이제 주주에게",
+          "url": "https://www.inews24.com/view/2031440",
+          "source": "아이뉴스24",
+          "lang": "ko",
+          "published_at": "2026-11-28T22:00:00Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261128-1736",
+      "headline": "삼성전자 메모리 조직 재정비, SK하이닉스 AI 메모리 강화 주목",
+      "summary": [
+        "삼성전자가 메모리 개발 지휘체계를 일원화하며 반도체 사업 전열을 재정비했다는 소식이다.",
+        "기사에 따르면 임원인사와 조직개편을 앞두고 있으나 구체적인 수치나 일정은 확인되지 않았다.",
+        "경쟁사 SK하이닉스도 AI 메모리 조직을 강화할지 관심이 쏠리며 업계 인력 재편 경쟁이 주목된다."
+      ],
+      "category": "메모리",
+      "tags": [
+        "메모리 개발 조직",
+        "임원인사",
+        "조직개편",
+        "AI 메모리"
+      ],
+      "companies": [
+        "삼성전자",
+        "SK하이닉스"
+      ],
+      "event_type": "경영진 교체",
+      "confirmed": false,
+      "parties": [
+        "삼성전자"
+      ],
+      "importance": 3,
+      "importance_reason": "경영진 교체 3점, 관심 기업(삼성전자) +1, 미확정 -1 → 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-28T21:37:00Z",
+      "updated_at": "2026-11-28T21:37:00Z",
+      "articles": [
+        {
+          "key": "9fccbe479401af9f",
+          "title": "삼성 반도체 전열 정비에 SK하이닉스도 AI 메모리 조직 강화하나",
+          "url": "https://www.yna.co.kr/view/AKR20261127101700003",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-28T21:37:00Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
+    },
+    {
+      "id": "c20261128-1735",
+      "headline": "반도체 관세 리스크 재부상, 삼성·SK 내년 전망 불확실",
+      "summary": [
+        "AI 수요에 힘입어 사상 최대 실적을 이어가는 국내 반도체 업계에 관세 리스크가 다시 부각됐다.",
+        "기사는 내년 경영 환경의 불확실성을 짚었으나 구체적 관세율이나 시행 일정은 제시되지 않았다.",
+        "관세 변수는 삼성전자와 SK하이닉스의 내년 사업 계획 수립에 부담 요인으로 작용할 전망이다."
+      ],
+      "category": "정책/무역",
+      "tags": [
+        "반도체 관세",
+        "AI 반도체",
+        "실적 전망",
+        "통상 리스크"
+      ],
+      "companies": [
+        "삼성전자",
+        "SK하이닉스"
+      ],
+      "event_type": "시장 전망·통계",
+      "confirmed": false,
+      "parties": [
+        "삼성전자",
+        "SK하이닉스"
+      ],
+      "importance": 2,
+      "importance_reason": "시장 전망·통계 2점, 관심 기업(SK하이닉스, 삼성전자) +1, 미확정 -1 → 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-28T20:31:20Z",
+      "updated_at": "2026-11-28T20:31:20Z",
+      "articles": [
+        {
+          "key": "bd9134ed282cd1be",
+          "title": "반도체 관세 리스크 재부상…삼성·SK 내년 셈법 '안갯속'",
+          "url": "https://www.yna.co.kr/view/AKR20261128000200003",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-28T20:31:20Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
     {
       "id": "c20261128-1734",
       "headline": "블랙웰 서버, 앨리스 황 연계 중국 데이터센터서 발견",
@@ -67383,191 +67558,6 @@
       ],
       "type_checked": true,
       "importance_raw": 4
-    },
-    {
-      "id": "c20261103-0374",
-      "headline": "엔트렉스, CMP 헤드 재생 서비스 Head360 출시",
-      "summary": [
-        "엔트렉스가 반도체 제조사를 위한 CMP 헤드 재생(리빌드) 서비스 Head360을 새로 선보였다.",
-        "고객은 Head2Head 벤치마킹으로 재생 품질과 성능을 본격 계약 전에 평가할 수 있다.",
-        "노후 장비 유지보수 부담을 줄이려는 팹에 기존 CMP 자산 활용 선택지를 넓혀주는 의미가 있다."
-      ],
-      "category": "장비/소재/부품",
-      "tags": [
-        "CMP",
-        "CMP 헤드",
-        "장비 리빌드",
-        "Head2Head",
-        "반도체 장비 유지보수"
-      ],
-      "companies": [
-        "엔트렉스"
-      ],
-      "event_type": "수주·공급",
-      "confirmed": true,
-      "parties": [
-        "엔트렉스"
-      ],
-      "importance": 3,
-      "importance_reason": "수주·공급 3점",
-      "status": "summarized",
-      "needs_summary": false,
-      "attempts": 0,
-      "region": "en",
-      "first_seen": "2026-10-29T21:35:08Z",
-      "updated_at": "2026-10-29T21:35:08Z",
-      "articles": [
-        {
-          "key": "b19754efc454de45",
-          "title": "Entrepix Introduces Head360 CMP Head Rebuild Services",
-          "url": "https://www.semiconductor-digest.com/entrepix-introduces-head360-cmp-head-rebuild-services/?utm_source=rss&utm_medium=rss&utm_campaign=entrepix-introduces-head360-cmp-head-rebuild-services",
-          "source": "Semiconductor Digest",
-          "lang": "en",
-          "published_at": "2026-10-29T21:35:08Z"
-        }
-      ],
-      "type_checked": true,
-      "importance_raw": 3
-    },
-    {
-      "id": "c20261103-0373",
-      "headline": "다나카, 말레이시아 귀금속 정련 합작법인 설립 추진",
-      "summary": [
-        "다나카귀금속공업 자회사와 말레이시아 MEP가 합작법인 설립을 발표했다.",
-        "합작법인은 페낭 바투카완 산업단지에 세우며 다나카 66.7%, MEP 33.3% 지분이며 2029년 4월 가동 예정이다.",
-        "반도체·전자 산업 밀집 지역에서 귀금속 스크랩 재활용 수요가 커지는 흐름에 맞춘 움직임이다."
-      ],
-      "category": "장비/소재/부품",
-      "tags": [
-        "귀금속 재활용",
-        "정련",
-        "합작법인",
-        "e-waste",
-        "말레이시아"
-      ],
-      "companies": [
-        "다나카귀금속",
-        "MEP",
-        "다나카"
-      ],
-      "event_type": "인수합병",
-      "confirmed": true,
-      "parties": [
-        "다나카귀금속",
-        "MEP"
-      ],
-      "importance": 2,
-      "importance_reason": "인수합병 2점",
-      "status": "summarized",
-      "needs_summary": false,
-      "attempts": 0,
-      "region": "en",
-      "first_seen": "2026-10-29T21:21:12Z",
-      "updated_at": "2026-10-29T21:21:12Z",
-      "articles": [
-        {
-          "key": "d82a167b62d0966b",
-          "title": "TANAKA and MEP to Establish Precious Metal Refining Joint Venture in Malaysia",
-          "url": "https://www.semiconductor-digest.com/tanaka-and-mep-to-establish-precious-metal-refining-joint-venture-in-malaysia/?utm_source=rss&utm_medium=rss&utm_campaign=tanaka-and-mep-to-establish-precious-metal-refining-joint-venture-in-malaysia",
-          "source": "Semiconductor Digest",
-          "lang": "en",
-          "published_at": "2026-10-29T21:21:12Z"
-        }
-      ],
-      "type_checked": true,
-      "importance_raw": 2
-    },
-    {
-      "id": "c20261103-0372",
-      "headline": "마이크론 메흐로트라 CEO, GSA 최고 영예상 수상 예정",
-      "summary": [
-        "GSA는 마이크론의 산자이 메흐로트라 회장 겸 CEO에게 모리스 장 탁월한 리더십상을 수여한다고 발표했다.",
-        "시상식은 2026년 12월 10일 연례 시상식에서 열리며, 이 상은 1999년 제정된 반도체 업계 최고 권위의 상이다.",
-        "메모리 업계 리더로서의 기술·경영 성과가 인정된 것으로, 업계 리더십 평가 차원에서 의미가 있다."
-      ],
-      "category": "정책/무역",
-      "tags": [
-        "GSA 시상",
-        "모리스 장 탁월한 리더십상",
-        "마이크론",
-        "메모리"
-      ],
-      "companies": [
-        "마이크론",
-        "GSA"
-      ],
-      "event_type": "홍보·수상",
-      "confirmed": true,
-      "parties": [
-        "마이크론",
-        "GSA"
-      ],
-      "importance": 1,
-      "importance_reason": "홍보·수상 1점",
-      "status": "summarized",
-      "needs_summary": false,
-      "attempts": 0,
-      "region": "en",
-      "first_seen": "2026-10-29T21:13:03Z",
-      "updated_at": "2026-10-29T21:13:03Z",
-      "articles": [
-        {
-          "key": "d4f66d85e57fda22",
-          "title": "Sanjay Mehrotra, Chairman and CEO at Micron Technology, to Receive Global Semiconductor Alliance’s Highest Honor",
-          "url": "https://www.semiconductor-digest.com/sanjay-mehrotra-chairman-and-ceo-at-micron-technology-to-receive-global-semiconductor-alliances-highest-honor/?utm_source=rss&utm_medium=rss&utm_campaign=sanjay-mehrotra-chairman-and-ceo-at-micron-technology-to-receive-global-semiconductor-alliances-highest-honor",
-          "source": "Semiconductor Digest",
-          "lang": "en",
-          "published_at": "2026-10-29T21:13:03Z"
-        }
-      ],
-      "type_checked": true,
-      "importance_raw": 1
-    },
-    {
-      "id": "c20261103-0371",
-      "headline": "나가레랩스, AI 메모리 병목 해소 기술로 스텔스 졸업",
-      "summary": [
-        "조지아공대 출신 스타트업 나가레랩스가 500만 달러 투자를 유치하며 새 메모리 기술을 공개했다.",
-        "기술은 밀도와 속도를 함께 높여 AI 연산 시스템의 메모리 병목을 줄이는 것을 목표로 한다.",
-        "AI 하드웨어 성능 확장에서 메모리 한계를 푸는 시도로, 업계에 새로운 설계 방향을 제시한다."
-      ],
-      "category": "메모리",
-      "tags": [
-        "AI 메모리",
-        "메모리 월",
-        "메모리 기술",
-        "스타트업 투자"
-      ],
-      "companies": [
-        "나가레랩스",
-        "조지아공과대학교",
-        "인텔"
-      ],
-      "event_type": "재무·주주",
-      "confirmed": true,
-      "parties": [
-        "나가레랩스"
-      ],
-      "importance": 2,
-      "importance_reason": "재무·주주 2점",
-      "status": "summarized",
-      "needs_summary": false,
-      "attempts": 0,
-      "region": "en",
-      "first_seen": "2026-10-29T20:38:40Z",
-      "updated_at": "2026-10-29T20:38:40Z",
-      "articles": [
-        {
-          "key": "5b1760f8ecba083f",
-          "title": "Nagare Labs Emerges from Stealth to Break AI’s Memory Bottleneck",
-          "url": "https://www.semiconductor-digest.com/nagare-labs-emerges-from-stealth-to-break-ais-memory-bottleneck/?utm_source=rss&utm_medium=rss&utm_campaign=nagare-labs-emerges-from-stealth-to-break-ais-memory-bottleneck",
-          "source": "Semiconductor Digest",
-          "lang": "en",
-          "published_at": "2026-10-29T20:38:40Z"
-        }
-      ],
-      "type_checked": true,
-      "importance_raw": 2
     }
   ]
 }
