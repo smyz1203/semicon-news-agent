@@ -1,7 +1,198 @@
 {
   "version": 1,
-  "updated_at": "2026-11-28T22:49:06Z",
+  "updated_at": "2026-11-29T03:46:15Z",
   "issues": [
+    {
+      "id": "c20261129-1742",
+      "headline": "반도체 호황이 키운 기업 부가가치 576조원, 내년 내수 지원",
+      "summary": [
+        "한국은행은 올해 반도체 호황으로 국내 기업 부가가치가 과거 추세보다 약 576조원 늘어났다고 분석했다.",
+        "이로 인한 소득 개선이 내년부터 소비와 투자 등 내수를 뒷받침할 것으로 전망됐다.",
+        "반도체 업황이 거시경제 전반에 미치는 파급력이 크다는 점을 보여주는 사례다."
+      ],
+      "category": "실적/투자/시장",
+      "tags": [
+        "반도체 호황",
+        "부가가치",
+        "내수 회복",
+        "거시경제"
+      ],
+      "companies": [
+        "삼성전자",
+        "SK하이닉스"
+      ],
+      "event_type": "시장 전망·통계",
+      "confirmed": true,
+      "parties": [],
+      "importance": 2,
+      "importance_reason": "시장 전망·통계 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-29T03:00:08Z",
+      "updated_at": "2026-11-29T03:00:08Z",
+      "articles": [
+        {
+          "key": "1b79caf946cb2050",
+          "title": "한은 \"반도체 호황이 더한 576조원…내년부터 내수 뒷받침\"",
+          "url": "https://www.yna.co.kr/view/AKR20261127144900002",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-29T03:00:08Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261129-1741",
+      "headline": "LG디스플레이 임원, 중국 추격에 독보적 기술 차별화 강조",
+      "summary": [
+        "LG디스플레이 조흥렬 상무가 중국 디스플레이 업체들의 기술 추격 속도를 언급했다.",
+        "조 상무는 격차가 과거보다 빠르게 좁혀진다고 밝히며 독보적 기술 확보를 강조했다.",
+        "중국 업체의 추격이 빨라지면서 국내 업체의 기술 차별화 전략이 중요해지고 있다."
+      ],
+      "category": "디스플레이",
+      "tags": [
+        "차세대 디스플레이",
+        "기술 격차",
+        "중국 추격",
+        "기술 주권"
+      ],
+      "companies": [
+        "LG디스플레이",
+        "중국 디스플레이 업체"
+      ],
+      "event_type": "경영진 교체",
+      "confirmed": false,
+      "parties": [],
+      "importance": 2,
+      "importance_reason": "경영진 교체 3점, 미확정 -1 → 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-29T02:30:44Z",
+      "updated_at": "2026-11-29T02:30:44Z",
+      "articles": [
+        {
+          "key": "8e1daf3b6d42fdd5",
+          "title": "조흥렬 LGD 상무 “中 기술 추격 무섭다…독보적 기술로 차별화”",
+          "url": "https://www.dt.co.kr/article/12097783",
+          "source": "디지털타임스",
+          "lang": "ko",
+          "published_at": "2026-11-29T02:30:44Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261129-1740",
+      "headline": "엔비디아 GB300 서버, 중국 상하이 데이터센터서 발견",
+      "summary": [
+        "블룸버그는 중국 상하이 데이터센터에서 엔비디아 GB300 NVL72 서버 랙이 확인됐다고 보도했다.",
+        "서버 일련번호는 대만 기가바이트 제품으로 확인됐으며, 해당 데이터센터는 메가스피드와 거래 관계에 있다.",
+        "미국 수출통제상 허가 없이 중국 반출이 불가능한 제품이라 미 의회의 조사 요구가 거세질 전망이다."
+      ],
+      "category": "정책/무역",
+      "tags": [
+        "GB300",
+        "수출통제",
+        "그레이스 블랙웰",
+        "우회반출",
+        "메가스피드"
+      ],
+      "companies": [
+        "엔비디아",
+        "기가바이트",
+        "메가스피드",
+        "상하이쑤야오"
+      ],
+      "event_type": "수주·공급",
+      "confirmed": false,
+      "parties": [
+        "엔비디아",
+        "기가바이트",
+        "메가스피드"
+      ],
+      "importance": 2,
+      "importance_reason": "수주·공급 3점, 미확정 -1 → 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-29T00:12:32Z",
+      "updated_at": "2026-11-29T00:12:32Z",
+      "articles": [
+        {
+          "key": "5d500f8f6924bfcf",
+          "title": "\"GPU 우회반출 증거 없다\"던 젠슨 황... 중국서 'GB300' 발견",
+          "url": "https://zdnet.co.kr/view/?no=20261129025205",
+          "source": "ZDNet Korea",
+          "lang": "ko",
+          "published_at": "2026-11-29T00:12:32Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261126-1672",
+      "headline": "삼성디스플레이·ams오스람, 마이크로LED 전용라인 구축",
+      "summary": [
+        "삼성디스플레이가 ams오스람과 손잡고 마이크로 LED 전용 생산라인을 구축하기로 했다.",
+        "양사는 차세대 초소형 마이크로 LED 기술의 개발과 상용화에서 협력한다.",
+        "마이크로 LED 상용화 기반을 넓히는 움직임으로, 차세대 디스플레이 경쟁에 영향을 줄 전망이다."
+      ],
+      "category": "디스플레이",
+      "tags": [
+        "마이크로 LED",
+        "전용라인",
+        "차세대 디스플레이",
+        "공동 개발",
+        "상용화"
+      ],
+      "companies": [
+        "삼성디스플레이",
+        "ams오스람"
+      ],
+      "event_type": "설비 투자",
+      "confirmed": true,
+      "parties": [
+        "삼성디스플레이",
+        "ams오스람"
+      ],
+      "importance": 4,
+      "importance_reason": "설비 투자 3점, 관심 기업(삼성디스플레이) +1 → 4점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-26T07:45:00Z",
+      "updated_at": "2026-11-29T00:00:57Z",
+      "articles": [
+        {
+          "key": "00b164322f09bbfb",
+          "title": "ams오스람-삼성디스플레이, 차세대 초소형 마이크로LED 기술 개발·상용화 ‘맞손’",
+          "url": "https://www.epnc.co.kr/news/articleView.html?idxno=410363",
+          "source": "테크월드뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-26T07:45:00Z"
+        },
+        {
+          "key": "d5d672b168d01daf",
+          "title": "[안테나] 삼성디스플레이, ams오스람에 마이크로 LED 전용라인 구축",
+          "url": "https://www.kipost.net/news/articleView.html?idxno=343747",
+          "source": "KIPOST",
+          "lang": "ko",
+          "published_at": "2026-11-29T00:00:57Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 4
+    },
     {
       "id": "c20261128-1738",
       "headline": "메모리 시장 규모 1년 새 4배 확대, 1조 달러 육박 전망",
@@ -1805,6 +1996,57 @@
       "importance_raw": 2
     },
     {
+      "id": "c20261129-1739",
+      "headline": "화웨이·키오시아, 삼성·SK하이닉스 HBM 독주에 도전",
+      "summary": [
+        "화웨이는 자체 HBM 대체 칩을 개발 중이며 키오시아는 엔비디아와 손잡고 낸드 활용을 검토하고 있다.",
+        "두 움직임은 HBM 의존도를 낮추려는 방향이지만 접근 방식은 서로 다르다.",
+        "한국 메모리 기업들은 HBM 점유율 방어를 위한 새로운 경쟁 구도에 직면하게 됐다."
+      ],
+      "category": "메모리",
+      "tags": [
+        "HBM",
+        "낸드플래시",
+        "화웨이",
+        "키오시아",
+        "AI반도체"
+      ],
+      "companies": [
+        "삼성전자",
+        "SK하이닉스",
+        "화웨이",
+        "키오시아",
+        "엔비디아"
+      ],
+      "event_type": "업계 일반",
+      "confirmed": false,
+      "parties": [
+        "화웨이",
+        "키오시아",
+        "엔비디아"
+      ],
+      "importance": 1,
+      "importance_reason": "업계 일반 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-27T07:22:26Z",
+      "updated_at": "2026-11-27T07:22:26Z",
+      "articles": [
+        {
+          "key": "9dcb9bd4644c97d4",
+          "title": "Huawei, Kioxia challenge Samsung, SK hynix’s HBM dominance",
+          "url": "https://www.koreaherald.com/article/10952102",
+          "source": "Korea Herald",
+          "lang": "en",
+          "published_at": "2026-11-27T07:22:26Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
       "id": "c20261127-1706",
       "headline": "삼성·SK, HBM 차세대 경쟁 위해 개발·미주 조직 재정비",
       "summary": [
@@ -3482,53 +3724,6 @@
       ],
       "type_checked": true,
       "importance_raw": 3
-    },
-    {
-      "id": "c20261126-1672",
-      "headline": "ams오스람·삼성디스플레이, 마이크로LED 공동 개발 파트너십",
-      "summary": [
-        "ams오스람이 삼성디스플레이와 차세대 초소형 마이크로LED 공동 개발 및 상용화 전략적 파트너십을 체결했다.",
-        "다년간 개발 프로그램에 대규모 자금 지원이 포함되며, ams오스람은 쿨림 2 팹의 합의된 생산능력을 삼성디스플레이에 배정한다.",
-        "양사 기술 결합으로 디스플레이용 마이크로LED 상용화가 앞당겨질 것으로 기대된다."
-      ],
-      "category": "디스플레이",
-      "tags": [
-        "마이크로LED",
-        "초소형 LED",
-        "8인치 LED",
-        "전사 기술",
-        "쿨림 2 팹"
-      ],
-      "companies": [
-        "ams오스람",
-        "삼성디스플레이"
-      ],
-      "event_type": "수주·공급",
-      "confirmed": true,
-      "parties": [
-        "ams오스람",
-        "삼성디스플레이"
-      ],
-      "importance": 4,
-      "importance_reason": "수주·공급 3점, 관심 기업(삼성디스플레이) +1 → 4점",
-      "status": "summarized",
-      "needs_summary": false,
-      "attempts": 0,
-      "region": "ko",
-      "first_seen": "2026-11-26T07:45:00Z",
-      "updated_at": "2026-11-26T07:45:00Z",
-      "articles": [
-        {
-          "key": "00b164322f09bbfb",
-          "title": "ams오스람-삼성디스플레이, 차세대 초소형 마이크로LED 기술 개발·상용화 ‘맞손’",
-          "url": "https://www.epnc.co.kr/news/articleView.html?idxno=410363",
-          "source": "테크월드뉴스",
-          "lang": "ko",
-          "published_at": "2026-11-26T07:45:00Z"
-        }
-      ],
-      "type_checked": true,
-      "importance_raw": 4
     },
     {
       "id": "c20261126-1669",
@@ -67467,93 +67662,6 @@
           "source": "OLED-info",
           "lang": "en",
           "published_at": "2026-10-30T06:00:00Z"
-        }
-      ],
-      "type_checked": true,
-      "importance_raw": 4
-    },
-    {
-      "id": "c20261103-0376",
-      "headline": "삼성전자, 코리아 그랜드 페스티벌 소상공인 혜택 확대",
-      "summary": [
-        "삼성전자가 11월 1일부터 30일까지 가전·모바일 할인 행사를 진행한다고 밝혔다.",
-        "소상공인 전용 혜택 모델은 지난해 11개에서 올해 104개로 10배 가까이 늘었다.",
-        "고물가·경기 둔화 속 연말 소비와 B2B 고객을 겨냥한 행보로 해석된다."
-      ],
-      "category": "정책/무역",
-      "tags": [
-        "코리아 그랜드 페스티벌",
-        "소상공인 혜택",
-        "연말 할인"
-      ],
-      "companies": [
-        "삼성전자"
-      ],
-      "event_type": "홍보·수상",
-      "confirmed": true,
-      "parties": [
-        "삼성전자"
-      ],
-      "importance": 2,
-      "importance_reason": "홍보·수상 1점, 관심 기업(삼성전자) +1 → 2점",
-      "status": "summarized",
-      "needs_summary": false,
-      "attempts": 0,
-      "region": "ko",
-      "first_seen": "2026-10-29T23:50:28Z",
-      "updated_at": "2026-10-29T23:50:28Z",
-      "articles": [
-        {
-          "key": "7f0e3bf01866a558",
-          "title": "삼성전자, 소상공인 혜택 모델 10배 늘렸다…코리아 그랜드 페스티벌",
-          "url": "https://www.etnews.com/20261030000015",
-          "source": "전자신문",
-          "lang": "ko",
-          "published_at": "2026-10-29T23:50:28Z"
-        }
-      ],
-      "type_checked": true,
-      "importance_raw": 2
-    },
-    {
-      "id": "c20261103-0375",
-      "headline": "삼성전자 창립 57주년, 반도체·완제품 수장 메시지 엇갈려",
-      "summary": [
-        "삼성전자 DS부문장 전영현과 DX부문장 노태문이 창립 57주년을 맞아 메시지를 냈다.",
-        "전영현 부문장은 역대 최대 실적 속에서도 자만을 경계했고, 노태문 부문장은 부품 가격 상승에 맞선 원가 경쟁력을 주문했다.",
-        "AI발 반도체 호황이 반도체와 완제품 부문에 서로 다른 영향을 주고 있음을 보여준다."
-      ],
-      "category": "실적/투자/시장",
-      "tags": [
-        "창립 57주년",
-        "AI 반도체 호황",
-        "원가 경쟁력",
-        "역대 최대 실적"
-      ],
-      "companies": [
-        "삼성전자"
-      ],
-      "event_type": "경영진 교체",
-      "confirmed": true,
-      "parties": [
-        "삼성전자"
-      ],
-      "importance": 4,
-      "importance_reason": "경영진 교체 3점, 관심 기업(삼성전자) +1 → 4점",
-      "status": "summarized",
-      "needs_summary": false,
-      "attempts": 0,
-      "region": "ko",
-      "first_seen": "2026-10-29T23:24:52Z",
-      "updated_at": "2026-10-29T23:24:52Z",
-      "articles": [
-        {
-          "key": "ee7f5ab59a10387d",
-          "title": "전영현 “호황일수록 겸손” vs 노태문 “원가 파고 넘자”…창립 57주년 메시지",
-          "url": "https://www.etnews.com/20261030000007",
-          "source": "전자신문",
-          "lang": "ko",
-          "published_at": "2026-10-29T23:24:52Z"
         }
       ],
       "type_checked": true,

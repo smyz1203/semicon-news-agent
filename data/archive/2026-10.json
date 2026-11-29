@@ -11981,6 +11981,93 @@
       ],
       "type_checked": true,
       "importance_raw": 2
+    },
+    {
+      "id": "c20261103-0376",
+      "headline": "삼성전자, 코리아 그랜드 페스티벌 소상공인 혜택 확대",
+      "summary": [
+        "삼성전자가 11월 1일부터 30일까지 가전·모바일 할인 행사를 진행한다고 밝혔다.",
+        "소상공인 전용 혜택 모델은 지난해 11개에서 올해 104개로 10배 가까이 늘었다.",
+        "고물가·경기 둔화 속 연말 소비와 B2B 고객을 겨냥한 행보로 해석된다."
+      ],
+      "category": "정책/무역",
+      "tags": [
+        "코리아 그랜드 페스티벌",
+        "소상공인 혜택",
+        "연말 할인"
+      ],
+      "companies": [
+        "삼성전자"
+      ],
+      "event_type": "홍보·수상",
+      "confirmed": true,
+      "parties": [
+        "삼성전자"
+      ],
+      "importance": 2,
+      "importance_reason": "홍보·수상 1점, 관심 기업(삼성전자) +1 → 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-10-29T23:50:28Z",
+      "updated_at": "2026-10-29T23:50:28Z",
+      "articles": [
+        {
+          "key": "7f0e3bf01866a558",
+          "title": "삼성전자, 소상공인 혜택 모델 10배 늘렸다…코리아 그랜드 페스티벌",
+          "url": "https://www.etnews.com/20261030000015",
+          "source": "전자신문",
+          "lang": "ko",
+          "published_at": "2026-10-29T23:50:28Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261103-0375",
+      "headline": "삼성전자 창립 57주년, 반도체·완제품 수장 메시지 엇갈려",
+      "summary": [
+        "삼성전자 DS부문장 전영현과 DX부문장 노태문이 창립 57주년을 맞아 메시지를 냈다.",
+        "전영현 부문장은 역대 최대 실적 속에서도 자만을 경계했고, 노태문 부문장은 부품 가격 상승에 맞선 원가 경쟁력을 주문했다.",
+        "AI발 반도체 호황이 반도체와 완제품 부문에 서로 다른 영향을 주고 있음을 보여준다."
+      ],
+      "category": "실적/투자/시장",
+      "tags": [
+        "창립 57주년",
+        "AI 반도체 호황",
+        "원가 경쟁력",
+        "역대 최대 실적"
+      ],
+      "companies": [
+        "삼성전자"
+      ],
+      "event_type": "경영진 교체",
+      "confirmed": true,
+      "parties": [
+        "삼성전자"
+      ],
+      "importance": 4,
+      "importance_reason": "경영진 교체 3점, 관심 기업(삼성전자) +1 → 4점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-10-29T23:24:52Z",
+      "updated_at": "2026-10-29T23:24:52Z",
+      "articles": [
+        {
+          "key": "ee7f5ab59a10387d",
+          "title": "전영현 “호황일수록 겸손” vs 노태문 “원가 파고 넘자”…창립 57주년 메시지",
+          "url": "https://www.etnews.com/20261030000007",
+          "source": "전자신문",
+          "lang": "ko",
+          "published_at": "2026-10-29T23:24:52Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 4
     }
   ]
 }
