@@ -12223,6 +12223,55 @@
       ],
       "type_checked": true,
       "importance_raw": 4
+    },
+    {
+      "id": "c20261103-0381",
+      "headline": "FMM 없는 OLED 패터닝 기술 경쟁 본격화",
+      "summary": [
+        "LG디스플레이가 기존 미세금속마스크(FMM) 없이 패터닝하는 기술을 개발했다는 소식이 전해졌다.",
+        "중국 비전옥스와 TCL CSOT 등도 포토리소그래피 기반 방식을 추진 중이라고 기사에 전해졌다.",
+        "OLED 공정 혁신 경쟁이 가속되며 대형 OLED 양산 가능성이 높아지는 흐름이다."
+      ],
+      "category": "디스플레이",
+      "tags": [
+        "OLED",
+        "FMM",
+        "패터닝",
+        "포토리소그래피",
+        "공정혁신"
+      ],
+      "companies": [
+        "LG디스플레이",
+        "비전옥스",
+        "TCL CSOT"
+      ],
+      "event_type": "업계 일반",
+      "confirmed": false,
+      "parties": [
+        "LG디스플레이",
+        "비전옥스",
+        "TCL CSOT"
+      ],
+      "importance": 2,
+      "importance_reason": "업계 일반 2점, 관심 기업(LG디스플레이) +1, 미확정 -1 → 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-10-30T21:00:00Z",
+      "updated_at": "2026-10-30T21:00:00Z",
+      "articles": [
+        {
+          "key": "3d78165f2eb0da15",
+          "title": "[이상현의 전자수첩] 물감 바르듯 OLED 양산 현실로?…디스플레이 공정혁신 속도",
+          "url": "https://www.dt.co.kr/article/12092201",
+          "source": "디지털타임스",
+          "lang": "ko",
+          "published_at": "2026-10-30T21:00:00Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
     }
   ]
 }

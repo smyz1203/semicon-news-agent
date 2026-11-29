@@ -1,7 +1,142 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29T13:26:54Z",
+  "updated_at": "2026-11-29T21:47:36Z",
   "issues": [
+    {
+      "id": "c20261129-1750",
+      "headline": "칩플레이션 속 OLED TV·모니터 시장 성장 전망",
+      "summary": [
+        "메모리 등 반도체 가격 상승으로 전자제품 비용 부담이 커지고 있다.",
+        "그럼에도 OLED TV와 모니터 시장은 성장세를 이어갈 것으로 전망됐다.",
+        "프리미엄 TV 수요와 게이밍 모니터의 OLED 전환이 시장 확대를 이끄는 요인으로 꼽힌다."
+      ],
+      "category": "디스플레이",
+      "tags": [
+        "OLED",
+        "칩플레이션",
+        "게이밍 모니터",
+        "프리미엄 TV",
+        "메모리 가격"
+      ],
+      "companies": [],
+      "event_type": "시장 전망·통계",
+      "confirmed": true,
+      "parties": [],
+      "importance": 2,
+      "importance_reason": "시장 전망·통계 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-29T21:00:00Z",
+      "updated_at": "2026-11-29T21:00:00Z",
+      "articles": [
+        {
+          "key": "c80bbac2953be137",
+          "title": "칩플레이션에도 OLED TV·모니터는 성장…게이밍이 ‘견인’",
+          "url": "https://www.dt.co.kr/article/12097858",
+          "source": "디지털타임스",
+          "lang": "ko",
+          "published_at": "2026-11-29T21:00:00Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261129-1751",
+      "headline": "엔비디아, 워싱턴 GTC서 초지능 화두 제시",
+      "summary": [
+        "엔비디아가 미국 워싱턴 D.C.에서 올해 마지막 GPU 기술 콘퍼런스 GTC를 연다.",
+        "기사 일부만 확인되어 행사 세부 일정과 발표 내용은 파악되지 않는다.",
+        "엔비디아가 초지능을 화두로 내세워 미국 경제성장과 제조업 혁신을 강조할 것으로 보인다."
+      ],
+      "category": "AI반도체",
+      "tags": [
+        "GTC",
+        "초지능",
+        "GPU",
+        "미국 제조업"
+      ],
+      "companies": [
+        "엔비디아"
+      ],
+      "event_type": "업계 일반",
+      "confirmed": true,
+      "parties": [
+        "엔비디아"
+      ],
+      "importance": 2,
+      "importance_reason": "업계 일반 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-29T21:00:00Z",
+      "updated_at": "2026-11-29T21:00:00Z",
+      "articles": [
+        {
+          "key": "c4d683b0fbff5d21",
+          "title": "트럼프가 강조한 '초지능' 띄우는 엔비디아…젠슨 황은 美 의회로",
+          "url": "https://www.inews24.com/view/2031629",
+          "source": "아이뉴스24",
+          "lang": "ko",
+          "published_at": "2026-11-29T21:00:00Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261129-1749",
+      "headline": "SK하이닉스, 모노리식3D 특허 12건 전부 재심사 청구",
+      "summary": [
+        "SK하이닉스가 모노리식3D의 미국 특허 2건에 결정계 재심사를 추가 청구해 ITC 침해 주장 특허 12건 전부에 대응했다.",
+        "ITC는 첫 사건의 1차 결론을 2027년 4월 하순 발표하고 최종결론은 2027년 8월에 나올 예정이다.",
+        "수입금지 가능성이 걸린 분쟁이라 메모리·SSD 업계의 특허 리스크로 주목된다."
+      ],
+      "category": "정책/무역",
+      "tags": [
+        "특허침해",
+        "ITC",
+        "결정계 재심사",
+        "3D 낸드",
+        "HBM3",
+        "키오시아"
+      ],
+      "companies": [
+        "SK하이닉스",
+        "키오시아",
+        "모노리식3D",
+        "베인캐피털"
+      ],
+      "event_type": "소송·특허",
+      "confirmed": true,
+      "parties": [
+        "SK하이닉스",
+        "모노리식3D"
+      ],
+      "importance": 4,
+      "importance_reason": "소송·특허 3점, 관심 기업(SK하이닉스) +1 → 4점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-29T14:52:08Z",
+      "updated_at": "2026-11-29T14:52:08Z",
+      "articles": [
+        {
+          "key": "0cae3541f4d8d30b",
+          "title": "SK하이닉스, 모노리식3D 美ITC 쟁점특허 12건 모두 재심사 청구",
+          "url": "https://zdnet.co.kr/view/?no=20261129232733",
+          "source": "ZDNet Korea",
+          "lang": "ko",
+          "published_at": "2026-11-29T14:52:08Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 4
+    },
     {
       "id": "c20261129-1748",
       "headline": "메카로, 2030년 매출 3000억 목표와 삼일테크 인수 효과",
@@ -67739,55 +67874,6 @@
       ],
       "type_checked": true,
       "importance_raw": 1
-    },
-    {
-      "id": "c20261103-0381",
-      "headline": "FMM 없는 OLED 패터닝 기술 경쟁 본격화",
-      "summary": [
-        "LG디스플레이가 기존 미세금속마스크(FMM) 없이 패터닝하는 기술을 개발했다는 소식이 전해졌다.",
-        "중국 비전옥스와 TCL CSOT 등도 포토리소그래피 기반 방식을 추진 중이라고 기사에 전해졌다.",
-        "OLED 공정 혁신 경쟁이 가속되며 대형 OLED 양산 가능성이 높아지는 흐름이다."
-      ],
-      "category": "디스플레이",
-      "tags": [
-        "OLED",
-        "FMM",
-        "패터닝",
-        "포토리소그래피",
-        "공정혁신"
-      ],
-      "companies": [
-        "LG디스플레이",
-        "비전옥스",
-        "TCL CSOT"
-      ],
-      "event_type": "업계 일반",
-      "confirmed": false,
-      "parties": [
-        "LG디스플레이",
-        "비전옥스",
-        "TCL CSOT"
-      ],
-      "importance": 2,
-      "importance_reason": "업계 일반 2점, 관심 기업(LG디스플레이) +1, 미확정 -1 → 2점",
-      "status": "summarized",
-      "needs_summary": false,
-      "attempts": 0,
-      "region": "ko",
-      "first_seen": "2026-10-30T21:00:00Z",
-      "updated_at": "2026-10-30T21:00:00Z",
-      "articles": [
-        {
-          "key": "3d78165f2eb0da15",
-          "title": "[이상현의 전자수첩] 물감 바르듯 OLED 양산 현실로?…디스플레이 공정혁신 속도",
-          "url": "https://www.dt.co.kr/article/12092201",
-          "source": "디지털타임스",
-          "lang": "ko",
-          "published_at": "2026-10-30T21:00:00Z"
-        }
-      ],
-      "type_checked": true,
-      "importance_raw": 2
     }
   ]
 }
