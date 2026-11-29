@@ -12068,6 +12068,161 @@
       ],
       "type_checked": true,
       "importance_raw": 4
+    },
+    {
+      "id": "c20261103-0379",
+      "headline": "삼성전자, 삼성디스플레이의 TCL CSOT 지분 10.16% 인수",
+      "summary": [
+        "삼성전자가 삼성디스플레이가 보유한 TCL CSOT 지분 10.16%를 약 9억6천만 달러에 인수하기로 했다.",
+        "삼성디스플레이는 2020년 수원 LCD 공장 매각 때 받은 지분을 정리하며 LCD 사업에서 완전히 철수한 상태다.",
+        "삼성전자는 LCD TV 패널 공급망을 안정적으로 확보하고 TCL CSOT와의 전략적 협력을 강화하는 효과를 노린다."
+      ],
+      "category": "정책/무역",
+      "tags": [
+        "TCL CSOT",
+        "LCD 패널",
+        "지분 인수",
+        "전략적 협력"
+      ],
+      "companies": [
+        "삼성전자",
+        "삼성디스플레이",
+        "TCL CSOT"
+      ],
+      "event_type": "인수합병",
+      "confirmed": true,
+      "parties": [
+        "삼성전자",
+        "삼성디스플레이",
+        "TCL CSOT"
+      ],
+      "importance": 3,
+      "importance_reason": "인수합병 2점, 관심 기업(삼성전자, 삼성디스플레이) +1 → 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "both",
+      "first_seen": "2026-10-30T08:59:58Z",
+      "updated_at": "2026-10-30T11:35:51Z",
+      "articles": [
+        {
+          "key": "fe29a4a60a1a69a3",
+          "title": "삼성전자, 삼성디스플레이 보유 중국 TCL CSOT 지분 전량 인수",
+          "url": "https://www.etnews.com/20261030000343",
+          "source": "전자신문",
+          "lang": "ko",
+          "published_at": "2026-10-30T08:59:58Z"
+        },
+        {
+          "key": "862b1c5e1d5b545a",
+          "title": "Samsung Electronics to acquire Samsung Display's entire stake in TCL CSOT for $960 million",
+          "url": "https://www.oled-info.com/samsung-electronics-acquire-samsung-displays-entire-stake-tcl-csot-960-million",
+          "source": "OLED-info",
+          "lang": "en",
+          "published_at": "2026-10-30T11:35:51Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
+    },
+    {
+      "id": "c20261103-0378",
+      "headline": "마벨, 루멘텀 인수 추진…약 1150억 달러 규모 광통신 결합",
+      "summary": [
+        "마벨이 루멘텀을 전량 주식 교환 방식으로 인수하기로 합의했다고 기사는 전했다.",
+        "기업가치는 약 1150억 달러로 제시됐으며, 2028년 상반기 완료가 예상되고 주주·규제 승인이 필요하다.",
+        "AI 데이터센터 연결성과 실리콘 포토닉스 역량을 강화하는 움직임으로, 광통신 분야 재편 신호로 읽힌다."
+      ],
+      "category": "실적/투자/시장",
+      "tags": [
+        "광통신",
+        "실리콘 포토닉스",
+        "AI 데이터센터",
+        "인수합병",
+        "첨단 패키징"
+      ],
+      "companies": [
+        "마벨",
+        "루멘텀",
+        "인텔",
+        "온세미",
+        "SK하이닉스",
+        "삼성전자",
+        "퓨리오사AI"
+      ],
+      "event_type": "인수합병",
+      "confirmed": true,
+      "parties": [
+        "마벨",
+        "루멘텀"
+      ],
+      "importance": 2,
+      "importance_reason": "인수합병 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-10-30T07:01:27Z",
+      "updated_at": "2026-10-30T07:01:27Z",
+      "articles": [
+        {
+          "key": "97c635c2a69bd7af",
+          "title": "Chip Industry Week In Review",
+          "url": "https://semiengineering.com/chip-industry-week-in-review-162/",
+          "source": "Semiconductor Engineering",
+          "lang": "en",
+          "published_at": "2026-10-30T07:01:27Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261103-0377",
+      "headline": "삼성디스플레이 3분기 흑자 확대, 4분기는 제한적 개선 전망",
+      "summary": [
+        "삼성디스플레이는 2026년 3분기 매출 60억 달러, 영업이익 8.2억 달러를 기록했다고 발표했다.",
+        "중소형은 애플 신형 아이폰(폴더블 포함) 패널 공급이 늘었고, 대형 QD-OLED는 게이밍 모니터 수요에 힘입어 판매가 늘었다.",
+        "고부가 모바일과 게이밍 모니터 수요가 실적을 떠받쳤으나, 기사에서는 4분기 개선 폭이 제한적일 것으로 전망됐다."
+      ],
+      "category": "디스플레이",
+      "tags": [
+        "폴더블 OLED",
+        "QD-OLED",
+        "아이폰 폴더블",
+        "게이밍 모니터",
+        "3분기 실적"
+      ],
+      "companies": [
+        "삼성디스플레이",
+        "삼성전자",
+        "애플"
+      ],
+      "event_type": "실적",
+      "confirmed": true,
+      "parties": [
+        "삼성디스플레이"
+      ],
+      "importance": 4,
+      "importance_reason": "실적 3점, 관심 기업(삼성디스플레이) +1 → 4점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-10-30T06:00:00Z",
+      "updated_at": "2026-10-30T06:00:00Z",
+      "articles": [
+        {
+          "key": "2df4817798134843",
+          "title": "Samsung Display posts higher profits in Q3 2026 on high-end smartphone and gaming monitor OLED demand, but expects limited improvement in Q4",
+          "url": "https://www.oled-info.com/samsung-display-posts-higher-profits-q3-2026-high-end-smartphone-and-gaming",
+          "source": "OLED-info",
+          "lang": "en",
+          "published_at": "2026-10-30T06:00:00Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 4
     }
   ]
 }

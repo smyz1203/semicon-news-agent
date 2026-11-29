@@ -1,7 +1,236 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29T03:46:15Z",
+  "updated_at": "2026-11-29T13:26:54Z",
   "issues": [
+    {
+      "id": "c20261129-1748",
+      "headline": "메카로, 2030년 매출 3000억 목표와 삼일테크 인수 효과",
+      "summary": [
+        "메카로가 2030년 매출 3000억원 이상, 영업이익률 15% 이상을 목표로 한 기업가치제고계획을 공시했다.",
+        "2025년 매출은 946억원이며 3분기 누적 매출은 802억원으로 전년 대비 14% 늘었다.",
+        "부품 중심 기업이 삼일테크 인수로 장비 영역까지 확장하며 반도체 증착 장비 생태계 내 입지를 넓히는 의미가 있다."
+      ],
+      "category": "실적/투자/시장",
+      "tags": [
+        "히터블록",
+        "증착장비",
+        "기업가치제고",
+        "삼일테크",
+        "세라믹 히터블록"
+      ],
+      "companies": [
+        "메카로",
+        "삼일테크",
+        "삼성전자",
+        "SK하이닉스",
+        "나우라",
+        "CCT"
+      ],
+      "event_type": "실적",
+      "confirmed": true,
+      "parties": [
+        "메카로"
+      ],
+      "importance": 3,
+      "importance_reason": "실적 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-29T09:27:35Z",
+      "updated_at": "2026-11-29T09:27:35Z",
+      "articles": [
+        {
+          "key": "2ca77a837bd55d25",
+          "title": "메카로 \"2030년 매출 3000억원 목표\"...작년의 3배",
+          "url": "https://zdnet.co.kr/view/?no=20261129175735",
+          "source": "ZDNet Korea",
+          "lang": "ko",
+          "published_at": "2026-11-29T09:27:35Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
+    },
+    {
+      "id": "c20261129-1747",
+      "headline": "미국 호남팹 과잉생산 지적에 이재명 대통령 반박",
+      "summary": [
+        "미국 무역대표부가 호남 반도체 클러스터를 과잉 생산의 근거로 제시했다.",
+        "이재명 대통령은 과소 생산으로 반도체 가격이 폭등했다며 이를 반박했다.",
+        "미국과 한국의 반도체 생산능력 해석 차이가 통상 협상의 쟁점이 될 전망이다."
+      ],
+      "category": "정책/무역",
+      "tags": [
+        "호남 반도체 클러스터",
+        "과잉 생산",
+        "USTR",
+        "반도체 가격"
+      ],
+      "companies": [],
+      "event_type": "업계 일반",
+      "confirmed": false,
+      "parties": [
+        "미국 무역대표부",
+        "이재명 대통령"
+      ],
+      "importance": 1,
+      "importance_reason": "업계 일반 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-29T09:24:25Z",
+      "updated_at": "2026-11-29T09:24:25Z",
+      "articles": [
+        {
+          "key": "d5831abad7adac7b",
+          "title": "‘호남팹 과잉생산’ 美 지적에…李대통령 “과소 생산으로 폭등”",
+          "url": "https://www.dt.co.kr/article/12097878",
+          "source": "디지털타임스",
+          "lang": "ko",
+          "published_at": "2026-11-29T09:24:25Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261129-1746",
+      "headline": "SK하이닉스 조직개편 임박, 엔비디아 청문회 등 주간 이슈",
+      "summary": [
+        "SK하이닉스가 이르면 이번 주 2027년 조직개편과 임원인사를 단행할 것으로 예상된다.",
+        "HBM과 HBF 등 AI 데이터센터용 고부가 메모리 개발과 미국 패키징 공장 구축이 주요 과제로 꼽힌다.",
+        "조직 재편 방향이 해외 사업 확장과 차세대 메모리 전략에 어떤 영향을 줄지 주목된다."
+      ],
+      "category": "메모리",
+      "tags": [
+        "HBM",
+        "HBF",
+        "조직개편",
+        "AI데이터센터",
+        "패키징"
+      ],
+      "companies": [
+        "SK하이닉스",
+        "엔비디아",
+        "삼성전자",
+        "CXMT"
+      ],
+      "event_type": "경영진 교체",
+      "confirmed": false,
+      "parties": [
+        "SK하이닉스"
+      ],
+      "importance": 3,
+      "importance_reason": "경영진 교체 3점, 관심 기업(SK하이닉스) +1, 미확정 -1 → 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-29T08:30:01Z",
+      "updated_at": "2026-11-29T08:30:01Z",
+      "articles": [
+        {
+          "key": "39a5362f128b5af3",
+          "title": "[ZD브리핑] SK하이닉스·엔비디아 미래는",
+          "url": "https://zdnet.co.kr/view/?no=20261129143409",
+          "source": "ZDNet Korea",
+          "lang": "ko",
+          "published_at": "2026-11-29T08:30:01Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
+    },
+    {
+      "id": "c20261129-1745",
+      "headline": "태블릿 OLED 내년 반등 전망, 삼성·LG디스플레이 기대",
+      "summary": [
+        "시장조사 전망에 따르면 올해 부진했던 태블릿 OLED 시장이 내년 반등할 것으로 예상됐다.",
+        "애플이 아이패드 에어까지 OLED 적용을 넓힐 것으로 알려졌고 중형 OLED 라인 가동으로 원가 경쟁력도 개선될 전망이다.",
+        "이는 삼성디스플레이와 LG디스플레이에 중형 OLED 수요 회복의 기회로 작용할 수 있다."
+      ],
+      "category": "디스플레이",
+      "tags": [
+        "태블릿 OLED",
+        "아이패드 에어",
+        "중형 OLED",
+        "원가 경쟁력"
+      ],
+      "companies": [
+        "삼성디스플레이",
+        "LG디스플레이",
+        "애플"
+      ],
+      "event_type": "시장 전망·통계",
+      "confirmed": true,
+      "parties": [],
+      "importance": 2,
+      "importance_reason": "시장 전망·통계 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-29T06:11:20Z",
+      "updated_at": "2026-11-29T06:11:20Z",
+      "articles": [
+        {
+          "key": "b031ff1f0e5d9e04",
+          "title": "태블릿 OLED 내년 ‘봄바람’ 분다… 삼성·LGD 반등 기대감",
+          "url": "https://www.dt.co.kr/article/12097817",
+          "source": "디지털타임스",
+          "lang": "ko",
+          "published_at": "2026-11-29T06:11:20Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261129-1744",
+      "headline": "AI 투자 확대에 메모리 시장 1조달러 근접 전망",
+      "summary": [
+        "AI 인프라 투자 급증으로 올해 글로벌 메모리 반도체 시장이 1조달러에 육박할 전망이다.",
+        "서버용 메모리 수요가 폭발하고 공급 부족이 이어지면서 D램과 낸드플래시 가격이 급등했다.",
+        "메모리 업황 호황이 이어지며 삼성전자와 SK하이닉스의 실적 기대감이 커지고 있다."
+      ],
+      "category": "메모리",
+      "tags": [
+        "AI 인프라",
+        "서버 메모리",
+        "D램",
+        "낸드플래시",
+        "메모리 호황"
+      ],
+      "companies": [
+        "삼성전자",
+        "SK하이닉스"
+      ],
+      "event_type": "시장 전망·통계",
+      "confirmed": false,
+      "parties": [],
+      "importance": 1,
+      "importance_reason": "시장 전망·통계 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-29T04:23:53Z",
+      "updated_at": "2026-11-29T04:23:53Z",
+      "articles": [
+        {
+          "key": "8c7fa2ce3c14d402",
+          "title": "AI 투자 폭발에 메모리 시장 1조달러 눈앞… 삼성·SK ‘역대급 호황’",
+          "url": "https://www.dt.co.kr/article/12097797",
+          "source": "디지털타임스",
+          "lang": "ko",
+          "published_at": "2026-11-29T04:23:53Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
     {
       "id": "c20261129-1742",
       "headline": "반도체 호황이 키운 기업 부가가치 576조원, 내년 내수 지원",
@@ -44,6 +273,54 @@
       ],
       "type_checked": true,
       "importance_raw": 2
+    },
+    {
+      "id": "c20261129-1743",
+      "headline": "고려아연, 부산물 게르마늄 국산화 공장 건설 추진",
+      "summary": [
+        "고려아연이 온산 제련소에 게르마늄 공장을 짓고 있으며 공사는 11월 기준 50% 진행됐다.",
+        "내년 하반기 시제품 생산과 켐코 설비를 활용한 중간재 양산을 거쳐 2028년 상반기 본격 가동하며 연산은 약 14톤이다.",
+        "중국 공급 비중이 91%에 달하는 상황에서 록히드마틴과 오프테이크 계약을 맺어 공급망 다변화에 기여할 전망이다."
+      ],
+      "category": "장비/소재/부품",
+      "tags": [
+        "게르마늄",
+        "공급망 국산화",
+        "부산물 정제",
+        "오프테이크",
+        "희소금속"
+      ],
+      "companies": [
+        "고려아연",
+        "록히드마틴",
+        "켐코"
+      ],
+      "event_type": "설비 투자",
+      "confirmed": true,
+      "parties": [
+        "고려아연",
+        "록히드마틴"
+      ],
+      "importance": 3,
+      "importance_reason": "설비 투자 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-29T03:00:04Z",
+      "updated_at": "2026-11-29T03:00:04Z",
+      "articles": [
+        {
+          "key": "f55adec610e29604",
+          "title": "[르포] 버려지던 '반도체·방산' 광물 국산화…고려아연 제련소 가보니",
+          "url": "https://zdnet.co.kr/view/?no=20261129000849",
+          "source": "ZDNet Korea",
+          "lang": "ko",
+          "published_at": "2026-11-29T03:00:04Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
     },
     {
       "id": "c20261129-1741",
@@ -67511,161 +67788,6 @@
       ],
       "type_checked": true,
       "importance_raw": 2
-    },
-    {
-      "id": "c20261103-0379",
-      "headline": "삼성전자, 삼성디스플레이의 TCL CSOT 지분 10.16% 인수",
-      "summary": [
-        "삼성전자가 삼성디스플레이가 보유한 TCL CSOT 지분 10.16%를 약 9억6천만 달러에 인수하기로 했다.",
-        "삼성디스플레이는 2020년 수원 LCD 공장 매각 때 받은 지분을 정리하며 LCD 사업에서 완전히 철수한 상태다.",
-        "삼성전자는 LCD TV 패널 공급망을 안정적으로 확보하고 TCL CSOT와의 전략적 협력을 강화하는 효과를 노린다."
-      ],
-      "category": "정책/무역",
-      "tags": [
-        "TCL CSOT",
-        "LCD 패널",
-        "지분 인수",
-        "전략적 협력"
-      ],
-      "companies": [
-        "삼성전자",
-        "삼성디스플레이",
-        "TCL CSOT"
-      ],
-      "event_type": "인수합병",
-      "confirmed": true,
-      "parties": [
-        "삼성전자",
-        "삼성디스플레이",
-        "TCL CSOT"
-      ],
-      "importance": 3,
-      "importance_reason": "인수합병 2점, 관심 기업(삼성전자, 삼성디스플레이) +1 → 3점",
-      "status": "summarized",
-      "needs_summary": false,
-      "attempts": 0,
-      "region": "both",
-      "first_seen": "2026-10-30T08:59:58Z",
-      "updated_at": "2026-10-30T11:35:51Z",
-      "articles": [
-        {
-          "key": "fe29a4a60a1a69a3",
-          "title": "삼성전자, 삼성디스플레이 보유 중국 TCL CSOT 지분 전량 인수",
-          "url": "https://www.etnews.com/20261030000343",
-          "source": "전자신문",
-          "lang": "ko",
-          "published_at": "2026-10-30T08:59:58Z"
-        },
-        {
-          "key": "862b1c5e1d5b545a",
-          "title": "Samsung Electronics to acquire Samsung Display's entire stake in TCL CSOT for $960 million",
-          "url": "https://www.oled-info.com/samsung-electronics-acquire-samsung-displays-entire-stake-tcl-csot-960-million",
-          "source": "OLED-info",
-          "lang": "en",
-          "published_at": "2026-10-30T11:35:51Z"
-        }
-      ],
-      "type_checked": true,
-      "importance_raw": 3
-    },
-    {
-      "id": "c20261103-0378",
-      "headline": "마벨, 루멘텀 인수 추진…약 1150억 달러 규모 광통신 결합",
-      "summary": [
-        "마벨이 루멘텀을 전량 주식 교환 방식으로 인수하기로 합의했다고 기사는 전했다.",
-        "기업가치는 약 1150억 달러로 제시됐으며, 2028년 상반기 완료가 예상되고 주주·규제 승인이 필요하다.",
-        "AI 데이터센터 연결성과 실리콘 포토닉스 역량을 강화하는 움직임으로, 광통신 분야 재편 신호로 읽힌다."
-      ],
-      "category": "실적/투자/시장",
-      "tags": [
-        "광통신",
-        "실리콘 포토닉스",
-        "AI 데이터센터",
-        "인수합병",
-        "첨단 패키징"
-      ],
-      "companies": [
-        "마벨",
-        "루멘텀",
-        "인텔",
-        "온세미",
-        "SK하이닉스",
-        "삼성전자",
-        "퓨리오사AI"
-      ],
-      "event_type": "인수합병",
-      "confirmed": true,
-      "parties": [
-        "마벨",
-        "루멘텀"
-      ],
-      "importance": 2,
-      "importance_reason": "인수합병 2점",
-      "status": "summarized",
-      "needs_summary": false,
-      "attempts": 0,
-      "region": "en",
-      "first_seen": "2026-10-30T07:01:27Z",
-      "updated_at": "2026-10-30T07:01:27Z",
-      "articles": [
-        {
-          "key": "97c635c2a69bd7af",
-          "title": "Chip Industry Week In Review",
-          "url": "https://semiengineering.com/chip-industry-week-in-review-162/",
-          "source": "Semiconductor Engineering",
-          "lang": "en",
-          "published_at": "2026-10-30T07:01:27Z"
-        }
-      ],
-      "type_checked": true,
-      "importance_raw": 2
-    },
-    {
-      "id": "c20261103-0377",
-      "headline": "삼성디스플레이 3분기 흑자 확대, 4분기는 제한적 개선 전망",
-      "summary": [
-        "삼성디스플레이는 2026년 3분기 매출 60억 달러, 영업이익 8.2억 달러를 기록했다고 발표했다.",
-        "중소형은 애플 신형 아이폰(폴더블 포함) 패널 공급이 늘었고, 대형 QD-OLED는 게이밍 모니터 수요에 힘입어 판매가 늘었다.",
-        "고부가 모바일과 게이밍 모니터 수요가 실적을 떠받쳤으나, 기사에서는 4분기 개선 폭이 제한적일 것으로 전망됐다."
-      ],
-      "category": "디스플레이",
-      "tags": [
-        "폴더블 OLED",
-        "QD-OLED",
-        "아이폰 폴더블",
-        "게이밍 모니터",
-        "3분기 실적"
-      ],
-      "companies": [
-        "삼성디스플레이",
-        "삼성전자",
-        "애플"
-      ],
-      "event_type": "실적",
-      "confirmed": true,
-      "parties": [
-        "삼성디스플레이"
-      ],
-      "importance": 4,
-      "importance_reason": "실적 3점, 관심 기업(삼성디스플레이) +1 → 4점",
-      "status": "summarized",
-      "needs_summary": false,
-      "attempts": 0,
-      "region": "en",
-      "first_seen": "2026-10-30T06:00:00Z",
-      "updated_at": "2026-10-30T06:00:00Z",
-      "articles": [
-        {
-          "key": "2df4817798134843",
-          "title": "Samsung Display posts higher profits in Q3 2026 on high-end smartphone and gaming monitor OLED demand, but expects limited improvement in Q4",
-          "url": "https://www.oled-info.com/samsung-display-posts-higher-profits-q3-2026-high-end-smartphone-and-gaming",
-          "source": "OLED-info",
-          "lang": "en",
-          "published_at": "2026-10-30T06:00:00Z"
-        }
-      ],
-      "type_checked": true,
-      "importance_raw": 4
     }
   ]
 }
