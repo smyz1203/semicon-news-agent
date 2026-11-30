@@ -1,34 +1,5 @@
 [
   {
-    "at": "2026-11-20T22:01:45Z",
-    "collected": 672,
-    "new": 8,
-    "relevant": 1,
-    "groups": 1,
-    "deferred": 0,
-    "irrelevant_by_ai": 0,
-    "new_issues": 1,
-    "summarized": 1,
-    "resummarized": 0,
-    "classified": 0,
-    "pending": 0,
-    "failed": 0,
-    "sources_ok": 18,
-    "sources_total": 18,
-    "ai_model": "claude/claude-haiku-5-5",
-    "ai_calls": 7,
-    "tokens": {
-      "calls": 7,
-      "input": 2697,
-      "output": 944,
-      "cache_write": 7060,
-      "cache_read": 6558
-    },
-    "cost_usd": 0.0017,
-    "ai_stopped": null,
-    "alerts": []
-  },
-  {
     "at": "2026-11-20T23:00:00Z",
     "collected": 653,
     "new": 23,
@@ -2896,6 +2867,35 @@
       "cache_read": 14120
     },
     "cost_usd": 0.005,
+    "ai_stopped": null,
+    "alerts": []
+  },
+  {
+    "at": "2026-11-30T03:28:00Z",
+    "collected": 396,
+    "new": 253,
+    "relevant": 26,
+    "groups": 25,
+    "deferred": 0,
+    "irrelevant_by_ai": 9,
+    "new_issues": 15,
+    "summarized": 16,
+    "resummarized": 1,
+    "classified": 0,
+    "pending": 0,
+    "failed": 0,
+    "sources_ok": 18,
+    "sources_total": 18,
+    "ai_model": "claude/claude-haiku-5-5",
+    "ai_calls": 50,
+    "tokens": {
+      "calls": 50,
+      "input": 86049,
+      "output": 22577,
+      "cache_write": 13421,
+      "cache_read": 93991
+    },
+    "cost_usd": 0.0225,
     "ai_stopped": null,
     "alerts": []
   }

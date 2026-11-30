@@ -12272,6 +12272,49 @@
       ],
       "type_checked": true,
       "importance_raw": 2
+    },
+    {
+      "id": "c20261103-0382",
+      "headline": "삼성전자·SK하이닉스 영업이익 급증, 대규모 투자 시사",
+      "summary": [
+        "삼성전자와 SK하이닉스가 최근 석 달간 107조원, 83조원의 영업이익을 기록했다.",
+        "증권가 전망을 종합하면 올해 두 회사의 합산 영업이익은 640조~650조원에 달한다.",
+        "이는 지난해 국내총생산의 약 24%에 해당하며, 반도체 업황 호황이 대규모 투자 여력으로 이어질 수 있음을 보여준다."
+      ],
+      "category": "실적/투자/시장",
+      "tags": [
+        "영업이익",
+        "성과급",
+        "반도체 호황",
+        "설비 투자"
+      ],
+      "companies": [
+        "삼성전자",
+        "SK하이닉스"
+      ],
+      "event_type": "시장 전망·통계",
+      "confirmed": false,
+      "parties": [],
+      "importance": 1,
+      "importance_reason": "시장 전망·통계 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-10-30T22:00:00Z",
+      "updated_at": "2026-10-30T22:00:00Z",
+      "articles": [
+        {
+          "key": "848cab4eeeefa6c9",
+          "title": "[ET톡] 이제 다시 투자의 시간",
+          "url": "https://www.etnews.com/20261030000215",
+          "source": "전자신문",
+          "lang": "ko",
+          "published_at": "2026-10-30T22:00:00Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
     }
   ]
 }

@@ -1,7 +1,735 @@
 {
   "version": 1,
-  "updated_at": "2026-11-29T21:47:36Z",
+  "updated_at": "2026-11-30T03:28:00Z",
   "issues": [
+    {
+      "id": "c20261130-1766",
+      "headline": "K-반도체 메모리 우위 유지 골든타임 1~2년 경고",
+      "summary": [
+        "연합뉴스는 D램·HBM·낸드 등 한국이 앞선 메모리 분야의 우위 수성을 위한 골든타임이 1~2년이라고 보도했다.",
+        "기사 본문이 일부만 제공되어 구체적인 수치나 세부 대응 방안은 확인되지 않는다.",
+        "메모리 우위가 흔들릴 수 있다는 위기 경고인 만큼 국내 반도체 업계의 경쟁력 대응이 관건이 될 전망이다."
+      ],
+      "category": "메모리",
+      "tags": [
+        "D램",
+        "HBM",
+        "낸드",
+        "K-반도체",
+        "골든타임"
+      ],
+      "companies": [],
+      "event_type": "시장 전망·통계",
+      "confirmed": true,
+      "parties": [],
+      "importance": 2,
+      "importance_reason": "시장 전망·통계 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-30T03:00:08Z",
+      "updated_at": "2026-11-30T03:00:08Z",
+      "articles": [
+        {
+          "key": "ee7cf551a1843a7f",
+          "title": "\"D램·HBM·낸드 수성 골든타임 1~2년…K-반도체 위기 경고\"",
+          "url": "https://www.yna.co.kr/view/AKR20261130086600017",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-30T03:00:08Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261127-1714",
+      "headline": "한은, 반도체 호황의 국내 파급 제한과 미국 수요 리스크 경고",
+      "summary": [
+        "한국은행이 최근 반도체 호황이 특정 국가·품목에 의존하고 성과도 특정 산업과 기업에 쏠려 있다고 진단했다.",
+        "기사 본문이 짧아 구체적 수치와 일정은 확인되지 않았으며, 국내 파급 효과가 제한적이라는 평가가 중심이다.",
+        "미국 수요가 꺾일 경우 메모리 중심 반도체 호황에 큰 충격이 올 수 있어 공급망 집중 리스크를 점검할 필요가 있다."
+      ],
+      "category": "실적/투자/시장",
+      "tags": [
+        "반도체 호황",
+        "메모리 반도체",
+        "미국 수요",
+        "수출 의존도",
+        "경기 리스크"
+      ],
+      "companies": [
+        "삼성전자",
+        "SK하이닉스"
+      ],
+      "event_type": "시장 전망·통계",
+      "confirmed": true,
+      "parties": [],
+      "importance": 2,
+      "importance_reason": "시장 전망·통계 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "both",
+      "first_seen": "2026-11-27T08:40:40Z",
+      "updated_at": "2026-11-30T03:00:02Z",
+      "articles": [
+        {
+          "key": "15903f3e5763d06f",
+          "title": "Bank of Korea flags risks to memory chip boom",
+          "url": "https://www.digitimes.com/news/a20261127VL213/memory-exports-financing-investment-2027-2028.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-27T08:40:40Z"
+        },
+        {
+          "key": "f0c72e4041dcd1ce",
+          "title": "한은 \"반도체 호황 국내파급 제한적…미국 수요 꺾이면 큰 충격\"",
+          "url": "https://www.yna.co.kr/view/AKR20261130080800002",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-30T03:00:02Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261130-1765",
+      "headline": "미국 AI칩 통제에 조호르·싱가포르 데이터센터 성장 우려",
+      "summary": [
+        "미국의 AI칩 수출 통제가 말레이시아 조호르와 싱가포르의 데이터센터 성장을 위협한다는 보도가 나왔다.",
+        "기사 본문이 사실상 비어 있어 구체적 규제 내용과 수치, 일정은 확인되지 않는다.",
+        "관련 지역 데이터센터 투자가 위축되면 AI반도체 수요와 공급망 전략에도 영향을 줄 수 있다."
+      ],
+      "category": "정책/무역",
+      "tags": [
+        "AI칩 수출통제",
+        "데이터센터",
+        "조호르",
+        "싱가포르"
+      ],
+      "companies": [],
+      "event_type": "시장 전망·통계",
+      "confirmed": false,
+      "parties": [],
+      "importance": 1,
+      "importance_reason": "시장 전망·통계 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-30T02:45:55Z",
+      "updated_at": "2026-11-30T02:45:55Z",
+      "articles": [
+        {
+          "key": "5f2ae4b0e27936fb",
+          "title": "US AI chip controls put Johor-Singapore data center growth at risk",
+          "url": "https://www.digitimes.com/news/a20261130PD218/data-center-exports-capacity-investment-johor.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-30T02:45:55Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261130-1764",
+      "headline": "광에이온, 단일칩 RGB 마이크로LED 모듈로 AR 안경 시장 공략",
+      "summary": [
+        "광에이온이 단일칩 RGB 마이크로LED 모듈을 앞세워 프리미엄 AR 안경 시장을 겨냥하고 있다.",
+        "기사 본문이 제한적이라 구체적인 출시 일정이나 수치는 확인되지 않는다.",
+        "고해상도 소형 디스플레이 수요가 늘어나는 AR 기기 시장에서 부품 경쟁이 강화될 것으로 보인다."
+      ],
+      "category": "디스플레이",
+      "tags": [
+        "마이크로LED",
+        "RGB 마이크로LED",
+        "AR 안경",
+        "단일칩 모듈"
+      ],
+      "companies": [
+        "광에이온"
+      ],
+      "event_type": "업계 일반",
+      "confirmed": false,
+      "parties": [
+        "광에이온"
+      ],
+      "importance": 1,
+      "importance_reason": "업계 일반 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-30T02:35:46Z",
+      "updated_at": "2026-11-30T02:35:46Z",
+      "articles": [
+        {
+          "key": "0f8341276dd941ff",
+          "title": "Lite-On targets premium AR glasses market with single-chip RGB microLED modules",
+          "url": "https://www.digitimes.com/news/a20261130PD213/microled-lite-on-smart-glasses-ar-glasses-ar.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-30T02:35:46Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261130-1763",
+      "headline": "이에스티, 반도체 중심 포트폴리오 재편과 Qual 대응 확대",
+      "summary": [
+        "이에스티가 상장 후 첫 분기보고서를 공개하며 사업 구조를 점검했다.",
+        "반도체 중심 포트폴리오 확대와 추가 Qual 45건 대응을 추진하고 있다고 밝혔다.",
+        "정전척 공급 역량을 키워 중장기 성장 기반을 다지려는 움직임이다."
+      ],
+      "category": "장비/소재/부품",
+      "tags": [
+        "정전척",
+        "ESC",
+        "Qual",
+        "포트폴리오 재편",
+        "분기보고서"
+      ],
+      "companies": [
+        "이에스티"
+      ],
+      "event_type": "실적",
+      "confirmed": true,
+      "parties": [
+        "이에스티"
+      ],
+      "importance": 3,
+      "importance_reason": "실적 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-30T02:34:14Z",
+      "updated_at": "2026-11-30T02:34:14Z",
+      "articles": [
+        {
+          "key": "6486f7f7367fb3b0",
+          "title": "이에스티, 반도체 중심 포트폴리오 재편 가속… 추가 Qual 45건 대응",
+          "url": "https://www.dt.co.kr/article/12097951",
+          "source": "디지털타임스",
+          "lang": "ko",
+          "published_at": "2026-11-30T02:34:14Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
+    },
+    {
+      "id": "c20261130-1762",
+      "headline": "아마존, 자체 AI 칩 트레이니움 외부 판매 추진",
+      "summary": [
+        "아마존이 클라우드 내부용이던 자체 AI 칩 트레이니움을 외부 기업 데이터센터에 직접 판매하는 전략을 마련 중이다.",
+        "첫 공급 시점은 2027년 말로 예상되며, 초기에는 완제품 시스템 형태로 판매할 계획이다.",
+        "엔비디아 중심 AI 반도체 시장에 도전하는 움직임으로, 소프트웨어 생태계 확보가 핵심 과제로 꼽힌다."
+      ],
+      "category": "AI반도체",
+      "tags": [
+        "트레이니움",
+        "AI반도체",
+        "엔비디아",
+        "CUDA",
+        "트레이니움3"
+      ],
+      "companies": [
+        "아마존",
+        "AWS",
+        "엔비디아",
+        "앤트로픽",
+        "데카트AI"
+      ],
+      "event_type": "수주·공급",
+      "confirmed": false,
+      "parties": [
+        "아마존"
+      ],
+      "importance": 2,
+      "importance_reason": "수주·공급 3점, 미확정 -1 → 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-30T02:23:06Z",
+      "updated_at": "2026-11-30T02:23:06Z",
+      "articles": [
+        {
+          "key": "b751b4a0f2280ff4",
+          "title": "아마존, 자체 AI 칩 외부 판매 추진…엔비디아에 도전장",
+          "url": "https://zdnet.co.kr/view/?no=20261130101041",
+          "source": "ZDNet Korea",
+          "lang": "ko",
+          "published_at": "2026-11-30T02:23:06Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261130-1761",
+      "headline": "엔비디아, 네오클라우드 GPU 배분 기준 강화",
+      "summary": [
+        "엔비디아가 네오클라우드 업체에 고객사 명단과 GPU 연산 요구량 제출을 요구하고 있다고 보도됐다.",
+        "데이터센터 건설이 지연되면 배정한 GPU 물량을 회수할 수 있으며 장기 컴퓨팅 계약 확보 여부도 확인한다.",
+        "미국 수출통제 규정 강화와 맞물려 클라우드를 통한 해외 미국산 반도체 이용까지 규제 대상이 되었다."
+      ],
+      "category": "AI반도체",
+      "tags": [
+        "GPU 배분",
+        "네오클라우드",
+        "데이터센터",
+        "수출통제",
+        "장기 컴퓨팅 계약"
+      ],
+      "companies": [
+        "엔비디아",
+        "코어위브"
+      ],
+      "event_type": "수주·공급",
+      "confirmed": false,
+      "parties": [
+        "엔비디아"
+      ],
+      "importance": 2,
+      "importance_reason": "수주·공급 3점, 미확정 -1 → 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-30T02:21:21Z",
+      "updated_at": "2026-11-30T02:21:21Z",
+      "articles": [
+        {
+          "key": "6a213d0f97f5d757",
+          "title": "\"엔비디아, 네오클라우드 GPU 배분 기준 강화\"",
+          "url": "https://zdnet.co.kr/view/?no=20261130101436",
+          "source": "ZDNet Korea",
+          "lang": "ko",
+          "published_at": "2026-11-30T02:21:21Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261130-1760",
+      "headline": "주간 반도체 뉴스 요약: 메모리 장기 계약·인텔 18A 수율",
+      "summary": [
+        "메모리 업체들이 다년 공급 계약을 체결했다는 소식과 인텔 18A 공정의 수율이 70%에 도달했다는 내용이 보도됐다.",
+        "기사 본문이 제공되지 않아 계약 상대방, 규모, 기간 등 구체적 수치는 확인할 수 없다.",
+        "다만 장기 계약과 공정 수율 개선은 메모리 공급 안정성과 파운드리 경쟁 구도에 의미 있는 신호로 볼 수 있다."
+      ],
+      "category": "실적/투자/시장",
+      "tags": [
+        "다년 공급 계약",
+        "인텔 18A",
+        "수율",
+        "메모리"
+      ],
+      "companies": [
+        "인텔"
+      ],
+      "event_type": "수주·공급",
+      "confirmed": false,
+      "parties": [],
+      "importance": 2,
+      "importance_reason": "수주·공급 3점, 미확정 -1 → 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-30T02:20:40Z",
+      "updated_at": "2026-11-30T02:20:40Z",
+      "articles": [
+        {
+          "key": "df1b7333fd1a5b40",
+          "title": "Weekly news roundup: Memory giants strike multi-year deals; Intel 18A hits 70% yield",
+          "url": "https://www.digitimes.com/news/a20261130VL200/weekly-news-roundup-micron-samsung-sk-hynix-intel-capacity-demand-2026.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-30T02:20:40Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261130-1759",
+      "headline": "엔비디아 동남아 수출 불확실성, ASIC 경쟁과 TSMC 생산능력 쟁탈",
+      "summary": [
+        "엔비디아의 동남아시아 수출 전망이 불투명해졌다는 보도가 나왔다.",
+        "기사 본문은 출처 표기만 있어 구체적 수치와 일정은 확인되지 않는다.",
+        "ASIC 경쟁사들이 TSMC 생산능력을 노리고 있어 AI 반도체 공급망 변수로 주목된다."
+      ],
+      "category": "AI반도체",
+      "tags": [
+        "AI반도체",
+        "ASIC",
+        "TSMC 생산능력",
+        "동남아 수출",
+        "수출 불확실성"
+      ],
+      "companies": [
+        "엔비디아",
+        "TSMC"
+      ],
+      "event_type": "시장 전망·통계",
+      "confirmed": false,
+      "parties": [],
+      "importance": 1,
+      "importance_reason": "시장 전망·통계 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-30T02:10:15Z",
+      "updated_at": "2026-11-30T02:10:15Z",
+      "articles": [
+        {
+          "key": "51109c901f9b685b",
+          "title": "Nvidia Southeast Asia exports face uncertainty as ASIC rivals eye TSMC capacity",
+          "url": "https://www.digitimes.com/news/a20261130PD200/nvidia-capacity-2026-asic-tsmc.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-30T02:10:15Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261130-1758",
+      "headline": "미국 대중 반도체 규제, TSMC·삼성·엔비디아 공급 차질 확대",
+      "summary": [
+        "미국의 대중국 첨단 반도체 수출 규제가 파운드리와 유통망을 넘어 AI 데이터센터 공급망 전반으로 번지고 있다.",
+        "TSMC는 16나노 이하 공정 주문을 제한했고, 삼성전자는 일부 중국향 출하를 보류했으며 엔비디아는 동남아 4개국 AI 서버 출하를 중단한 것으로 알려졌다.",
+        "중국 AI 반도체 생태계의 공급 제약이 커지고 글로벌 기업들의 대응 부담도 늘어날 것으로 보인다."
+      ],
+      "category": "정책/무역",
+      "tags": [
+        "수출규제",
+        "AI반도체",
+        "16나노 공정",
+        "AI서버",
+        "공급망"
+      ],
+      "companies": [
+        "TSMC",
+        "삼성전자",
+        "엔비디아"
+      ],
+      "event_type": "정책·규제·법",
+      "confirmed": true,
+      "parties": [
+        "TSMC",
+        "삼성전자",
+        "엔비디아"
+      ],
+      "importance": 5,
+      "importance_reason": "정책·규제·법 4점, 관심 기업(삼성전자) +1 → 5점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-30T02:00:00Z",
+      "updated_at": "2026-11-30T02:00:00Z",
+      "articles": [
+        {
+          "key": "af4e064dfb6a3c18",
+          "title": "中 AI 반도체 숨통 조이는 美…TSMC·삼성·엔비디아까지 규제 파장",
+          "url": "https://www.epnc.co.kr/news/articleView.html?idxno=410457",
+          "source": "테크월드뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-30T02:00:00Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 5
+    },
+    {
+      "id": "c20261130-1757",
+      "headline": "빅테크 선급금 행렬, 메모리 공급 부족 장기화 전망",
+      "summary": [
+        "빅테크 고객사들이 공급과잉 우려에도 선급금을 내고 장기공급계약을 맺고 있다.",
+        "2028~2029년 물량 확보에 나서는 흐름이 기사에 언급됐다.",
+        "HBM 생산 확대로 범용 D램 공급이 줄어 메모리 부족이 이어질 수 있다는 분석이다."
+      ],
+      "category": "메모리",
+      "tags": [
+        "선급금",
+        "장기공급계약",
+        "HBM",
+        "범용 D램",
+        "메모리 부족"
+      ],
+      "companies": [
+        "KB증권"
+      ],
+      "event_type": "시장 전망·통계",
+      "confirmed": true,
+      "parties": [],
+      "importance": 2,
+      "importance_reason": "시장 전망·통계 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-30T01:59:54Z",
+      "updated_at": "2026-11-30T01:59:54Z",
+      "articles": [
+        {
+          "key": "0861ed81580c7fc4",
+          "title": "공급과잉 우려에도 선급금 내는 빅테크…KB證 “메모리 부족 장기화”",
+          "url": "https://www.dt.co.kr/article/12097918",
+          "source": "디지털타임스",
+          "lang": "ko",
+          "published_at": "2026-11-30T01:59:54Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261130-1756",
+      "headline": "SK하이닉스, TSMC 3나노 인재 영입 추진해 맞춤형 HBM 확대",
+      "summary": [
+        "SK하이닉스가 TSMC의 3나노 공정 인력을 확보하려는 움직임이 보도됐다.",
+        "기사 본문이 사실상 비어 있어 인원 규모나 채용 일정 등 구체 내용은 확인되지 않는다.",
+        "맞춤형 HBM 확대를 위한 인력 확보 시도로, 기판 설계 역량 강화 의미가 있다."
+      ],
+      "category": "메모리",
+      "tags": [
+        "HBM",
+        "맞춤형 HBM",
+        "3나노",
+        "인재 영입"
+      ],
+      "companies": [
+        "SK하이닉스",
+        "TSMC"
+      ],
+      "event_type": "채용·인력",
+      "confirmed": false,
+      "parties": [
+        "SK하이닉스",
+        "TSMC"
+      ],
+      "importance": 2,
+      "importance_reason": "채용·인력 2점, 관심 기업(SK하이닉스) +1, 미확정 -1 → 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-30T01:51:41Z",
+      "updated_at": "2026-11-30T01:51:41Z",
+      "articles": [
+        {
+          "key": "7f3229f75595986f",
+          "title": "SK Hynix targets TSMC 3nm talent for customized HBM expansion",
+          "url": "https://www.digitimes.com/news/a20261130PD208/sk-hynix-hbm-3nm-tsmc-talent.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-30T01:51:41Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261130-1755",
+      "headline": "에이직랜드, 펀진과 항공우주·피지컬 AI 반도체 협력",
+      "summary": [
+        "에이직랜드가 AI 솔루션 기업 펀진과 항공우주·피지컬 AI 분야 반도체 개발 협력에 나섰다.",
+        "기사에 공개된 협력 세부 일정과 투자 규모는 확인되지 않았다.",
+        "ASIC 설계 업체의 응용 분야 확장으로 AI 반도체 수요처 다변화 흐름을 보여준다."
+      ],
+      "category": "AI반도체",
+      "tags": [
+        "ASIC",
+        "피지컬 AI",
+        "항공우주 반도체",
+        "차세대 반도체"
+      ],
+      "companies": [
+        "에이직랜드",
+        "펀진"
+      ],
+      "event_type": "업계 일반",
+      "confirmed": true,
+      "parties": [
+        "에이직랜드",
+        "펀진"
+      ],
+      "importance": 2,
+      "importance_reason": "업계 일반 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-30T00:32:24Z",
+      "updated_at": "2026-11-30T00:32:24Z",
+      "articles": [
+        {
+          "key": "c45b40591f58572c",
+          "title": "에이직랜드, 펀진과 항공우주·피지컬 AI 반도체 개발 협력",
+          "url": "https://www.inews24.com/view/2031696",
+          "source": "아이뉴스24",
+          "lang": "ko",
+          "published_at": "2026-11-30T00:32:24Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261130-1754",
+      "headline": "타타, 인도 칩 패키징 확장 추진…미국 정책 리스크 부각",
+      "summary": [
+        "타타그룹이 인도에서 칩 패키징 사업 확장을 추진하는 것으로 보도됐다.",
+        "기사 본문은 사진 크레딧만 있어 구체적인 투자 규모와 일정은 확인되지 않는다.",
+        "미국 정책 위협이 인도의 기술 야망에 그림자를 드리운다는 점이 산업적 의미로 제기된다."
+      ],
+      "category": "파운드리/시스템반도체",
+      "tags": [
+        "칩 패키징",
+        "인도 반도체",
+        "미국 정책 리스크",
+        "타타"
+      ],
+      "companies": [
+        "타타그룹"
+      ],
+      "event_type": "설비 투자",
+      "confirmed": false,
+      "parties": [
+        "타타그룹"
+      ],
+      "importance": 2,
+      "importance_reason": "설비 투자 3점, 미확정 -1 → 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-29T23:51:14Z",
+      "updated_at": "2026-11-29T23:51:14Z",
+      "articles": [
+        {
+          "key": "a6c3575fdfb1429f",
+          "title": "India roundup: Tata advances chip packaging expansion as US policy threats cloud India's tech ambitions",
+          "url": "https://www.digitimes.com/news/a20261127VL202/india-roundup-data-expansion-infrastructure-manufacturing-packaging.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-29T23:51:14Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261130-1753",
+      "headline": "삼성디스플레이 확장·LG디스플레이 후퇴, OLED 투자 방향 엇갈려",
+      "summary": [
+        "삼성디스플레이는 OLED 생산 확대를 이어가는 반면 LG디스플레이는 투자를 줄이는 흐름이 관측됐다.",
+        "기사 본문은 사진 크레딧만 있어 구체적 투자 규모나 일정, 수치는 확인되지 않는다.",
+        "두 기업의 상반된 OLED 투자 전략은 국내 디스플레이 업계의 경쟁 구도 변화를 보여준다."
+      ],
+      "category": "디스플레이",
+      "tags": [
+        "OLED",
+        "투자 전략",
+        "생산 확대",
+        "디스플레이 업계"
+      ],
+      "companies": [
+        "삼성디스플레이",
+        "LG디스플레이"
+      ],
+      "event_type": "설비 투자",
+      "confirmed": false,
+      "parties": [
+        "삼성디스플레이",
+        "LG디스플레이"
+      ],
+      "importance": 3,
+      "importance_reason": "설비 투자 3점, 관심 기업(LG디스플레이, 삼성디스플레이) +1, 미확정 -1 → 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-29T23:49:53Z",
+      "updated_at": "2026-11-29T23:49:53Z",
+      "articles": [
+        {
+          "key": "57bbe12d957ec428",
+          "title": "Samsung Display expands as LG Display retreats, reflecting diverging OLED investment strategies",
+          "url": "https://www.digitimes.com/news/a20261127PD212/investment-sdc-lg-display-production-panel.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-29T23:49:53Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
+    },
+    {
+      "id": "c20261130-1752",
+      "headline": "삼성·SK 차세대 낸드 공개, 키옥시아·엔비디아 AI 메모리 보완 검증",
+      "summary": [
+        "삼성전자와 SK하이닉스가 저장용량과 전송속도를 높인 차세대 낸드플래시 기술을 공개할 예정이다.",
+        "일본 키옥시아는 엔비디아와 협력해 AI 서버의 메모리 용량 한계를 보완하는 기술을 검증하고 있다.",
+        "고적층 낸드의 활용 범위가 AI 메모리 영역으로 넓어지고 있다는 점이 산업적 의미다."
+      ],
+      "category": "메모리",
+      "tags": [
+        "차세대 낸드플래시",
+        "고적층",
+        "AI 서버",
+        "메모리 용량",
+        "HBM 보완"
+      ],
+      "companies": [
+        "삼성전자",
+        "SK하이닉스",
+        "키옥시아",
+        "엔비디아"
+      ],
+      "event_type": "업계 일반",
+      "confirmed": false,
+      "parties": [
+        "삼성전자",
+        "SK하이닉스",
+        "키옥시아",
+        "엔비디아"
+      ],
+      "importance": 2,
+      "importance_reason": "업계 일반 2점, 관심 기업(SK하이닉스, 삼성전자) +1, 미확정 -1 → 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-29T22:00:00Z",
+      "updated_at": "2026-11-29T22:00:00Z",
+      "articles": [
+        {
+          "key": "d0cb16bf75c88762",
+          "title": "삼성·SK는 낸드 고적층 경쟁…日 키옥시아·엔비디아는 HBM 보완",
+          "url": "https://www.inews24.com/view/2031425",
+          "source": "아이뉴스24",
+          "lang": "ko",
+          "published_at": "2026-11-29T22:00:00Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
     {
       "id": "c20261129-1750",
       "headline": "칩플레이션 속 OLED TV·모니터 시장 성장 전망",
@@ -2093,48 +2821,6 @@
       ],
       "type_checked": true,
       "importance_raw": 6
-    },
-    {
-      "id": "c20261127-1714",
-      "headline": "한국은행, 메모리 반도체 호황의 리스크 경고",
-      "summary": [
-        "한국은행이 메모리 반도체 호황에 따른 잠재 리스크를 짚었다는 보도가 나왔다.",
-        "다만 기사 본문에는 구체적인 수치나 일정, 세부 내용이 제시되어 있지 않다.",
-        "메모리 업황 과열 우려가 거시 금융 측면에서도 다뤄지고 있다는 점에서 업계 관심이 필요하다."
-      ],
-      "category": "실적/투자/시장",
-      "tags": [
-        "메모리 반도체",
-        "한국은행",
-        "업황 리스크",
-        "반도체 호황"
-      ],
-      "companies": [
-        "SK하이닉스"
-      ],
-      "event_type": "시장 전망·통계",
-      "confirmed": true,
-      "parties": [],
-      "importance": 2,
-      "importance_reason": "시장 전망·통계 2점",
-      "status": "summarized",
-      "needs_summary": false,
-      "attempts": 0,
-      "region": "en",
-      "first_seen": "2026-11-27T08:40:40Z",
-      "updated_at": "2026-11-27T08:40:40Z",
-      "articles": [
-        {
-          "key": "15903f3e5763d06f",
-          "title": "Bank of Korea flags risks to memory chip boom",
-          "url": "https://www.digitimes.com/news/a20261127VL213/memory-exports-financing-investment-2027-2028.html",
-          "source": "DigiTimes Asia",
-          "lang": "en",
-          "published_at": "2026-11-27T08:40:40Z"
-        }
-      ],
-      "type_checked": true,
-      "importance_raw": 2
     },
     {
       "id": "c20261127-1712",
@@ -67831,49 +68517,6 @@
       ],
       "type_checked": true,
       "importance_raw": 3
-    },
-    {
-      "id": "c20261103-0382",
-      "headline": "삼성전자·SK하이닉스 영업이익 급증, 대규모 투자 시사",
-      "summary": [
-        "삼성전자와 SK하이닉스가 최근 석 달간 107조원, 83조원의 영업이익을 기록했다.",
-        "증권가 전망을 종합하면 올해 두 회사의 합산 영업이익은 640조~650조원에 달한다.",
-        "이는 지난해 국내총생산의 약 24%에 해당하며, 반도체 업황 호황이 대규모 투자 여력으로 이어질 수 있음을 보여준다."
-      ],
-      "category": "실적/투자/시장",
-      "tags": [
-        "영업이익",
-        "성과급",
-        "반도체 호황",
-        "설비 투자"
-      ],
-      "companies": [
-        "삼성전자",
-        "SK하이닉스"
-      ],
-      "event_type": "시장 전망·통계",
-      "confirmed": false,
-      "parties": [],
-      "importance": 1,
-      "importance_reason": "시장 전망·통계 2점, 미확정 -1 → 1점",
-      "status": "summarized",
-      "needs_summary": false,
-      "attempts": 0,
-      "region": "ko",
-      "first_seen": "2026-10-30T22:00:00Z",
-      "updated_at": "2026-10-30T22:00:00Z",
-      "articles": [
-        {
-          "key": "848cab4eeeefa6c9",
-          "title": "[ET톡] 이제 다시 투자의 시간",
-          "url": "https://www.etnews.com/20261030000215",
-          "source": "전자신문",
-          "lang": "ko",
-          "published_at": "2026-10-30T22:00:00Z"
-        }
-      ],
-      "type_checked": true,
-      "importance_raw": 1
     }
   ]
 }
