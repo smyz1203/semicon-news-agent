@@ -12315,6 +12315,94 @@
       ],
       "type_checked": true,
       "importance_raw": 1
+    },
+    {
+      "id": "c20261103-0385",
+      "headline": "반도체 쏠림 우려, 알파벳·인텔 실적 경고음",
+      "summary": [
+        "알파벳과 인텔 관련 시장 경고음이 반도체 집중 투자의 위험성을 다시 부각시켰다.",
+        "기사 본문이 짧게 잘려 있어 구체적인 수치와 세부 일정은 확인되지 않는다.",
+        "투자자들은 반도체 비중 확대에 따른 분산 투자 필요성을 점검할 필요가 있다."
+      ],
+      "category": "실적/투자/시장",
+      "tags": [
+        "반도체 쏠림",
+        "투자 리스크",
+        "알파벳",
+        "인텔"
+      ],
+      "companies": [
+        "알파벳",
+        "인텔"
+      ],
+      "event_type": "시장 전망·통계",
+      "confirmed": false,
+      "parties": [],
+      "importance": 1,
+      "importance_reason": "시장 전망·통계 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-10-31T13:03:33Z",
+      "updated_at": "2026-10-31T13:03:33Z",
+      "articles": [
+        {
+          "key": "66fd578849050a17",
+          "title": "[박진우의 개미수다] ‘반도체 몰빵’ 괜찮을까…알파벳·인텔이 울린 경고음",
+          "url": "https://www.dt.co.kr/article/12092328",
+          "source": "디지털타임스",
+          "lang": "ko",
+          "published_at": "2026-10-31T13:03:33Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261103-0384",
+      "headline": "칭웨 테크, 3분기 매출 35% 급감과 증권당국 과징금 겹쳐",
+      "summary": [
+        "칭웨 테크놀로지가 2026년 3분기 매출 1,430만 달러로 35% 줄고 순손실 760만 달러를 기록했다.",
+        "1~3분기 누적 매출은 5,580만 달러, 순손실은 4,200만 달러이며 손실 대부분은 중국 증권당국 과징금 등 일회성 항목이다.",
+        "전자종이(ePaper) 수요 부진이 지속되고 연구개발비도 77% 줄어 사업 회복 전망에 부정적 신호다."
+      ],
+      "category": "실적/투자/시장",
+      "tags": [
+        "전자종이",
+        "ePaper",
+        "실적 악화",
+        "증권당국 과징금",
+        "연구개발 축소"
+      ],
+      "companies": [
+        "칭웨 테크놀로지"
+      ],
+      "event_type": "실적",
+      "confirmed": true,
+      "parties": [
+        "칭웨 테크놀로지"
+      ],
+      "importance": 3,
+      "importance_reason": "실적 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-10-31T08:32:13Z",
+      "updated_at": "2026-10-31T08:32:13Z",
+      "articles": [
+        {
+          "key": "5b53f1af15298ce6",
+          "title": "Qingyue's revenues drop 35% in Q3 2026, as four former executives are fined and banned by China's securities regulator",
+          "url": "https://www.oled-info.com/qingyues-revenues-drop-35-q3-2026-four-former-executives-are-fined-and-banned",
+          "source": "OLED-info",
+          "lang": "en",
+          "published_at": "2026-10-31T08:32:13Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
     }
   ]
 }
