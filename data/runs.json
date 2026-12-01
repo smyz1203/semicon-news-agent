@@ -1,34 +1,5 @@
 [
   {
-    "at": "2026-11-20T23:59:02Z",
-    "collected": 665,
-    "new": 3,
-    "relevant": 0,
-    "groups": 0,
-    "deferred": 0,
-    "irrelevant_by_ai": 0,
-    "new_issues": 0,
-    "summarized": 0,
-    "resummarized": 0,
-    "classified": 0,
-    "pending": 0,
-    "failed": 0,
-    "sources_ok": 18,
-    "sources_total": 18,
-    "ai_model": "claude/claude-haiku-5-5",
-    "ai_calls": 0,
-    "tokens": {
-      "calls": 0,
-      "input": 0,
-      "output": 0,
-      "cache_write": 0,
-      "cache_read": 0
-    },
-    "cost_usd": 0.0,
-    "ai_stopped": null,
-    "alerts": []
-  },
-  {
     "at": "2026-11-21T01:28:24Z",
     "collected": 658,
     "new": 17,
@@ -2898,5 +2869,36 @@
     "cost_usd": 0.0385,
     "ai_stopped": null,
     "alerts": []
+  },
+  {
+    "at": "2026-12-01T06:55:32Z",
+    "collected": 630,
+    "new": 459,
+    "relevant": 0,
+    "groups": 80,
+    "deferred": 80,
+    "irrelevant_by_ai": 0,
+    "new_issues": 0,
+    "summarized": 0,
+    "resummarized": 0,
+    "classified": 0,
+    "pending": 0,
+    "failed": 0,
+    "sources_ok": 18,
+    "sources_total": 18,
+    "ai_model": "claude/claude-haiku-5-5",
+    "ai_calls": 9,
+    "tokens": {
+      "calls": 9,
+      "input": 38556,
+      "output": 11415,
+      "cache_write": 2022,
+      "cache_read": 16176
+    },
+    "cost_usd": 0.01,
+    "ai_stopped": "크레딧 부족 또는 사용 한도 초과",
+    "alerts": [
+      "AI 중단: 크레딧 부족 또는 사용 한도 초과"
+    ]
   }
 ]

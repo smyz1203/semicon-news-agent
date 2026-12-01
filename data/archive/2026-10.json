@@ -12403,6 +12403,50 @@
       ],
       "type_checked": true,
       "importance_raw": 3
+    },
+    {
+      "id": "c20261103-0386",
+      "headline": "AI 서버용 MLCC 공급난 심화 전망, 베라 루빈 출하 영향",
+      "summary": [
+        "AI 추론 시장 확대로 AI 서버용 MLCC 공급 부족이 심해질 것이라는 전망이 나왔다.",
+        "엔비디아 차세대 AI 플랫폼 베라 루빈 출하가 본격화하고 AMD도 신규 AI 플랫폼용 고용량 제품 수요를 늘리는 것으로 전해졌다.",
+        "AI 서버 부품 수요가 MLCC 등 수동부품 시장의 타이트한 수급을 이끌 가능성이 크다."
+      ],
+      "category": "장비/소재/부품",
+      "tags": [
+        "MLCC",
+        "베라 루빈",
+        "AI 서버",
+        "공급난",
+        "AI 추론"
+      ],
+      "companies": [
+        "엔비디아",
+        "AMD"
+      ],
+      "event_type": "시장 전망·통계",
+      "confirmed": true,
+      "parties": [],
+      "importance": 2,
+      "importance_reason": "시장 전망·통계 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-10-31T21:00:00Z",
+      "updated_at": "2026-10-31T21:00:00Z",
+      "articles": [
+        {
+          "key": "409c8997d09ee760",
+          "title": "베라 루빈 출하 본격화…엔비디아發 MLCC 공급난 더 심해진다",
+          "url": "https://www.dt.co.kr/article/12092323",
+          "source": "디지털타임스",
+          "lang": "ko",
+          "published_at": "2026-10-31T21:00:00Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
     }
   ]
 }
