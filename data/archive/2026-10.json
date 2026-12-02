@@ -12447,6 +12447,61 @@
       ],
       "type_checked": true,
       "importance_raw": 2
+    },
+    {
+      "id": "c20261103-0380",
+      "headline": "마이크론, 대만 노조 갈등 속 5년치 연봉 보너스 제안",
+      "summary": [
+        "마이크론이 대만 생산직 직원들에게 5년치 연봉에 해당하는 보너스를 제안했다.",
+        "일부 대만 공장 노동조합은 추가 이익배분을 요구하며 노사 갈등이 이어지고 있다.",
+        "삼성전자·SK하이닉스 호황에 맞춘 인력 유출 방지 차원의 보상 경쟁으로 읽힌다."
+      ],
+      "category": "메모리",
+      "tags": [
+        "마이크론",
+        "노사갈등",
+        "보너스",
+        "인력유출",
+        "메모리"
+      ],
+      "companies": [
+        "마이크론",
+        "삼성전자",
+        "SK하이닉스"
+      ],
+      "event_type": "재무·주주",
+      "confirmed": true,
+      "parties": [
+        "마이크론"
+      ],
+      "importance": 2,
+      "importance_reason": "재무·주주 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "both",
+      "first_seen": "2026-10-30T11:44:03Z",
+      "updated_at": "2026-11-01T10:16:15Z",
+      "articles": [
+        {
+          "key": "f68debe1ad868762",
+          "title": "5 years’ worth of salary in bonuses given to 700 eligible Micron workers as company continues to battle union",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/5-years-worth-of-salary-in-bonuses-given-to-700-eligible-micron-workers-as-company-continues-to-battle-union-more-than-4-300-production-line-staff-to-receive-three-bonuses-of-more-than-usd31-000-plus-quarterly-profit-bonuses-starting-next-year",
+          "source": "Tom's Hardware",
+          "lang": "en",
+          "published_at": "2026-10-30T11:44:03Z"
+        },
+        {
+          "key": "1fcd3f31f7cf4626",
+          "title": "5년치 줘도 “삼전닉스처럼”…‘N% 전염병’에 마이크론도 휘청",
+          "url": "https://www.dt.co.kr/article/12092488",
+          "source": "디지털타임스",
+          "lang": "ko",
+          "published_at": "2026-11-01T10:16:15Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
     }
   ]
 }
