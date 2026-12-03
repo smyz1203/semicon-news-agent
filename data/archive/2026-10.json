@@ -12502,6 +12502,79 @@
       ],
       "type_checked": true,
       "importance_raw": 2
+    },
+    {
+      "id": "c20261103-0383",
+      "headline": "올트먼 방한, 삼성·SK와 AI 메모리 협력 강화",
+      "summary": [
+        "샘 올트먼 오픈AI CEO가 주말 방한해 삼성과 SK 경영진을 잇달아 만났다.",
+        "삼성은 31일 용인 삼성인력개발원에서 관계사 사장단 50여명과 AI 전략 간담회를 열었다.",
+        "메모리 공급 확보 경쟁 속에서 국내 메모리 기업의 협상력과 오픈AI와의 동맹이 강화되는 흐름이다."
+      ],
+      "category": "메모리",
+      "tags": [
+        "스타게이트",
+        "메모리 반도체",
+        "AI 인프라",
+        "오픈AI",
+        "AX"
+      ],
+      "companies": [
+        "삼성전자",
+        "SK하이닉스",
+        "오픈AI"
+      ],
+      "event_type": "경영진 교체",
+      "confirmed": true,
+      "parties": [
+        "삼성전자",
+        "SK하이닉스",
+        "오픈AI"
+      ],
+      "importance": 5,
+      "importance_reason": "경영진 교체 3점, 관심 기업(SK하이닉스, 삼성전자) +1, 매체 3곳 보도 +1 → 5점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "both",
+      "first_seen": "2026-10-31T05:04:26Z",
+      "updated_at": "2026-11-02T05:45:22Z",
+      "articles": [
+        {
+          "key": "177c4c1bd1dc2f48",
+          "title": "삼성 사장단, 올트먼에 'AI 다음 10년' 물었다…OpenAI 동맹 밀착 행보",
+          "url": "https://www.etnews.com/20261031000026",
+          "source": "전자신문",
+          "lang": "ko",
+          "published_at": "2026-10-31T05:04:26Z"
+        },
+        {
+          "key": "b0830fdf71900937",
+          "title": "삼성 사장단, 오픈AI 올트먼 초청…‘AI가 바꿀 10년’ 미래 전략 논의",
+          "url": "https://www.dt.co.kr/article/12092294",
+          "source": "디지털타임스",
+          "lang": "ko",
+          "published_at": "2026-10-31T05:15:26Z"
+        },
+        {
+          "key": "0be77c3ddf152a1d",
+          "title": "오픈 AI 올트먼, 삼성·SK 연쇄 회동…'스타게이트 동맹' 더 깊어진다",
+          "url": "https://www.etnews.com/20261101000066",
+          "source": "전자신문",
+          "lang": "ko",
+          "published_at": "2026-11-01T02:17:15Z"
+        },
+        {
+          "key": "16ea69b34be02af4",
+          "title": "Altman bets on Samsung, SK as AI race intensifies",
+          "url": "https://www.koreaherald.com/article/10922884",
+          "source": "Korea Herald",
+          "lang": "en",
+          "published_at": "2026-11-02T05:45:22Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 5
     }
   ]
 }
