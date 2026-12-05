@@ -6331,6 +6331,1179 @@
       ],
       "type_checked": true,
       "importance_raw": 0
+    },
+    {
+      "id": "c20261105-0507",
+      "headline": "중국 Big Fund III, 12인치 팹과 장비 인수에 투자 집중",
+      "summary": [
+        "중국 국가반도체산업투자基金 3기(Big Fund III)가 12인치 팹 투자와 장비 인수 쪽으로 방향을 틀었다는 보도다.",
+        "기사 본문은 출처 표기뿐이라 투자 규모와 구체 대상 기업, 일정은 확인되지 않는다.",
+        "공급망 공백을 메우려는 자국화 움직임으로, 국내 장비·소재 업계도 경쟁 구도 변화를 살펴볼 필요가 있다."
+      ],
+      "category": "정책/무역",
+      "tags": [
+        "Big Fund III",
+        "12인치 팹",
+        "반도체 장비 인수",
+        "공급망 자립",
+        "중국 반도체 투자"
+      ],
+      "companies": [
+        "중국 Big Fund III"
+      ],
+      "event_type": "설비 투자",
+      "confirmed": false,
+      "parties": [],
+      "importance": 2,
+      "importance_reason": "설비 투자 3점, 미확정 -1 → 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-05T04:13:23Z",
+      "updated_at": "2026-11-05T04:13:23Z",
+      "articles": [
+        {
+          "key": "7b89b526d5da68b1",
+          "title": "China's Big Fund III pivots to 12-inch chip fabs, equipment acquisitions to close semiconductor supply chain gaps",
+          "url": "https://www.digitimes.com/news/a20261105VL220/12-inch-equipment-big-fund-investment-manufacturing.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-05T04:13:23Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261103-0407",
+      "headline": "삼성디스플레이 차량용 OLED 부족에 리오토 신형 Mega LCD 탑재",
+      "summary": [
+        "리오토가 신형 Mega MPV 일부에 삼성디스플레이의 29인치 차량용 OLED 패널 부족으로 LCD를 탑재해 출하한다는 소식이다.",
+        "보도에 따르면 OLED 패널 수급 차질로 일부 차량은 LCD 디스플레이로 대체 출하되며, 구체적 물량과 기간은 확인되지 않았다.",
+        "차량용 OLED 수요가 공급을 앞지르고 있음을 보여주며, 삼성디스플레이의 차량용 공급 능력이 주목받을 수 있다."
+      ],
+      "category": "디스플레이",
+      "tags": [
+        "차량용 OLED",
+        "29인치 OLED",
+        "LCD 대체",
+        "공급 부족",
+        "Mega MPV"
+      ],
+      "companies": [
+        "삼성디스플레이",
+        "리오토"
+      ],
+      "event_type": "수주·공급",
+      "confirmed": true,
+      "parties": [
+        "삼성디스플레이",
+        "리오토"
+      ],
+      "importance": 4,
+      "importance_reason": "수주·공급 3점, 관심 기업(삼성디스플레이) +1 → 4점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-02T11:10:26Z",
+      "updated_at": "2026-11-05T03:50:00Z",
+      "articles": [
+        {
+          "key": "eb04dfb514faa6d7",
+          "title": "Li Auto to deliver some new Mega MPVs with LCD displays, due to a shortage of Samsung's 29-inch automotive OLED panels",
+          "url": "https://www.oled-info.com/li-auto-deliver-some-new-mega-mpvs-lcd-displays-due-shortage-samsungs-29-inch",
+          "source": "OLED-info",
+          "lang": "en",
+          "published_at": "2026-11-02T11:10:26Z"
+        },
+        {
+          "key": "7753b842f3093626",
+          "title": "SDC auto OLED shortage leads Li Auto to ship new Mega with LCDs",
+          "url": "https://www.digitimes.com/news/a20261105PD204/sdc-lcd-li-auto-automotive-display.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-05T03:50:00Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 4
+    },
+    {
+      "id": "c20261105-0506",
+      "headline": "모레, AMD MI355X가 B200 추론 성능 2배 주장",
+      "summary": [
+        "한국 AI 소프트웨어 기업 모레가 AMD MI355X의 추론 처리량 테스트 결과를 공개했다.",
+        "기사에 따르면 MI355X는 엔비디아 B200보다 추론 처리량이 두 배 넘게 높게 나타났다.",
+        "AI 추론 시장에서 엔비디아 외 GPU 선택지의 성능 경쟁력을 보여주는 사례로 볼 수 있다."
+      ],
+      "category": "AI반도체",
+      "tags": [
+        "MI355X",
+        "B200",
+        "AI추론",
+        "GPU"
+      ],
+      "companies": [
+        "모레",
+        "AMD",
+        "엔비디아"
+      ],
+      "event_type": "실적",
+      "confirmed": true,
+      "parties": [
+        "모레",
+        "AMD"
+      ],
+      "importance": 3,
+      "importance_reason": "실적 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-05T03:28:21Z",
+      "updated_at": "2026-11-05T03:28:21Z",
+      "articles": [
+        {
+          "key": "5a7eec1c062ecc66",
+          "title": "South Korea's Moreh claims AMD MI355X delivers over twice Nvidia B200's inference throughput",
+          "url": "https://www.digitimes.com/news/a20261105VL217/moreh-amd-nvidia-software-government.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-05T03:28:21Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
+    },
+    {
+      "id": "c20261105-0505",
+      "headline": "네이버클라우드, 인텔 비용 부담에 AMD EPYC 확대",
+      "summary": [
+        "네이버클라우드가 AMD EPYC 서버 CPU 사용을 늘리고 있다는 보도가 나왔다.",
+        "기사 본문은 사진 설명 한 줄뿐이라 구체적인 물량이나 계약 규모는 확인되지 않는다.",
+        "인텔 CPU 비용 부담이 전환 배경으로 언급되어 서버 CPU 시장 경쟁 구도 변화에 참고할 만하다."
+      ],
+      "category": "AI반도체",
+      "tags": [
+        "AMD EPYC",
+        "서버 CPU",
+        "인텔",
+        "클라우드 인프라"
+      ],
+      "companies": [
+        "네이버클라우드",
+        "AMD",
+        "인텔"
+      ],
+      "event_type": "수주·공급",
+      "confirmed": false,
+      "parties": [
+        "네이버클라우드",
+        "AMD"
+      ],
+      "importance": 2,
+      "importance_reason": "수주·공급 3점, 미확정 -1 → 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-05T03:28:00Z",
+      "updated_at": "2026-11-05T03:28:00Z",
+      "articles": [
+        {
+          "key": "8e3740cab293f7b5",
+          "title": "Naver Cloud ramps up use of AMD EPYC, citing high Intel CPU costs",
+          "url": "https://www.digitimes.com/news/a20261105PD209/cloud-naver-amd-intel-cpu.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-05T03:28:00Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261105-0504",
+      "headline": "ELAN·Thunder Tiger·Gallopwave, 국산 AI 드론용 칩 11종 협력",
+      "summary": [
+        "ELAN, Thunder Tiger, Gallopwave가 AI 드론용 칩 11종을 국산으로 개발하기로 협력했다.",
+        "기사 본문이 제목과 출처 표기뿐이라 칩의 세부 사양, 일정, 계약 조건은 확인되지 않는다.",
+        "대만 기업 간 AI 드론 칩 공급망 협업으로, 드론 반도체 생태계 동향으로 볼 수 있다."
+      ],
+      "category": "AI반도체",
+      "tags": [
+        "AI드론",
+        "드론칩",
+        "국산화",
+        "엣지AI"
+      ],
+      "companies": [
+        "ELAN",
+        "Thunder Tiger",
+        "Gallopwave"
+      ],
+      "event_type": "업계 일반",
+      "confirmed": false,
+      "parties": [
+        "ELAN",
+        "Thunder Tiger",
+        "Gallopwave"
+      ],
+      "importance": 1,
+      "importance_reason": "업계 일반 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-05T03:16:00Z",
+      "updated_at": "2026-11-05T03:16:00Z",
+      "articles": [
+        {
+          "key": "98d26fddb025fc02",
+          "title": "ELAN, Thunder Tiger, Gallopwave team up on 11 chips for all-domestic AI drones",
+          "url": "https://www.digitimes.com/news/a20261104PD253/ic-design-chips-taiwan-market.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-05T03:16:00Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261105-0502",
+      "headline": "삼성, HBM 베이스다이 생산 위해 2나노 팹 검토",
+      "summary": [
+        "삼성전자가 HBM 베이스다이 생산량을 늘리기 위해 2나노 팹 계획을 검토하는 것으로 보도됐다.",
+        "기사 본문은 사진 설명뿐이라 투자 규모나 일정 등 구체적 수치는 확인되지 않는다.",
+        "확정되지 않은 계획이지만 HBM 공급 확대와 파운드리 역량 강화에 연결될 수 있는 움직임이다."
+      ],
+      "category": "파운드리/시스템반도체",
+      "tags": [
+        "2나노",
+        "HBM 베이스다이",
+        "팹 투자",
+        "HBM"
+      ],
+      "companies": [
+        "삼성전자"
+      ],
+      "event_type": "설비 투자",
+      "confirmed": false,
+      "parties": [
+        "삼성전자"
+      ],
+      "importance": 3,
+      "importance_reason": "설비 투자 3점, 관심 기업(삼성전자) +1, 미확정 -1 → 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-05T02:55:00Z",
+      "updated_at": "2026-11-05T02:55:00Z",
+      "articles": [
+        {
+          "key": "d9d6c390e8a39089",
+          "title": "Samsung reportedly plans 2nm fab to boost HBM base-die output",
+          "url": "https://www.digitimes.com/news/a20261105VL216/samsung-fab-hbm-2nm-production.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-05T02:55:00Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
+    },
+    {
+      "id": "c20261105-0501",
+      "headline": "SK하이닉스 HBM4 수율 60%로 선두, DRAM 공급 확대",
+      "summary": [
+        "SK하이닉스가 HBM4 수율 60%를 기록해 업계 선두에 있다는 보도가 나왔다.",
+        "기사 본문은 'Credit: DIGITIMES'뿐이라 세부 조건과 공급 확대 규모는 확인되지 않는다.",
+        "HBM4 수율 우위는 차세대 HBM 공급 경쟁에서 SK하이닉스의 입지를 강화할 수 있다."
+      ],
+      "category": "메모리",
+      "tags": [
+        "HBM4",
+        "수율",
+        "DRAM",
+        "HBM"
+      ],
+      "companies": [
+        "SK하이닉스"
+      ],
+      "event_type": "실적",
+      "confirmed": false,
+      "parties": [
+        "SK하이닉스"
+      ],
+      "importance": 3,
+      "importance_reason": "실적 3점, 관심 기업(SK하이닉스) +1, 미확정 -1 → 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-05T02:45:00Z",
+      "updated_at": "2026-11-05T02:45:00Z",
+      "articles": [
+        {
+          "key": "a8ef0078b5629637",
+          "title": "SK Hynix leads HBM4 yield at 60%, expands DRAM supply",
+          "url": "https://www.digitimes.com/news/a20261105PD211/sk-hynix-hbm4-dram-hbm-capacity.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-05T02:45:00Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
+    },
+    {
+      "id": "c20261105-0500",
+      "headline": "퀀텀다이아몬즈, HBM 결함 검사용 인라인 장비 개발 추진",
+      "summary": [
+        "퀀텀다이아몬즈가 양자 다이아몬드 현미경 기술을 활용한 인라인 검사 장비 QDm.1을 개발 중이라고 알려졌다.",
+        "이 장비는 반도체 칩과 패키지의 전기적 결함 위치를 찾아내는 기능을 목표로 하며, HBM 결함 검사를 겨냥한다.",
+        "HBM 같은 고적층 패키지의 불량 검출 수요가 커지는 가운데 후공정 검사 장비 시장에 의미가 있다."
+      ],
+      "category": "장비/소재/부품",
+      "tags": [
+        "HBM",
+        "인라인 검사",
+        "양자 다이아몬드 현미경",
+        "결함 검사",
+        "QDm.1"
+      ],
+      "companies": [
+        "퀀텀다이아몬즈"
+      ],
+      "event_type": "업계 일반",
+      "confirmed": false,
+      "parties": [
+        "퀀텀다이아몬즈"
+      ],
+      "importance": 1,
+      "importance_reason": "업계 일반 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-05T02:25:23Z",
+      "updated_at": "2026-11-05T02:25:23Z",
+      "articles": [
+        {
+          "key": "08a09098dd1f96a0",
+          "title": "QuantumDiamonds targets HBM defects as it develops inline inspection tool",
+          "url": "https://www.digitimes.com/news/a20261104VL226/hbm-startup-technology-wafer-inspection.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-05T02:25:23Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261105-0498",
+      "headline": "CXMT 선결제 16배 급증, DRAM 부족에 점유율 상승",
+      "summary": [
+        "CXMT의 선결제 규모가 16배 급증했다는 보도가 나왔다.",
+        "기사 본문이 제공되지 않아 구체적 거래 조건과 기간은 확인되지 않는다.",
+        "DRAM 공급 부족이 CXMT의 시장 점유율 확대로 이어지고 있다는 점이 업계에 시사된다."
+      ],
+      "category": "메모리",
+      "tags": [
+        "DRAM",
+        "CXMT",
+        "선결제",
+        "DRAM 부족",
+        "시장 점유율"
+      ],
+      "companies": [
+        "CXMT"
+      ],
+      "event_type": "가격 동향",
+      "confirmed": false,
+      "parties": [],
+      "importance": 2,
+      "importance_reason": "가격 동향 3점, 미확정 -1 → 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-05T02:24:06Z",
+      "updated_at": "2026-11-05T02:24:06Z",
+      "articles": [
+        {
+          "key": "585b7c0d4581875a",
+          "title": "CXMT prepayments surge 16x with DRAM shortage lifting market share",
+          "url": "https://www.digitimes.com/news/a20261105PD212/dram-cxmt-market-share-capacity-production.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-05T02:24:06Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261105-0497",
+      "headline": "LG디스플레이, 4세대 탠덤 WOLED로 중국 게이밍 모니터 공략",
+      "summary": [
+        "LG디스플레이가 4세대 탠덤 WOLED를 중국 프리미엄 게이밍 모니터 시장에 공급하며 공략에 나섰다.",
+        "앤트게이머는 이 패널을 적용한 27인치 모니터 ANT272TUE를 지난 9월 공개했고, AOC·뷰소닉·에이수스 등과도 협업 중이다.",
+        "고주사율과 빠른 응답속도를 앞세운 고급 게이밍 시장에서 LG디스플레이의 OLED 입지를 넓히는 계기가 될 전망이다."
+      ],
+      "category": "디스플레이",
+      "tags": [
+        "4세대 탠덤 WOLED",
+        "게이밍 모니터",
+        "OLED",
+        "중국 시장",
+        "고주사율"
+      ],
+      "companies": [
+        "LG디스플레이",
+        "앤트게이머",
+        "AOC",
+        "뷰소닉",
+        "에이수스"
+      ],
+      "event_type": "수주·공급",
+      "confirmed": true,
+      "parties": [
+        "LG디스플레이",
+        "앤트게이머",
+        "AOC",
+        "뷰소닉",
+        "에이수스"
+      ],
+      "importance": 4,
+      "importance_reason": "수주·공급 3점, 관심 기업(LG디스플레이) +1 → 4점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-05T02:18:31Z",
+      "updated_at": "2026-11-05T02:18:31Z",
+      "articles": [
+        {
+          "key": "70347808f79bf0a7",
+          "title": "LG디스플레이, 4세대 탠덤 WOLED로 中 게이머 공략",
+          "url": "https://www.thelec.kr/news/articleView.html?idxno=64935",
+          "source": "디일렉",
+          "lang": "ko",
+          "published_at": "2026-11-05T02:18:31Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 4
+    },
+    {
+      "id": "c20261105-0496",
+      "headline": "노르딕, 대기전력 20배 줄인 nRF71 무선 SoC 출시",
+      "summary": [
+        "노르딕 세미컨덕터가 와이파이·블루투스 LE·스레드·엣지 AI를 한 칩에 통합한 nRF71 시리즈 SoC를 발표했다.",
+        "기존 nRF70 시리즈 와이파이 제품 대비 대기 전력 소모를 최대 20배까지 줄였다고 밝혔다.",
+        "스마트 홈과 웨어러블, 산업용 기기처럼 배터리 수명이 중요한 응용처에 의미가 있다."
+      ],
+      "category": "AI반도체",
+      "tags": [
+        "nRF71",
+        "저전력 무선",
+        "SoC",
+        "엣지 AI",
+        "대기전력"
+      ],
+      "companies": [
+        "노르딕 세미컨덕터"
+      ],
+      "event_type": "신제품·신기술·양산",
+      "confirmed": true,
+      "parties": [
+        "노르딕 세미컨덕터"
+      ],
+      "importance": 5,
+      "importance_reason": "신제품·신기술·양산 5점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-05T02:00:00Z",
+      "updated_at": "2026-11-05T02:18:00Z",
+      "articles": [
+        {
+          "key": "8e1846bf5c54407f",
+          "title": "노르딕 세미컨덕터, 대기 전력 소모를 최대 20배 절감한 새로운 nRF71 시리즈 출시",
+          "url": "https://www.kipost.net/news/articleView.html?idxno=343021",
+          "source": "KIPOST",
+          "lang": "ko",
+          "published_at": "2026-11-05T02:00:00Z"
+        },
+        {
+          "key": "fb266103a24b1152",
+          "title": "노르딕, 대기전력 20분의 1로 줄인 무선 SoC 공개",
+          "url": "https://www.epnc.co.kr/news/articleView.html?idxno=409319",
+          "source": "테크월드뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-05T02:18:00Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 5
+    },
+    {
+      "id": "c20261105-0491",
+      "headline": "미쓰이화학, JSR 인수 추진… 일본 소재 재편 신호",
+      "summary": [
+        "일본 관민펀드 JIC가 반도체 소재 기업 JSR을 미쓰이화학에 매각하는 방안을 검토 중이다.",
+        "매각 규모는 1조3000억엔(약 11조원) 이상으로 알려졌으며, 이르면 이달 중 결정될 전망이다.",
+        "거래가 성사되면 일본 화학업계 최대 규모 인수합병 중 하나가 되어 포토레지스트 공급 구조에 영향을 줄 수 있다."
+      ],
+      "category": "장비/소재/부품",
+      "tags": [
+        "JSR",
+        "포토레지스트",
+        "인수합병",
+        "EUV",
+        "ArF"
+      ],
+      "companies": [
+        "미쓰이화학",
+        "JSR",
+        "산업혁신투자기구"
+      ],
+      "event_type": "인수합병",
+      "confirmed": false,
+      "parties": [
+        "미쓰이화학",
+        "산업혁신투자기구",
+        "JSR"
+      ],
+      "importance": 1,
+      "importance_reason": "인수합병 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "both",
+      "first_seen": "2026-11-05T01:26:00Z",
+      "updated_at": "2026-11-05T02:13:02Z",
+      "articles": [
+        {
+          "key": "030b2cb64af8c1b7",
+          "title": "日JIC, 미쓰이화학에 JSR 매각 추진",
+          "url": "https://www.thelec.kr/news/articleView.html?idxno=64924",
+          "source": "디일렉",
+          "lang": "ko",
+          "published_at": "2026-11-05T01:26:00Z"
+        },
+        {
+          "key": "17af040a8e4ce958",
+          "title": "Mitsui Chemicals reportedly plans US$8.2B acquisition of JSR in Japan chip materials push",
+          "url": "https://www.digitimes.com/news/a20261105VL213/mitsui-chemicals-jsr-materials-acquisition.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-05T02:13:02Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261105-0503",
+      "headline": "에이수스, 인텔 아크 프로 B70 32GB GPU 국내 출시",
+      "summary": [
+        "에이수스코리아가 로컬 AI와 에이전틱 AI용 유젠 인텔 아크 프로 B70 32GB GPU를 국내에 출시했다.",
+        "GDDR6 32GB 메모리와 Xe2 코어 32개를 갖췄고, AI 연산 성능은 최대 367 TOPS, 전력은 310W 전후다.",
+        "데이터 외부 유출 없이 로컬에서 대규모 AI를 구동하려는 수요를 겨냥한 제품으로, 국내 가격은 미정이다."
+      ],
+      "category": "AI반도체",
+      "tags": [
+        "인텔 아크 프로 B70",
+        "로컬 AI",
+        "GPU",
+        "GDDR6",
+        "에이전틱 AI"
+      ],
+      "companies": [
+        "에이수스",
+        "인텔",
+        "인텍앤컴퍼니"
+      ],
+      "event_type": "신제품·신기술·양산",
+      "confirmed": true,
+      "parties": [
+        "에이수스코리아",
+        "인텍앤컴퍼니"
+      ],
+      "importance": 5,
+      "importance_reason": "신제품·신기술·양산 5점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-05T02:09:56Z",
+      "updated_at": "2026-11-05T02:09:56Z",
+      "articles": [
+        {
+          "key": "ab0ea1d74ce87e72",
+          "title": "에이수스코리아, '유젠 인텔 아크 프로 B70 32GB' GPU 출시",
+          "url": "https://zdnet.co.kr/view/?no=20261105110928",
+          "source": "ZDNet Korea",
+          "lang": "ko",
+          "published_at": "2026-11-05T02:09:56Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 5
+    },
+    {
+      "id": "c20261105-0495",
+      "headline": "글로벌파운드리, 맞춤형 칩 설계 수주 약 10억 달러 확보",
+      "summary": [
+        "글로벌파운드리가 맞춤형 칩 설계 수주로 약 10억 달러 규모의 성과를 확보했다고 전해졌다.",
+        "기사 본문은 사진 크레딧만 포함돼 세부 고객사와 계약 조건은 확인되지 않는다.",
+        "피지컬 AI 사업으로 영역을 넓히는 움직임이라 파운드리 수주 경쟁에 참고할 만하다."
+      ],
+      "category": "파운드리/시스템반도체",
+      "tags": [
+        "맞춤형 칩 설계",
+        "피지컬 AI",
+        "파운드리",
+        "수주"
+      ],
+      "companies": [
+        "글로벌파운드리"
+      ],
+      "event_type": "수주·공급",
+      "confirmed": true,
+      "parties": [
+        "글로벌파운드리"
+      ],
+      "importance": 3,
+      "importance_reason": "수주·공급 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-05T02:07:42Z",
+      "updated_at": "2026-11-05T02:07:42Z",
+      "articles": [
+        {
+          "key": "18c778879a7e6376",
+          "title": "GlobalFoundries secures nearly US$1 billion in custom chip design wins as it expands into physical AI",
+          "url": "https://www.digitimes.com/news/a20261105VL212/globalfoundries-ip-processor-design-physical-ai.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-05T02:07:42Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
+    },
+    {
+      "id": "c20261105-0494",
+      "headline": "Z세대 취업 선호, IT에서 제조 현장으로 이동",
+      "summary": [
+        "Z세대의 취업 선호가 판교·IT 기업에서 반도체 등 대기업 제조 직군으로 옮겨가는 흐름이 나타났다.",
+        "기사 본문이 일부만 제공되어 구체적인 조사 수치와 기업별 세부 내용은 확인하기 어렵다.",
+        "반도체 업계의 인력 확보 경쟁과 채용 전략에 영향을 줄 수 있는 변화로 볼 수 있다."
+      ],
+      "category": "실적/투자/시장",
+      "tags": [
+        "Z세대 취업",
+        "반도체 인력",
+        "채용 트렌드",
+        "생산직 선호"
+      ],
+      "companies": [
+        "삼성전자",
+        "SK하이닉스"
+      ],
+      "event_type": "채용·인력",
+      "confirmed": true,
+      "parties": [],
+      "importance": 2,
+      "importance_reason": "채용·인력 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-05T01:52:27Z",
+      "updated_at": "2026-11-05T01:52:27Z",
+      "articles": [
+        {
+          "key": "5f3b5a2945cb62ca",
+          "title": "Z세대 취업 로망은 공장으로?…생산·품질, 마케팅·IT 제쳤다",
+          "url": "https://www.yna.co.kr/view/AKR20261105073500017",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-05T01:52:27Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261105-0493",
+      "headline": "나주·광주에 호남 반도체 클러스터 지원시설 구축 추진",
+      "summary": [
+        "광주와 나주에 호남 반도체 클러스터와 연계한 지원시설 구축이 추진되고 있다.",
+        "시설은 전력설비·차량용 반도체를 검증하고 제품화를 지원하는 역할을 맡을 예정이다.",
+        "지역 반도체 생태계 확충에 기여할 것으로 기대되나 구체적 일정과 규모는 기사에 나오지 않았다."
+      ],
+      "category": "정책/무역",
+      "tags": [
+        "호남 반도체 클러스터",
+        "차량용 반도체",
+        "전력설비 반도체",
+        "제품화 지원",
+        "지역 생태계"
+      ],
+      "companies": [],
+      "event_type": "지역·인프라",
+      "confirmed": false,
+      "parties": [],
+      "importance": 1,
+      "importance_reason": "지역·인프라 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-05T01:40:24Z",
+      "updated_at": "2026-11-05T01:40:24Z",
+      "articles": [
+        {
+          "key": "cbdd540f7b570718",
+          "title": "나주·광주에 호남 반도체 클러스터 지원시설 구축 추진",
+          "url": "https://www.yna.co.kr/view/AKR20261105066800054",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-05T01:40:24Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261104-0439",
+      "headline": "FPT, 북부 베트남에 반도체 테스트·패키징 공장 시험 가동",
+      "summary": [
+        "FPT가 베트남 북부 박닌성에 반도체 칩 테스트·패키징 공장의 시험 가동을 시작했다.",
+        "기사에 따르면 FPT는 이후 패키징 설비를 확장할 계획이며, 구체적인 규모와 일정은 확인되지 않았다.",
+        "베트남이 반도체 후공정 거점으로 부상하고 있음을 보여주는 사례로, 아시아 OSAT 경쟁 구도에 영향을 줄 수 있다."
+      ],
+      "category": "파운드리/시스템반도체",
+      "tags": [
+        "후공정",
+        "테스트",
+        "패키징",
+        "베트남",
+        "반도체 공장"
+      ],
+      "companies": [
+        "FPT"
+      ],
+      "event_type": "설비 투자",
+      "confirmed": true,
+      "parties": [
+        "FPT"
+      ],
+      "importance": 3,
+      "importance_reason": "설비 투자 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "both",
+      "first_seen": "2026-11-03T06:08:00Z",
+      "updated_at": "2026-11-05T01:30:22Z",
+      "articles": [
+        {
+          "key": "4914952e9f5b1403",
+          "title": "FPT semiconductor chip Testing and Packaging plant officially begins trial operations in Bac Ninh",
+          "url": "https://www.kipost.net/news/articleView.html?idxno=342963",
+          "source": "KIPOST",
+          "lang": "ko",
+          "published_at": "2026-11-03T06:08:00Z"
+        },
+        {
+          "key": "7c8db4b1129ce031",
+          "title": "FPT starts chip-testing plant trials in northern Vietnam, plans packaging expansion",
+          "url": "https://www.digitimes.com/news/a20261105VL206/plant-packaging-testing-expansion-equipment.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-05T01:30:22Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
+    },
+    {
+      "id": "c20261105-0490",
+      "headline": "고성능 FPGA 시대, 전력 설계 정밀 제어가 핵심",
+      "summary": [
+        "FPGA 활용이 데이터센터, 통신, 산업, 자동차, 의료기기로 확산되며 전력 설계의 중요성이 커지고 있다.",
+        "기사는 FPGA가 동작 주파수와 처리량을 조정할 수 있어 유연하지만 전력 설계 복잡성이 높아진다고 지적한다.",
+        "정밀 제어와 고집적화가 전력 효율 확보의 핵심 과제로 제시되어 관련 설계 기술 수요가 커질 전망이다."
+      ],
+      "category": "AI반도체",
+      "tags": [
+        "FPGA",
+        "전력 설계",
+        "전력 효율",
+        "고집적화",
+        "엣지 컴퓨팅"
+      ],
+      "companies": [
+        "MPS"
+      ],
+      "event_type": "업계 일반",
+      "confirmed": false,
+      "parties": [],
+      "importance": 1,
+      "importance_reason": "업계 일반 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-05T01:00:00Z",
+      "updated_at": "2026-11-05T01:00:00Z",
+      "articles": [
+        {
+          "key": "82264e92d5bc4d74",
+          "title": "[테크 리포트] 고성능 FPGA 시대, 전력 설계의 핵심은 정밀 제어와 고집적화",
+          "url": "https://www.epnc.co.kr/news/articleView.html?idxno=409227",
+          "source": "테크월드뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-05T01:00:00Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261105-0487",
+      "headline": "현대차·기아 차량용 반도체 개발 프로세스 국제 인증 획득",
+      "summary": [
+        "현대자동차·기아가 자체 구축한 차량용 반도체 개발 프로세스에 대해 국제표준 인증을 받았다.",
+        "기사에서는 인증의 세부 기준과 적용 범위에 대한 구체적 수치나 일정은 확인되지 않는다.",
+        "SDV 전환으로 차량용 반도체가 중요해지는 가운데 자체 반도체 개발 역량과 안전성 확보 기반이 될 것으로 보인다."
+      ],
+      "category": "AI반도체",
+      "tags": [
+        "차량용 반도체",
+        "SDV",
+        "국제표준 인증",
+        "개발 프로세스"
+      ],
+      "companies": [
+        "현대자동차",
+        "기아"
+      ],
+      "event_type": "업계 일반",
+      "confirmed": true,
+      "parties": [
+        "현대자동차",
+        "기아"
+      ],
+      "importance": 2,
+      "importance_reason": "업계 일반 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-04T23:54:45Z",
+      "updated_at": "2026-11-05T00:34:26Z",
+      "articles": [
+        {
+          "key": "1ff6d825f2e7508f",
+          "title": "현대차·기아, 차량용 반도체 개발 체계 국제표준 인증",
+          "url": "https://www.yna.co.kr/view/AKR20261105033000003",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-04T23:54:45Z"
+        },
+        {
+          "key": "ffce6fa76a156422",
+          "title": "현대차·기아, 차량용 반도체 개발 프로세스 국제 인증 획득",
+          "url": "https://www.dt.co.kr/article/12093318",
+          "source": "디지털타임스",
+          "lang": "ko",
+          "published_at": "2026-11-05T00:34:26Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261105-0488",
+      "headline": "실리콘 웨이퍼 가격 상승 전환, 재고조정 종료",
+      "summary": [
+        "실리콘 웨이퍼 업계가 2년 넘은 재고조정을 마치고 가격 상승 국면에 들어섰다.",
+        "6인치는 올초 약 10% 올랐고 12인치는 AI·HPC용 고급 제품을 중심으로 인상이 시작됐다.",
+        "2025년 출하면적은 5.8% 늘며 2년 연속 감소세를 마감해 반도체 업황 회복 신호로 읽힌다."
+      ],
+      "category": "메모리",
+      "tags": [
+        "실리콘 웨이퍼",
+        "재고조정",
+        "가격 상승",
+        "AI반도체",
+        "HPC",
+        "출하면적"
+      ],
+      "companies": [],
+      "event_type": "가격 동향",
+      "confirmed": true,
+      "parties": [],
+      "importance": 3,
+      "importance_reason": "가격 동향 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-05T00:34:04Z",
+      "updated_at": "2026-11-05T00:34:04Z",
+      "articles": [
+        {
+          "key": "1d163170543a2d39",
+          "title": "[차이나 브리프] 실리콘 웨이퍼 가격 본격 상승세",
+          "url": "https://www.thelec.kr/news/articleView.html?idxno=63735",
+          "source": "디일렉",
+          "lang": "ko",
+          "published_at": "2026-11-05T00:34:04Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
+    },
+    {
+      "id": "c20261104-0486",
+      "headline": "Empyrean의 EDA 인수, 한국 설계사에 값싼 툴 가능성",
+      "summary": [
+        "Empyrean이 EDA 기업 인수를 추진한 것으로 보도됐다.",
+        "기사 본문은 사진 크레딧만 있어 구체적 인수 대상과 금액은 확인되지 않는다.",
+        "한국 팰리스 설계업체에는 저렴한 설계 툴 기회가, 중국 경쟁사에는 기술 강화 위협이 될 수 있다."
+      ],
+      "category": "장비/소재/부품",
+      "tags": [
+        "EDA",
+        "설계 툴",
+        "중국 반도체",
+        "인수합병"
+      ],
+      "companies": [
+        "Empyrean",
+        "삼성전자",
+        "SK하이닉스"
+      ],
+      "event_type": "인수합병",
+      "confirmed": false,
+      "parties": [
+        "Empyrean"
+      ],
+      "importance": 1,
+      "importance_reason": "인수합병 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-04T23:40:28Z",
+      "updated_at": "2026-11-04T23:40:28Z",
+      "articles": [
+        {
+          "key": "7086da967e711ff2",
+          "title": "Empyrean's EDA acquisitions could give Korean chip designers cheaper tools—and stronger Chinese rivals",
+          "url": "https://www.digitimes.com/news/a20261104VL217/design-empyrean-technology-eda-software-revenue.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-04T23:40:28Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261104-0485",
+      "headline": "TSMC·ASML 2031년 포토마스크 목표, High NA EUV 공급망 압박",
+      "summary": [
+        "DigiTimes는 TSMC와 ASML이 2031년을 겨냥한 포토마스크 목표를 세운 것을 분석했다.",
+        "기사 본문은 사진 크레딧만 있어 구체적인 수치와 일정은 확인되지 않았다.",
+        "High NA EUV 장비 관련 공급업체들이 이 목표에 맞춰 대응해야 하는 부담이 커질 것으로 보인다."
+      ],
+      "category": "장비/소재/부품",
+      "tags": [
+        "High NA EUV",
+        "포토마스크",
+        "2031년 목표",
+        "TSMC",
+        "ASML"
+      ],
+      "companies": [
+        "TSMC",
+        "ASML"
+      ],
+      "event_type": "시장 전망·통계",
+      "confirmed": false,
+      "parties": [
+        "TSMC",
+        "ASML"
+      ],
+      "importance": 1,
+      "importance_reason": "시장 전망·통계 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-04T23:38:51Z",
+      "updated_at": "2026-11-04T23:38:51Z",
+      "articles": [
+        {
+          "key": "a25241bad3c8cfc3",
+          "title": "DIGITIMES Insight: TSMC, ASML's 2031 photomask target puts High NA EUV suppliers on the clock",
+          "url": "https://www.digitimes.com/news/a20261104PD234/asml-tsmc-euv-photomask-digitimes.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-04T23:38:51Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261104-0484",
+      "headline": "AI 수요에 부품 생산능력 부족·리드타임 장기화",
+      "summary": [
+        "Zyxel이 AI 수요 확대로 칩 부품 생산능력이 빠듯해져 리드타임이 길어지고 메모리 비용도 오르고 있다고 알렸다.",
+        "기사 본문이 사실상 비어 있어 구체적인 기간, 가격 인상 폭 등 수치는 확인할 수 없다.",
+        "네트워크 장비 업체까지 부품 수급 압박이 번지고 있어 산업 전반의 공급 병목 우려가 커지는 신호로 볼 수 있다."
+      ],
+      "category": "장비/소재/부품",
+      "tags": [
+        "부품 수급",
+        "리드타임",
+        "메모리 가격",
+        "AI 수요"
+      ],
+      "companies": [
+        "Zyxel"
+      ],
+      "event_type": "수주·공급",
+      "confirmed": false,
+      "parties": [],
+      "importance": 2,
+      "importance_reason": "수주·공급 3점, 미확정 -1 → 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-04T23:34:36Z",
+      "updated_at": "2026-11-04T23:34:36Z",
+      "articles": [
+        {
+          "key": "d7ba67763365d72a",
+          "title": "AI squeezes chip component capacity as Zyxel flags longer lead times, higher memory costs",
+          "url": "https://www.digitimes.com/news/a20261104PD216/zyxel-telecom-capex-component-revenue.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-04T23:34:36Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261104-0482",
+      "headline": "시높시스, AI 시대 설계 엔지니어는 시스템 검증자 돼야",
+      "summary": [
+        "시높시스가 반도체 설계 엔지니어의 역할로 AI 결과물을 검증하는 시스템 검증자를 제시했다.",
+        "AI 도입으로 자율화가 진행될수록 엔지니어링 기본 원리 이해가 중요해진다는 입장을 밝혔다.",
+        "HBM과 패키징 역량을 갖춘 한국에서는 시스템 검증 능력이 핵심 경쟁력이 될 것으로 전망됐다."
+      ],
+      "category": "AI반도체",
+      "tags": [
+        "시스템 검증",
+        "AI 설계",
+        "EDA",
+        "HBM",
+        "패키징"
+      ],
+      "companies": [
+        "시높시스",
+        "삼성전자",
+        "SK하이닉스"
+      ],
+      "event_type": "업계 일반",
+      "confirmed": true,
+      "parties": [
+        "시높시스"
+      ],
+      "importance": 2,
+      "importance_reason": "업계 일반 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-04T23:03:57Z",
+      "updated_at": "2026-11-04T23:03:57Z",
+      "articles": [
+        {
+          "key": "2a24d49f11659370",
+          "title": "시높시스 \"AI 시대, 반도체 설계 엔지니어 '시스템 검증자' 돼야\"",
+          "url": "https://www.thelec.kr/news/articleView.html?idxno=64797",
+          "source": "디일렉",
+          "lang": "ko",
+          "published_at": "2026-11-04T23:03:57Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261104-0481",
+      "headline": "김정호 교수 연구실, AI 기반 반도체 설계 자동화 추진",
+      "summary": [
+        "KAIST 김정호 교수 연구실이 AI를 활용한 차세대 반도체 설계 자동화 연구에 나섰다.",
+        "연구 대상은 HBM에 이어 고대역폭플래시(HBF) 등 차세대 AI 반도체 기술로 알려졌다.",
+        "설계 자동화가 current 개발 기간과 비용을 줄일 수 있어 AI 반도체 경쟁력 확보에 의미가 있다."
+      ],
+      "category": "AI반도체",
+      "tags": [
+        "HBM",
+        "HBF",
+        "AI 반도체 설계 자동화",
+        "차세대 AI 반도체"
+      ],
+      "companies": [
+        "KAIST"
+      ],
+      "event_type": "채용·인력",
+      "confirmed": false,
+      "parties": [
+        "KAIST"
+      ],
+      "importance": 1,
+      "importance_reason": "채용·인력 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-04T23:00:00Z",
+      "updated_at": "2026-11-04T23:00:00Z",
+      "articles": [
+        {
+          "key": "cc6f1884a76049e0",
+          "title": "‘HBM 아버지’ 김정호 교수 연구실, AI로 반도체 설계 자동화 시대 연다",
+          "url": "https://www.dt.co.kr/article/12093278",
+          "source": "디지털타임스",
+          "lang": "ko",
+          "published_at": "2026-11-04T23:00:00Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
     }
   ]
 }
