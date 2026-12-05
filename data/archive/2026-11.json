@@ -9108,6 +9108,361 @@
       ],
       "type_checked": true,
       "importance_raw": 2
+    },
+    {
+      "id": "c20261105-0540",
+      "headline": "대만 패널업체, 차량용 디스플레이 1차 벤더 진입",
+      "summary": [
+        "대만 패널 업체들이 자동차 디스플레이 시장에서 1차 공급사(Tier 1) 입지를 확보한 것으로 보도됐다.",
+        "기사 본문이 제공되지 않아 구체적인 계약 규모나 고객사, 일정은 확인할 수 없다.",
+        "차량용 디스플레이 공급망에서 대만 업체의 입지가 강화될 가능성을 시사한다."
+      ],
+      "category": "디스플레이",
+      "tags": [
+        "차량용 디스플레이",
+        "Tier 1",
+        "대만 패널",
+        "공급망"
+      ],
+      "companies": [
+        "대만 패널 업체"
+      ],
+      "event_type": "수주·공급",
+      "confirmed": false,
+      "parties": [],
+      "importance": 2,
+      "importance_reason": "수주·공급 3점, 미확정 -1 → 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-05T19:33:00Z",
+      "updated_at": "2026-11-05T19:33:00Z",
+      "articles": [
+        {
+          "key": "04a626121686d025",
+          "title": "Taiwan panel makers win Tier 1 foothold in automotive displays",
+          "url": "https://www.digitimes.com/news/a20261105PD224/panel-demand-automotive-taiwan-tier-1.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-05T19:33:00Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261105-0539",
+      "headline": "SuperAlloy, 3Q26 반도체 파일럿 생산 진입 예정",
+      "summary": [
+        "SuperAlloy가 2026년 3분기에 반도체 파일럿 생산에 들어간다는 소식이 전해졌다.",
+        "기사 본문이 사실상 비어 있어 생산 품목, 규모, 공급처 등 구체적 내용은 확인할 수 없다.",
+        "제공된 정보만으로는 산업적 영향을 판단하기 어려워 후속 보도 확인이 필요하다."
+      ],
+      "category": "장비/소재/부품",
+      "tags": [
+        "파일럿 생산",
+        "3Q26",
+        "SuperAlloy"
+      ],
+      "companies": [
+        "SuperAlloy"
+      ],
+      "event_type": "설비 투자",
+      "confirmed": false,
+      "parties": [
+        "SuperAlloy"
+      ],
+      "importance": 2,
+      "importance_reason": "설비 투자 3점, 미확정 -1 → 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-05T18:40:00Z",
+      "updated_at": "2026-11-05T18:40:00Z",
+      "articles": [
+        {
+          "key": "44a7896b08898d09",
+          "title": "SuperAlloy enters semiconductor pilot production in 3Q26",
+          "url": "https://www.digitimes.com/news/a20261105PD226/superalloy-production-revenue-2026-profit.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-05T18:40:00Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261105-0538",
+      "headline": "애플 OLED 전환, 래디언트에 도전 과제 부상",
+      "summary": [
+        "애플의 OLED 전환 움직임이 래디언트 옵토일렉트로닉스에 도전 과제가 되고 있다고 디지타임스가 보도했다.",
+        "기사 본문은 짧아 구체적 수치나 일정은 확인되지 않는다.",
+        "다만 폴더블 아이폰이 래디언트의 새로운 성장 경로가 될 수 있다는 관측이 제시됐다."
+      ],
+      "category": "디스플레이",
+      "tags": [
+        "OLED",
+        "폴더블 아이폰",
+        "애플",
+        "래디언트"
+      ],
+      "companies": [
+        "애플",
+        "래디언트 옵토일렉트로닉스"
+      ],
+      "event_type": "시장 전망·통계",
+      "confirmed": false,
+      "parties": [
+        "래디언트 옵토일렉트로닉스"
+      ],
+      "importance": 1,
+      "importance_reason": "시장 전망·통계 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-05T18:35:00Z",
+      "updated_at": "2026-11-05T18:35:00Z",
+      "articles": [
+        {
+          "key": "b69641fba527a3ad",
+          "title": "Apple's OLED shift challenges Radiant, but foldable iPhone offers a way forward",
+          "url": "https://www.digitimes.com/news/a20261105PD232/radiant-oled-panel-nanoimprint-apple-foldable-iphone-adoption.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-05T18:35:00Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261105-0537",
+      "headline": "인도, 2년 내 자체 GPU 개발 목표 제시",
+      "summary": [
+        "인도 정부가 2년 안에 자체 GPU를 개발하겠다는 목표를 밝혔다.",
+        "SHAKTI와 VEGA 프로세서를 상용화할 계획이라고 한다.",
+        "다만 기사 본문은 작가 소개 내용뿐이어서 구체적 일정과 수치는 확인되지 않는다."
+      ],
+      "category": "정책/무역",
+      "tags": [
+        "인도 GPU",
+        "자체 반도체",
+        "SHAKTI",
+        "VEGA"
+      ],
+      "companies": [],
+      "event_type": "업계 일반",
+      "confirmed": true,
+      "parties": [],
+      "importance": 2,
+      "importance_reason": "업계 일반 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-05T18:00:00Z",
+      "updated_at": "2026-11-05T18:00:00Z",
+      "articles": [
+        {
+          "key": "70e826f408dcaa35",
+          "title": "India targets creating homegrown GPUs within 2 years and plans to commercialize indigenous SHAKTI and VEGA processors",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/india-targets-creating-homegrown-gpus-within-2-years-and-plans-to-commercialize-indigenous-shakti-and-vega-risc-v-processors-sees-ai-boom-as-a-potential-repeat-of-the-y2k-opportunity-for-its-it-industry",
+          "source": "Tom's Hardware",
+          "lang": "en",
+          "published_at": "2026-11-05T18:00:00Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261105-0535",
+      "headline": "TI, 휴머노이드 로봇 확산 속 차세대 반도체 호황 겨냥",
+      "summary": [
+        "텍사스인스트루먼츠(TI)가 휴머노이드 로봇 수요 급증을 계기로 차세대 반도체 슈퍼사이클을 노린다는 보도가 나왔다.",
+        "기사 본문이 제공되지 않아 구체적인 제품, 수치, 일정은 확인되지 않는다.",
+        "다만 로봇용 반도체 수요 확대가 TI의 성장 동력이 될 수 있다는 점에서 산업적 의미가 있다."
+      ],
+      "category": "실적/투자/시장",
+      "tags": [
+        "휴머노이드 로봇",
+        "슈퍼사이클",
+        "텍사스인스트루먼츠",
+        "차세대 반도체"
+      ],
+      "companies": [
+        "텍사스인스트루먼츠"
+      ],
+      "event_type": "시장 전망·통계",
+      "confirmed": false,
+      "parties": [
+        "텍사스인스트루먼츠"
+      ],
+      "importance": 1,
+      "importance_reason": "시장 전망·통계 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-05T16:36:00Z",
+      "updated_at": "2026-11-05T16:36:00Z",
+      "articles": [
+        {
+          "key": "f52490d039e78ea8",
+          "title": "TI targets next semiconductor supercycle as humanoid robots surge",
+          "url": "https://www.digitimes.com/news/a20261105PD230/texas-instruments-robotics-semiconductors-demand-capacity.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-05T16:36:00Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261105-0534",
+      "headline": "미 중간선거 결과, 삼성·SK하이닉스 리스크와 기회 공존",
+      "summary": [
+        "미국 중간선거 결과로 삼성전자와 SK하이닉스의 사업 환경에 변화 가능성이 제기됐다.",
+        "기사 본문에는 구체적 법안·수치·일정이 제시되지 않아 세부 내용은 확인되지 않는다.",
+        "AI 데이터센터 관련 위험과 CHIPS법 관련 기회가 함께 거론되며, 정책 변화가 업계에 영향을 줄 수 있다는 분석이다."
+      ],
+      "category": "정책/무역",
+      "tags": [
+        "미국 중간선거",
+        "CHIPS법",
+        "AI 데이터센터",
+        "정책 리스크"
+      ],
+      "companies": [
+        "삼성전자",
+        "SK하이닉스"
+      ],
+      "event_type": "시장 전망·통계",
+      "confirmed": false,
+      "parties": [
+        "삼성전자",
+        "SK하이닉스"
+      ],
+      "importance": 2,
+      "importance_reason": "시장 전망·통계 2점, 관심 기업(SK하이닉스, 삼성전자) +1, 미확정 -1 → 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-05T16:34:00Z",
+      "updated_at": "2026-11-05T16:34:00Z",
+      "articles": [
+        {
+          "key": "612a2faf3d45b1a5",
+          "title": "US midterm elections shake-up leaves Samsung, SK Hynix facing AI data center risks, CHIPS Act opportunities",
+          "url": "https://www.digitimes.com/news/a20261105PD229/chips-act-samsung-2026-sk-hynix-data.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-05T16:34:00Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261105-0541",
+      "headline": "SK하이닉스, 모노리식3D 특허 재심사 청구 10건으로 확대",
+      "summary": [
+        "SK하이닉스가 NPE 모노리식3D의 미국 특허 2건에 결정계 재심사를 추가로 청구해 누적 8건에서 10건으로 늘렸다.",
+        "모노리식3D는 SK하이닉스를 상대로 ITC 특허침해조사 2건과 텍사스동부법원 소송 3건을 제기했으며, 첫 ITC 1차 결론은 2027년 4월 하순 발표 예정이다.",
+        "재심사는 보통 1년 이상 걸려 ITC 최종결론 전에 끝나지 않을 수 있으나, 항소심 단계에서 활용할 여지가 있다."
+      ],
+      "category": "정책/무역",
+      "tags": [
+        "결정계 재심사",
+        "NPE 특허분쟁",
+        "ITC 특허침해조사",
+        "메모리 특허",
+        "수입금지명령"
+      ],
+      "companies": [
+        "SK하이닉스",
+        "모노리식3D",
+        "키오시아",
+        "엔비디아",
+        "웨스턴디지털",
+        "샌디스크"
+      ],
+      "event_type": "소송·특허",
+      "confirmed": true,
+      "parties": [
+        "SK하이닉스",
+        "모노리식3D"
+      ],
+      "importance": 4,
+      "importance_reason": "소송·특허 3점, 관심 기업(SK하이닉스) +1 → 4점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-05T14:53:34Z",
+      "updated_at": "2026-11-05T14:53:34Z",
+      "articles": [
+        {
+          "key": "341223fcec6ef4ec",
+          "title": "SK하이닉스, 'NPE' 모노리식3D 특허 2건 재심사 추가 청구",
+          "url": "https://zdnet.co.kr/view/?no=20261105171655",
+          "source": "ZDNet Korea",
+          "lang": "ko",
+          "published_at": "2026-11-05T14:53:34Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 4
+    },
+    {
+      "id": "c20261105-0533",
+      "headline": "마이크론 타오위안 공장 공사 노사분규로 중단",
+      "summary": [
+        "마이크론의 45억 달러 규모 타오위안 공장 건설이 노동 분쟁으로 중단된 것으로 알려졌다.",
+        "기사 본문에는 중단 경위나 재개 일정 등 구체적 내용이 담겨 있지 않아 세부 사항 확인이 어렵다.",
+        "공사 중단이 사실이라면 마이크론의 대만 메모리 생산능력 확대 일정에 차질이 생길 수 있다."
+      ],
+      "category": "메모리",
+      "tags": [
+        "마이크론",
+        "타오위안 공장",
+        "노동 분쟁",
+        "메모리 생산능력"
+      ],
+      "companies": [
+        "마이크론"
+      ],
+      "event_type": "설비 투자",
+      "confirmed": false,
+      "parties": [
+        "마이크론"
+      ],
+      "importance": 2,
+      "importance_reason": "설비 투자 3점, 미확정 -1 → 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-05T14:28:30Z",
+      "updated_at": "2026-11-05T14:28:30Z",
+      "articles": [
+        {
+          "key": "ba3600702a66249e",
+          "title": "Micron's $4.5 billion Taoyuan plant construction halted amidst labor dispute",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/microns-usd4-5-billion-taoyuan-plant-construction-halted-amidst-labor-dispute-company-and-union-still-havent-reached-agreement-as-latter-asks-for-clearer-profit-sharing-terms",
+          "source": "Tom's Hardware",
+          "lang": "en",
+          "published_at": "2026-11-05T14:28:30Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
     }
   ]
 }
