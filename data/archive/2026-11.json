@@ -12109,6 +12109,139 @@
       ],
       "type_checked": true,
       "importance_raw": 2
+    },
+    {
+      "id": "c20261107-0606",
+      "headline": "엔비디아, 지포스 8800 GTX 출시 20주년 기념 무료 데모 공개",
+      "summary": [
+        "엔비디아가 지포스 8800 GTX 출시 20주년을 기념해 스팀에서 무료 인터랙티브 데모를 공개했다.",
+        "데모는 2006년 PC 게이밍 환경을 재현하며, 지포스 8800 GTX는 2006년 11월 8일 출시된 그래픽카드다.",
+        "이번 행사는 제품 홍보 성격으로, 반도체 산업에서 GPU 역사와 브랜드 가치를 알리는 의미가 있다."
+      ],
+      "category": "AI반도체",
+      "tags": [
+        "지포스 8800 GTX",
+        "GPU",
+        "출시 20주년",
+        "스팀 데모"
+      ],
+      "companies": [
+        "엔비디아"
+      ],
+      "event_type": "홍보·수상",
+      "confirmed": true,
+      "parties": [
+        "엔비디아"
+      ],
+      "importance": 1,
+      "importance_reason": "홍보·수상 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-07T03:23:13Z",
+      "updated_at": "2026-11-07T03:23:13Z",
+      "articles": [
+        {
+          "key": "7339a1997c8f26ff",
+          "title": "\"20년 전 게임 시절로\"…엔비디아, 지포스 8800 GTX 출시 기념 무료 스팀 데모 공개",
+          "url": "https://www.epnc.co.kr/news/articleView.html?idxno=409417",
+          "source": "테크월드뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-07T03:23:13Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261107-0605",
+      "headline": "반도체 지자체 법인지방소득세 대폭 증가 전망",
+      "summary": [
+        "삼성전자와 SK하이닉스의 올해 실적 호조로 반도체 사업장이 있는 경기 기초 지자체의 법인지방소득세 수입이 늘 전망이다.",
+        "기사에 따르면 내년 법인지방소득세가 최대 약 12배까지 늘어날 것으로 예상된다.",
+        "지방 재정이 반도체 업황에 크게 좌우되는 구조를 보여주며, 지역 재정 편차 문제도 함께 드러난다."
+      ],
+      "category": "실적/투자/시장",
+      "tags": [
+        "법인지방소득세",
+        "반도체 실적",
+        "지방재정",
+        "경기도"
+      ],
+      "companies": [
+        "삼성전자",
+        "SK하이닉스"
+      ],
+      "event_type": "시장 전망·통계",
+      "confirmed": false,
+      "parties": [],
+      "importance": 1,
+      "importance_reason": "시장 전망·통계 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-07T00:09:00Z",
+      "updated_at": "2026-11-07T00:09:00Z",
+      "articles": [
+        {
+          "key": "c2df48acda9ae6df",
+          "title": "반도체 지자체, 내년 법인지방소득세 최대 약 12배로 늘 전망",
+          "url": "https://www.yna.co.kr/view/AKR20261106129700061",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-07T00:09:00Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261106-0604",
+      "headline": "중국 YMTC, 자체 브랜드로 한국 SSD 소비자 시장 공략 확대",
+      "summary": [
+        "중국 낸드 업체 YMTC가 자체 브랜드 지타이로 한국 소비자용 SSD 판매를 넓히고 있다.",
+        "올해 6월 국내에 재진출했고 이후 보급형 제품을 추가하며 사후서비스 체계를 갖췄다.",
+        "국내 소비자 저장장치 시장에서 중국 업체와의 경쟁이 커질 수 있다는 의미가 있다."
+      ],
+      "category": "메모리",
+      "tags": [
+        "YMTC",
+        "지타이",
+        "소비자 SSD",
+        "낸드플래시",
+        "보급형 SSD"
+      ],
+      "companies": [
+        "YMTC",
+        "삼성전자"
+      ],
+      "event_type": "수주·공급",
+      "confirmed": true,
+      "parties": [
+        "YMTC"
+      ],
+      "importance": 3,
+      "importance_reason": "수주·공급 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-06T22:00:00Z",
+      "updated_at": "2026-11-06T22:00:00Z",
+      "articles": [
+        {
+          "key": "d4b8a2c92ebc3ff7",
+          "title": "삼성 안방 다시 노리는 中 YMTC…한국서 소비자 SSD 판매 확대",
+          "url": "https://www.inews24.com/view/2023679",
+          "source": "아이뉴스24",
+          "lang": "ko",
+          "published_at": "2026-11-06T22:00:00Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
     }
   ]
 }
