@@ -12622,6 +12622,313 @@
       ],
       "type_checked": true,
       "importance_raw": 3
+    },
+    {
+      "id": "c20261108-0625",
+      "headline": "삼성 테일러 공장, 12월 시험 가동 가능성",
+      "summary": [
+        "삼성전자가 미국 텍사스 테일러 파운드리 공장의 시험 가동을 12월 중 시작할 것으로 업계 소식통이 전했다.",
+        "장비 설치, 생산라인 구축, 성능 점검이 진행 중이며 본격 양산은 내년으로 계획돼 있다.",
+        "회사가 가동 일정을 확정하지 않아 미국 내 파운드리 생산 확대 속도를 가늠할 변수가 남아 있다."
+      ],
+      "category": "파운드리/시스템반도체",
+      "tags": [
+        "테일러 팹",
+        "파운드리",
+        "시험 가동",
+        "양산 일정",
+        "미국 반도체 공장"
+      ],
+      "companies": [
+        "삼성전자",
+        "삼성오스틴반도체"
+      ],
+      "event_type": "설비 투자",
+      "confirmed": false,
+      "parties": [
+        "삼성전자"
+      ],
+      "importance": 3,
+      "importance_reason": "설비 투자 3점, 관심 기업(삼성전자) +1, 미확정 -1 → 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-08T04:55:28Z",
+      "updated_at": "2026-11-08T04:55:28Z",
+      "articles": [
+        {
+          "key": "ff639fc935fcd2ee",
+          "title": "Samsung's Texas chip plant could begin trial runs in December",
+          "url": "https://www.koreaherald.com/article/10929626",
+          "source": "Korea Herald",
+          "lang": "en",
+          "published_at": "2026-11-08T04:55:28Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
+    },
+    {
+      "id": "c20261108-0623",
+      "headline": "TSMC, AI용 메모리 반도체 직접 생산 추진 검토",
+      "summary": [
+        "TSMC가 AI 가속기에 쓰이는 메모리 반도체의 자체 생산을 추진한다는 소식이 전해졌다.",
+        "기사에는 구체적인 생산 일정, 투자 규모, 수치가 나와 있지 않아 세부 내용은 확인되지 않는다.",
+        "파운드리 강자가 메모리 영역까지 넘보면 AI 반도체 공급망과 기존 메모리 업체의 경쟁 구도에 영향을 줄 수 있다."
+      ],
+      "category": "파운드리/시스템반도체",
+      "tags": [
+        "TSMC",
+        "AI반도체",
+        "AI용 메모리",
+        "자체 생산"
+      ],
+      "companies": [
+        "TSMC"
+      ],
+      "event_type": "설비 투자",
+      "confirmed": false,
+      "parties": [
+        "TSMC"
+      ],
+      "importance": 2,
+      "importance_reason": "설비 투자 3점, 미확정 -1 → 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-08T00:41:10Z",
+      "updated_at": "2026-11-08T00:41:10Z",
+      "articles": [
+        {
+          "key": "a8821168ff0fc495",
+          "title": "[안테나] \"TSMC, AI용 메모리 반도체 생산 추진\"",
+          "url": "https://www.kipost.net/news/articleView.html?idxno=343099",
+          "source": "KIPOST",
+          "lang": "ko",
+          "published_at": "2026-11-08T00:41:10Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261108-0621",
+      "headline": "광주송정역 일대 반도체 관문도시 조성 추진",
+      "summary": [
+        "전남광주통합특별시가 광주송정역과 금호타이어 광주공장 이전부지 일대를 반도체 관문도시로 조성하려 한다.",
+        "연결 대상에는 군공항 이전부지 등이 포함되며 대상 면적은 약 394만㎡ 규모로 알려졌다.",
+        "반도체 산업 거점을 교통 요충지와 묶어 지역 산업 생태계를 키우는 의미가 있다."
+      ],
+      "category": "정책/무역",
+      "tags": [
+        "반도체 관문도시",
+        "광주송정역",
+        "금호타이어 이전부지",
+        "군공항 이전부지",
+        "지역 산업단지"
+      ],
+      "companies": [
+        "금호타이어"
+      ],
+      "event_type": "지역·인프라",
+      "confirmed": false,
+      "parties": [],
+      "importance": 1,
+      "importance_reason": "지역·인프라 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-08T00:02:01Z",
+      "updated_at": "2026-11-08T00:02:01Z",
+      "articles": [
+        {
+          "key": "6e40fd59237fa8dd",
+          "title": "광주송정역·금호타이어공장 일대 '반도체 관문도시' 조성",
+          "url": "https://www.yna.co.kr/view/AKR20261106086200054",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-08T00:02:01Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261108-0620",
+      "headline": "외국인 반도체 대형주 매도…삼성전자 지분율 17년 최저",
+      "summary": [
+        "지난 한 주 외국인이 삼성전자와 SK하이닉스에서 7조6000억원 넘게 순매도했다.",
+        "삼성전자 외국인 지분율은 약 17년, SK하이닉스는 약 5년 만의 최저 수준으로 떨어졌다.",
+        "대형 반도체주의 외국인 이탈이 국내 증시 수급에 부담을 주는 흐름으로 읽힌다."
+      ],
+      "category": "실적/투자/시장",
+      "tags": [
+        "외국인 순매도",
+        "외국인 지분율",
+        "블루 쓰나미",
+        "코스피 수급"
+      ],
+      "companies": [
+        "삼성전자",
+        "SK하이닉스"
+      ],
+      "event_type": "주가 등락",
+      "confirmed": true,
+      "parties": [],
+      "importance": 1,
+      "importance_reason": "주가 등락 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-07T23:48:49Z",
+      "updated_at": "2026-11-07T23:48:49Z",
+      "articles": [
+        {
+          "key": "4c58e7592b10300d",
+          "title": "삼성전자 외인 보유율 17년만 최저…‘블루 쓰나미’에 금융위기 급",
+          "url": "https://www.dt.co.kr/article/12093687",
+          "source": "디지털타임스",
+          "lang": "ko",
+          "published_at": "2026-11-07T23:48:49Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261107-0619",
+      "headline": "광주 반도체 배후도시 조성에 LH 대신 광주도시공사 참여",
+      "summary": [
+        "호남권 반도체 클러스터 배후도시인 광주 상무지구 도심융합특구 사업에 광주도시공사가 참여하게 됐다.",
+        "기사 원문이 일부만 제공돼 참여 방식과 투자 규모, 일정 등 구체적 수치는 확인되지 않는다.",
+        "지역 반도체 클러스터의 주거·도시 기반 조성이 본격화될 수 있어 지역 산업 생태계 측면에서 의미가 있다."
+      ],
+      "category": "파운드리/시스템반도체",
+      "tags": [
+        "반도체 클러스터",
+        "배후도시",
+        "도심융합특구",
+        "호남권",
+        "광주 상무지구"
+      ],
+      "companies": [
+        "광주도시공사",
+        "한국토지주택공사"
+      ],
+      "event_type": "지역·인프라",
+      "confirmed": false,
+      "parties": [
+        "광주도시공사",
+        "한국토지주택공사"
+      ],
+      "importance": 1,
+      "importance_reason": "지역·인프라 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-07T23:10:00Z",
+      "updated_at": "2026-11-07T23:10:00Z",
+      "articles": [
+        {
+          "key": "1e72bcf8344663db",
+          "title": "'LH 불참 비상' 반도체 배후도시 조성에 광주도시공사 참여",
+          "url": "https://www.yna.co.kr/view/AKR20261106054700054",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-07T23:10:00Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261107-0618",
+      "headline": "낸드업계 상장 잇단 제동, 엇갈린 업황 속 투자 셈법 복잡",
+      "summary": [
+        "AI발 투자 확산으로 메모리 공급 부족이 이어지는 가운데 주요 낸드플래시 업체들의 증시 상장 추진이 잇따라 제동에 걸렸다.",
+        "기사 본문이 짧게 잘려 있어 구체적인 상장 계획의 규모·일정과 중단 사유의 세부 내용은 확인되지 않는다.",
+        "업황은 엇갈리는 반면 투자 판단은 복잡해져, 낸드 업계의 자금 조달 전략에 불확실성이 커진 상황이다."
+      ],
+      "category": "실적/투자/시장",
+      "tags": [
+        "낸드플래시",
+        "메모리 공급 부족",
+        "기업공개(IPO)",
+        "AI 투자",
+        "업황"
+      ],
+      "companies": [],
+      "event_type": "재무·주주",
+      "confirmed": false,
+      "parties": [],
+      "importance": 1,
+      "importance_reason": "재무·주주 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-07T21:45:01Z",
+      "updated_at": "2026-11-07T21:45:01Z",
+      "articles": [
+        {
+          "key": "941002140d6cd12e",
+          "title": "엇갈린 업황·복잡해진 투자 셈법…낸드업계 상장 잇단 제동",
+          "url": "https://www.yna.co.kr/view/AKR20261106167400003",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-07T21:45:01Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261107-0615",
+      "headline": "미 중간선거 후 반도체 공장 보조금 변동 우려 확산",
+      "summary": [
+        "미국 중간선거 이후 국내 반도체 기업의 현지 생산거점이 있는 주요 지역의 정치 지형이 변화할 가능성이 제기됐다.",
+        "기사는 텍사스 등 지역이 블루웨이브 영향권에 들었다고 전하며 공장 관련 보조금 변동에 업계가 주목하고 있다고 보도했다.",
+        "현지 공장 보조금 조건이 바뀌면 국내 기업의 미국 투자 계획과 수익성에 영향을 줄 수 있어 주목된다."
+      ],
+      "category": "정책/무역",
+      "tags": [
+        "미국 중간선거",
+        "반도체 보조금",
+        "블루웨이브",
+        "미국 생산거점"
+      ],
+      "companies": [
+        "삼성전자",
+        "SK하이닉스"
+      ],
+      "event_type": "시장 전망·통계",
+      "confirmed": false,
+      "parties": [],
+      "importance": 1,
+      "importance_reason": "시장 전망·통계 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-07T20:31:10Z",
+      "updated_at": "2026-11-07T20:31:10Z",
+      "articles": [
+        {
+          "key": "381bc36fb4c6e271",
+          "title": "[美선거 산업여파] ① 텍사스도 블루웨이브…반도체 공장 보조금 변동 촉각",
+          "url": "https://www.yna.co.kr/view/AKR20261106146900003",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-07T20:31:10Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
     }
   ]
 }
