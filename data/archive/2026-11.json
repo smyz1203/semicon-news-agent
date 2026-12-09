@@ -13220,6 +13220,705 @@
       ],
       "type_checked": true,
       "importance_raw": 2
+    },
+    {
+      "id": "c20261106-0585",
+      "headline": "YMTC, 신규 NAND 팹에 중국산 장비 최대 70% 도입 추진",
+      "summary": [
+        "YMTC가 신규 NAND 팹에 중국산 장비를 최대 70%까지 채택하는 방향을 추진하는 것으로 전해졌다.",
+        "기사 본문이 제공되지 않아 구체적인 투자 규모와 일정은 확인할 수 없다.",
+        "장비 국산화 목표가 현실화되면 중국 메모리 업체의 공급망 자립도가 높아질 수 있다."
+      ],
+      "category": "장비/소재/부품",
+      "tags": [
+        "NAND",
+        "중국산 장비",
+        "장비 국산화",
+        "YMTC"
+      ],
+      "companies": [
+        "YMTC"
+      ],
+      "event_type": "설비 투자",
+      "confirmed": false,
+      "parties": [
+        "YMTC"
+      ],
+      "importance": 2,
+      "importance_reason": "설비 투자 3점, 미확정 -1 → 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-06T08:55:28Z",
+      "updated_at": "2026-11-09T02:27:29Z",
+      "articles": [
+        {
+          "key": "92af17d86b6e9159",
+          "title": "YMTC targets up to 70% Chinese tools for new NAND fab",
+          "url": "https://www.digitimes.com/news/a20261106VL217/ymtc-nand-equipment-manufacturing.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-06T08:55:28Z"
+        },
+        {
+          "key": "310e9ec4677a4c75",
+          "title": "China's YMTC targets 70% domestic chipmaking tools, but advanced NAND still has foreign dependency",
+          "url": "https://www.digitimes.com/news/a20261109VL215/ymtc-nand-fab-equipment-manufacturing.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-09T02:27:29Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261109-0645",
+      "headline": "KYEC, 미국 AI칩 테스트 공장 계획 유지",
+      "summary": [
+        "대만 반도체 테스트 기업 KYEC이 미국 AI칩 테스트 공장 건설 일정을 유지하고 있다고 전해졌다.",
+        "기사 본문이 제공되지 않아 구체적인 투자 규모나 완공 시점은 확인되지 않았다.",
+        "정치 환경 변화 속에서도 미국 현지 AI칩 테스트 역량을 확보하려는 움직임으로 볼 수 있다."
+      ],
+      "category": "장비/소재/부품",
+      "tags": [
+        "AI반도체",
+        "반도체 테스트",
+        "미국 공장",
+        "패키징 테스트"
+      ],
+      "companies": [
+        "KYEC"
+      ],
+      "event_type": "설비 투자",
+      "confirmed": false,
+      "parties": [
+        "KYEC"
+      ],
+      "importance": 2,
+      "importance_reason": "설비 투자 3점, 미확정 -1 → 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-09T02:16:37Z",
+      "updated_at": "2026-11-09T02:16:37Z",
+      "articles": [
+        {
+          "key": "4d35925c4c22fb01",
+          "title": "Semiconductor testing company KYEC keeps US AI chip testing plant on track despite election shift",
+          "url": "https://www.digitimes.com/news/a20261109PD200/king-yuan-testing-ai-chip-texas-capacity.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-09T02:16:37Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261109-0644",
+      "headline": "인도 반도체 확장, OSAT 투자 속 테스트 역량 리스크 부상",
+      "summary": [
+        "인도의 반도체 확장 추진에서 OSAT(후공정) 투자가 진행되면서 테스트 역량 부족 우려가 제기됐다.",
+        "기사 본문은 사진 크레딧만 포함되어 구체적 투자 규모와 일정은 확인되지 않는다.",
+        "후공정 테스트 역량이 뒷받침되지 않으면 인도 반도체 생태계 성장에 제약이 될 수 있다는 점이 산업적 의미다."
+      ],
+      "category": "파운드리/시스템반도체",
+      "tags": [
+        "인도 반도체",
+        "OSAT",
+        "후공정",
+        "테스트 역량"
+      ],
+      "companies": [],
+      "event_type": "지역·인프라",
+      "confirmed": false,
+      "parties": [],
+      "importance": 1,
+      "importance_reason": "지역·인프라 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-09T02:01:45Z",
+      "updated_at": "2026-11-09T02:01:45Z",
+      "articles": [
+        {
+          "key": "f07b519e4c923b59",
+          "title": "India's semiconductor expansion faces testing capacity risks as OSAT investments advance",
+          "url": "https://www.digitimes.com/news/a20261108VL205/testing-capacity-osat-packaging-development.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-09T02:01:45Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261109-0642",
+      "headline": "TSMC, AI 에이전트 기반 반도체 설계 자율화 추진",
+      "summary": [
+        "TSMC가 AI 에이전트로 반도체 설계 과정을 자율화하는 설계 지원 체계를 도입한다고 밝혔다.",
+        "디지털 설계 생산성 3~5배, 아날로그·RF 설계 생산성 최대 6배 향상을 목표로 한다.",
+        "설계 인력 부담과 개발 기간을 줄여 파운드리 고객의 설계 효율화에 영향을 줄 수 있다."
+      ],
+      "category": "파운드리/시스템반도체",
+      "tags": [
+        "AI 에이전트",
+        "반도체 설계 자동화",
+        "OIP",
+        "EDA",
+        "아날로그·RF 설계"
+      ],
+      "companies": [
+        "TSMC"
+      ],
+      "event_type": "업계 일반",
+      "confirmed": true,
+      "parties": [
+        "TSMC"
+      ],
+      "importance": 2,
+      "importance_reason": "업계 일반 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-09T02:00:00Z",
+      "updated_at": "2026-11-09T02:00:00Z",
+      "articles": [
+        {
+          "key": "e6922ec1bc3956fe",
+          "title": "TSMC, AI 에이전트로 반도체 설계 자율화…생산성 5배 높인다",
+          "url": "https://www.epnc.co.kr/news/articleView.html?idxno=409436",
+          "source": "테크월드뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-09T02:00:00Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261108-0622",
+      "headline": "엔비디아 황 CEO 장녀 방한 취소로 정부·기업 면담 무산",
+      "summary": [
+        "엔비디아 수석이사 매디슨 황의 방한이 가족 사유로 돌연 취소됐다.",
+        "정부 면담과 국내 기업 협력 일정이 함께 무산된 것으로 전해졌다.",
+        "방한 일정 취소로 한국 내 엔비디아 협력 논의가 일시적으로 멈춘 셈이다."
+      ],
+      "category": "정책/무역",
+      "tags": [
+        "엔비디아",
+        "매디슨 황",
+        "방한 취소",
+        "국내 기업 협력"
+      ],
+      "companies": [
+        "엔비디아",
+        "삼성전자",
+        "SK하이닉스"
+      ],
+      "event_type": "경영진 교체",
+      "confirmed": true,
+      "parties": [
+        "엔비디아"
+      ],
+      "importance": 4,
+      "importance_reason": "경영진 교체 3점, 매체 3곳 보도 +1 → 4점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "both",
+      "first_seen": "2026-11-08T00:38:30Z",
+      "updated_at": "2026-11-09T01:58:01Z",
+      "articles": [
+        {
+          "key": "36a4a061448d4195",
+          "title": "‘스파이 논란’ 한창 젠슨 황 장녀, 방한 돌연 취소…“가족 사유”",
+          "url": "https://www.dt.co.kr/article/12093701",
+          "source": "디지털타임스",
+          "lang": "ko",
+          "published_at": "2026-11-08T00:38:30Z"
+        },
+        {
+          "key": "be40074f864b9a6b",
+          "title": "매디슨 황 방한 취소…배경훈 면담·기업 협력 일정 무산",
+          "url": "https://www.yna.co.kr/view/AKR20261108015800017",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-08T00:51:36Z"
+        },
+        {
+          "key": "d4af5f129f4b89a3",
+          "title": "매디슨 황 엔비디아 수석이사 방한 취소에…정부·국내 기업 면담 잇따라 무산",
+          "url": "https://www.dt.co.kr/article/12093723",
+          "source": "디지털타임스",
+          "lang": "ko",
+          "published_at": "2026-11-08T01:43:38Z"
+        },
+        {
+          "key": "12e9f8432d6818cd",
+          "title": "Nvidia cancels South Korea trip of Jensen Huang's daughter over family reasons",
+          "url": "https://www.digitimes.com/news/a20261109PD227/jensen-huang-nvidia-ai-south-korea-2026.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-09T01:58:01Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 4
+    },
+    {
+      "id": "c20261109-0640",
+      "headline": "11월 모니터 패널 가격 보합, 노트북 수요 압박 확대",
+      "summary": [
+        "DigiTimes는 11월 모니터용 패널 가격이 보합세를 유지한다고 보도했다.",
+        "기사 본문은 사실상 비어 있어 구체적인 가격 수치와 일정은 확인되지 않는다.",
+        "노트북 쪽 수요 압박이 커지고 있다는 점이 패널 업계에 부담 요인으로 읽힌다."
+      ],
+      "category": "디스플레이",
+      "tags": [
+        "모니터 패널",
+        "패널 가격",
+        "노트북 수요"
+      ],
+      "companies": [],
+      "event_type": "가격 동향",
+      "confirmed": false,
+      "parties": [],
+      "importance": 2,
+      "importance_reason": "가격 동향 3점, 미확정 -1 → 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-09T01:46:23Z",
+      "updated_at": "2026-11-09T01:46:23Z",
+      "articles": [
+        {
+          "key": "cf4097b0a0627c35",
+          "title": "Monitor panel prices hold in November as notebook pressure mounts",
+          "url": "https://www.digitimes.com/news/a20261106PD242/panel-lcd-panel-notebook-panel-brand-demand.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-09T01:46:23Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261109-0639",
+      "headline": "애플 장기계약 공급 확보와 인텔 18A 공정 변경 소식",
+      "summary": [
+        "애플이 장기 계약을 통해 부품 공급을 선점하고 있다는 팟캐스트 보도가 나왔다.",
+        "인텔이 18A 공정을 인텔 3 공정으로 되돌리는 방향이 언급됐으나 구체적 수치와 일정은 기사에 없다.",
+        "기사 본문이 제목과 크레딧뿐이라 세부 내용은 확인되지 않으며 산업적 의미는 추가 보도 확인이 필요하다."
+      ],
+      "category": "파운드리/시스템반도체",
+      "tags": [
+        "18A",
+        "인텔 3",
+        "장기계약",
+        "공급망"
+      ],
+      "companies": [
+        "애플",
+        "인텔"
+      ],
+      "event_type": "업계 일반",
+      "confirmed": false,
+      "parties": [],
+      "importance": 1,
+      "importance_reason": "업계 일반 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-09T01:46:17Z",
+      "updated_at": "2026-11-09T01:46:17Z",
+      "articles": [
+        {
+          "key": "4c093309c7fd72d2",
+          "title": "Podcast highlights: Apple hoards supplies via long-term contracts; Intel reverts 18A to Intel 3",
+          "url": "https://www.digitimes.com/news/a20261106PD244/apple-intel-earnings-intel-3-capacity.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-09T01:46:17Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261109-0638",
+      "headline": "닛토보 T-글라스 공급 부족 심화, 생산능력 3.6배 확대 추진",
+      "summary": [
+        "닛토보의 AI칩용 T-글라스 공급 부족이 심화되고 있다는 보도가 나왔다.",
+        "회사는 생산능력을 3.6배로 늘리는 계획을 추진 중이나 기사에 구체적 일정은 나오지 않았다.",
+        "AI 반도체 기판 소재의 병목이 이어지고 있어 공급망 리스크가 커지는 신호로 볼 수 있다."
+      ],
+      "category": "장비/소재/부품",
+      "tags": [
+        "T-글라스",
+        "AI반도체",
+        "기판소재",
+        "공급부족",
+        "생산능력 확대"
+      ],
+      "companies": [
+        "닛토보"
+      ],
+      "event_type": "설비 투자",
+      "confirmed": false,
+      "parties": [
+        "닛토보"
+      ],
+      "importance": 2,
+      "importance_reason": "설비 투자 3점, 미확정 -1 → 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-09T01:45:32Z",
+      "updated_at": "2026-11-09T01:45:32Z",
+      "articles": [
+        {
+          "key": "70be8e7bff652fd6",
+          "title": "Nittobo's T-Glass supply crunch deepens despite 3.6-fold capacity expansion plan for AI chips",
+          "url": "https://www.digitimes.com/news/a20261106VL215/nittobo-production-investment-materials-expansion.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-09T01:45:32Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261109-0637",
+      "headline": "AI 연산 경쟁 심화와 D램 업체 행보 엇갈려",
+      "summary": [
+        "주간 뉴스 요약에서 AI 연산 경쟁이 치열해졌다고 전했다.",
+        "D램 경쟁사들의 행보가 엇갈리고 칩 업체들이 투자를 확대하고 있다.",
+        "다만 기사 본문이 없어 구체적 수치와 기업별 내용은 확인하기 어렵다."
+      ],
+      "category": "실적/투자/시장",
+      "tags": [
+        "AI 연산",
+        "D램",
+        "반도체 투자",
+        "주간 뉴스"
+      ],
+      "companies": [],
+      "event_type": "시장 전망·통계",
+      "confirmed": false,
+      "parties": [],
+      "importance": 1,
+      "importance_reason": "시장 전망·통계 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-09T01:41:32Z",
+      "updated_at": "2026-11-09T01:41:32Z",
+      "articles": [
+        {
+          "key": "4ea6275849c07cc1",
+          "title": "Weekly news roundup: AI compute race intensifies as DRAM rivals diverge and chipmakers expand investments",
+          "url": "https://www.digitimes.com/news/a20261109VL201/2026-competition-dram-cxmt-packaging.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-09T01:41:32Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261109-0636",
+      "headline": "디노티시아, LLM 도구 첫 오픈소스 해커톤 개최",
+      "summary": [
+        "디노티시아가 자체 개발해 공개한 LLM 학습·평가 도구를 활용한 첫 오픈소스 해커톤을 11월 14일과 21일에 연다.",
+        "참가자들은 도구를 직접 실행하고 코드를 수정해 오픈소스 프로젝트에 풀 리퀘스트를 제출하는 실습을 진행한다.",
+        "사내 LLM 개발 경험을 외부와 공유하고 공개 도구의 활용과 외부 개발자 참여를 넓히는 계기가 될 전망이다."
+      ],
+      "category": "AI반도체",
+      "tags": [
+        "LLM",
+        "오픈소스",
+        "해커톤",
+        "학습·평가 도구",
+        "풀 리퀘스트"
+      ],
+      "companies": [
+        "디노티시아"
+      ],
+      "event_type": "채용·인력",
+      "confirmed": true,
+      "parties": [
+        "디노티시아"
+      ],
+      "importance": 2,
+      "importance_reason": "채용·인력 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-09T00:30:00Z",
+      "updated_at": "2026-11-09T00:30:00Z",
+      "articles": [
+        {
+          "key": "54c90f3e6cd35fc1",
+          "title": "디노티시아, LLM 학습·평가 도구 개발 첫 오픈소스 해커톤 개최",
+          "url": "https://www.kipost.net/news/articleView.html?idxno=343108",
+          "source": "KIPOST",
+          "lang": "ko",
+          "published_at": "2026-11-09T00:30:00Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261106-0573",
+      "headline": "퀄리타스반도체, ICCAD 2026서 인터페이스 IP 시연",
+      "summary": [
+        "퀄리타스반도체가 중국 ICCAD 2026 행사에 4년 연속 참가한다고 9일 발표했다.",
+        "행사는 11월 19~20일 베이징에서 열리며, 부스에서 PCIe·UCIe·MIPI 기반 테스트 칩을 실시간 시연한다.",
+        "AI 연산 인프라와 칩렛, 피지컬 AI 등에 쓰이는 인터페이스 IP 역량을 알리는 자리다."
+      ],
+      "category": "장비/소재/부품",
+      "tags": [
+        "인터페이스 IP",
+        "PCIe",
+        "UCIe",
+        "MIPI",
+        "칩렛"
+      ],
+      "companies": [
+        "퀄리타스반도체"
+      ],
+      "event_type": "업계 일반",
+      "confirmed": true,
+      "parties": [
+        "퀄리타스반도체"
+      ],
+      "importance": 2,
+      "importance_reason": "업계 일반 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-06T06:06:17Z",
+      "updated_at": "2026-11-08T23:29:55Z",
+      "articles": [
+        {
+          "key": "7c18837e9d9e419f",
+          "title": "퀄리타스반도체, 中 'ICCAD 2026'서 초고속 인터페이스 IP 솔루션 공개",
+          "url": "https://zdnet.co.kr/view/?no=20261106141715",
+          "source": "ZDNet Korea",
+          "lang": "ko",
+          "published_at": "2026-11-06T06:06:17Z"
+        },
+        {
+          "key": "a63910ff14902eb7",
+          "title": "퀄리타스반도체, 중국 ICCAD 2026서 인터페이스 IP 실시간 시연",
+          "url": "https://www.thelec.kr/news/articleView.html?idxno=65076",
+          "source": "디일렉",
+          "lang": "ko",
+          "published_at": "2026-11-08T23:29:55Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261108-0634",
+      "headline": "부산서 반도체 제조기술 국제학술대회 개최 예정",
+      "summary": [
+        "한국반도체디스플레이기술학회가 9일부터 13일까지 부산 해운대구에서 반도체 제조기술 국제학술대회를 연다.",
+        "행사에서는 AI 혁신과 산업 간 협력이 주요 의제로 논의될 예정이며 기사에 제시된 세부 프로그램은 확인되지 않는다.",
+        "이번 학술대회는 반도체 제조 분야의 기술 교류와 산학 협력을 넓히는 계기가 될 것으로 보인다."
+      ],
+      "category": "AI반도체",
+      "tags": [
+        "반도체 제조기술",
+        "국제학술대회",
+        "AI 혁신",
+        "산학협력"
+      ],
+      "companies": [
+        "한국반도체디스플레이기술학회"
+      ],
+      "event_type": "업계 일반",
+      "confirmed": true,
+      "parties": [],
+      "importance": 2,
+      "importance_reason": "업계 일반 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-08T23:12:11Z",
+      "updated_at": "2026-11-08T23:12:11Z",
+      "articles": [
+        {
+          "key": "02ffdf247a4e57f2",
+          "title": "부산서 반도체 제조기술 국제학술대회…AI 혁신·협력 논의",
+          "url": "https://www.yna.co.kr/view/AKR20261109015200051",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-08T23:12:11Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261108-0632",
+      "headline": "SK하이닉스·삼성 인사, 맞춤형 HBM 시대 기술통 전진 배치",
+      "summary": [
+        "SK하이닉스가 미국 반도체 사업을 이끄는 자리에 메모리 개발 전문가를 발탁했고 삼성전자도 유사한 흐름을 보였다.",
+        "기사 본문이 일부만 제공되어 구체적인 인선 대상자와 직책, 시기 등 세부 내용은 확인되지 않는다.",
+        "맞춤형 HBM 확대 흐름 속에서 기술 이해도가 높은 인물을 해외 사업에 배치하는 경향을 보여준다."
+      ],
+      "category": "메모리",
+      "tags": [
+        "맞춤형 HBM",
+        "경영진 인사",
+        "미주사업",
+        "메모리 개발"
+      ],
+      "companies": [
+        "SK하이닉스",
+        "삼성전자"
+      ],
+      "event_type": "경영진 교체",
+      "confirmed": true,
+      "parties": [
+        "SK하이닉스"
+      ],
+      "importance": 4,
+      "importance_reason": "경영진 교체 3점, 관심 기업(SK하이닉스) +1 → 4점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-08T21:09:00Z",
+      "updated_at": "2026-11-08T21:09:00Z",
+      "articles": [
+        {
+          "key": "4c695b48b441cb8d",
+          "title": "맞춤형 HBM이 바꾼 SK·삼성 인사…기술통이 미주사업 이끈다",
+          "url": "https://www.yna.co.kr/view/AKR20261108042900003",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-08T21:09:00Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 4
+    },
+    {
+      "id": "c20261106-0549",
+      "headline": "AI 피크아웃 우려에 메모리 주가 급락",
+      "summary": [
+        "미국 중간선거 이후 데이터센터 건립이 지연될 것이라는 전망이 나오며 메모리 업종이 흔들렸다.",
+        "삼성전자와 SK하이닉스 등 메모리 강자들의 주가가 이틀 새 두 자릿수 가까이 하락했다는 보도가 나왔다.",
+        "AI 수요 둔화 우려가 메모리 업황 전망에 부담으로 작용할 수 있어 투자자 경계가 커졌다."
+      ],
+      "category": "실적/투자/시장",
+      "tags": [
+        "AI 피크아웃",
+        "데이터센터",
+        "메모리",
+        "중간선거",
+        "주가 하락"
+      ],
+      "companies": [
+        "삼성전자",
+        "SK하이닉스"
+      ],
+      "event_type": "주가 등락",
+      "confirmed": false,
+      "parties": [],
+      "importance": 1,
+      "importance_reason": "주가 등락 1점, 미확정 -1 → 1점(최저점)",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "both",
+      "first_seen": "2026-11-06T00:28:13Z",
+      "updated_at": "2026-11-08T21:00:00Z",
+      "articles": [
+        {
+          "key": "361ea2f9e2782bec",
+          "title": "Samsung, SK hynix slide 10% as AI data center fears spread",
+          "url": "https://www.koreaherald.com/article/10927984",
+          "source": "Korea Herald",
+          "lang": "en",
+          "published_at": "2026-11-06T00:28:13Z"
+        },
+        {
+          "key": "6128a878f37dbbd1",
+          "title": "2거래일 만 ‘두자릿수’ 뚝…메모리 덮친 美 중간선거 후폭풍 언제까지 가나",
+          "url": "https://www.dt.co.kr/article/12093837",
+          "source": "디지털타임스",
+          "lang": "ko",
+          "published_at": "2026-11-08T21:00:00Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 0
+    },
+    {
+      "id": "c20261108-0631",
+      "headline": "외인 매도에 삼성전자·SK하이닉스 급락, 증권가 분할 매수 권고",
+      "summary": [
+        "미국 중간선거 결과 여파로 국내 반도체 대형주 삼성전자와 SK하이닉스가 급락했다.",
+        "증권가는 주가가 역사적 저평가 구간에 들어섰다며 분할 매수 대응을 권하고 있다.",
+        "AI 데이터센터 규제 우려가 번졌으나 메모리 업황은 여전히 견조하다는 평가가 나온다."
+      ],
+      "category": "실적/투자/시장",
+      "tags": [
+        "주가 급락",
+        "외국인 매도",
+        "분할 매수",
+        "AI 데이터센터 규제",
+        "메모리"
+      ],
+      "companies": [
+        "삼성전자",
+        "SK하이닉스"
+      ],
+      "event_type": "주가 등락",
+      "confirmed": false,
+      "parties": [],
+      "importance": 1,
+      "importance_reason": "주가 등락 1점, 미확정 -1 → 1점(최저점)",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-08T20:30:00Z",
+      "updated_at": "2026-11-08T20:30:00Z",
+      "articles": [
+        {
+          "key": "fce4bef5508de0c0",
+          "title": "외인 투매에 털린 ‘삼전닉스’…증권가 “역사적 저점, 분할 매수 적기”",
+          "url": "https://www.dt.co.kr/article/12093842",
+          "source": "디지털타임스",
+          "lang": "ko",
+          "published_at": "2026-11-08T20:30:00Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 0
     }
   ]
 }
