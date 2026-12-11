@@ -20771,6 +20771,3657 @@
       ],
       "type_checked": true,
       "importance_raw": 1
+    },
+    {
+      "id": "c20261111-0863",
+      "headline": "금속 없는 유연한 TADF 분자로 주황~적색 OLED 구현",
+      "summary": [
+        "오사카대 연구팀이 금속을 쓰지 않는 주황~적색 TADF 발광체를 개발했다.",
+        "새 분자로 만든 OLED는 598~624nm에서 발광하며 외부양자효율이 최대 14.9%에 달했다.",
+        "기존 강성 구조 없이도 장파장 발광을 구현해 고효율 적색 OLED 소재 설계의 가능성을 넓혔다."
+      ],
+      "category": "디스플레이",
+      "tags": [
+        "TADF",
+        "OLED",
+        "적색 발광",
+        "through-space charge transfer",
+        "외부양자효율"
+      ],
+      "companies": [],
+      "event_type": "업계 일반",
+      "confirmed": true,
+      "parties": [
+        "오사카대"
+      ],
+      "importance": 2,
+      "importance_reason": "업계 일반 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-11T14:00:04Z",
+      "updated_at": "2026-11-11T14:00:04Z",
+      "articles": [
+        {
+          "key": "d3ade8aa94c24e52",
+          "title": "Researchers design flexible, metal-free TADF molecules for efficient orange-to-red OLEDs",
+          "url": "https://www.oled-info.com/researchers-design-flexible-metal-free-tadf-molecules-efficient-orange-red",
+          "source": "OLED-info",
+          "lang": "en",
+          "published_at": "2026-11-11T14:00:04Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261111-0862",
+      "headline": "코그니칩, AI로 칩 설계 기간 단축 프로그램 공개",
+      "summary": [
+        "AI 반도체 설계 스타트업 코그니칩이 AI 기반 신규 설계 프로그램의 작동 방식을 공개했다.",
+        "이 프로그램은 노동 집약적인 설계 작업을 자동화해 설계 기간을 수개월에서 수일 수준으로 줄이는 것이 목표다.",
+        "칩 설계 시간이 크게 줄면 반도체 제품 개발 주기가 빨라지고 설계 인력 부담도 완화될 수 있다."
+      ],
+      "category": "AI반도체",
+      "tags": [
+        "AI 칩 설계",
+        "설계 자동화",
+        "반도체 설계 단축",
+        "EDA"
+      ],
+      "companies": [
+        "코그니칩"
+      ],
+      "event_type": "업계 일반",
+      "confirmed": true,
+      "parties": [
+        "코그니칩"
+      ],
+      "importance": 2,
+      "importance_reason": "업계 일반 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-11T13:30:00Z",
+      "updated_at": "2026-11-11T13:30:00Z",
+      "articles": [
+        {
+          "key": "a8a3b7cf8dff7bdd",
+          "title": "Cognichip reveals how its new AI-assisted program can slash chip design times from months to days — automating labor-intensive tasks cuts design time down, Chief Product Officer explains",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/cognichip-reveals-how-its-new-ai-assisted-program-can-slash-chip-design-times-from-months-to-days-automating-labor-intensive-tasks-cuts-design-time-down-chief-product-officer-explains",
+          "source": "Tom's Hardware",
+          "lang": "en",
+          "published_at": "2026-11-11T13:30:00Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261111-0797",
+      "headline": "두산, 일렉트로니카 2026서 AI가속기 CCL로 유럽 공략",
+      "summary": [
+        "두산이 독일 뮌헨 전자부품 전시회 일렉트로니카 2026에 참가해 유럽 시장 신규 고객사 확보에 나선다.",
+        "전시회는 10일부터 13일까지 열리며 AI가속기용과 하이엔드 CCL 소재를 선보인다.",
+        "AI 반도체 기판 소재 경쟁력을 바탕으로 유럽 고객사 다변화를 노리는 행보다."
+      ],
+      "category": "장비/소재/부품",
+      "tags": [
+        "CCL",
+        "AI가속기",
+        "하이엔드 CCL",
+        "일렉트로니카 2026",
+        "유럽 시장"
+      ],
+      "companies": [
+        "두산"
+      ],
+      "event_type": "업계 일반",
+      "confirmed": true,
+      "parties": [
+        "두산"
+      ],
+      "importance": 2,
+      "importance_reason": "업계 일반 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-11T00:50:45Z",
+      "updated_at": "2026-11-11T10:33:00Z",
+      "articles": [
+        {
+          "key": "de203e8ddd0fd243",
+          "title": "두산, AI 반도체 핵심소재 CCL로 유럽 시장 공략",
+          "url": "https://www.yna.co.kr/view/AKR20261111049600003",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-11T00:50:45Z"
+        },
+        {
+          "key": "729d9e70c21af9d2",
+          "title": "두산, AI가속기·하이엔드 CCL로 유럽시장 공략",
+          "url": "https://www.dt.co.kr/article/12094692",
+          "source": "디지털타임스",
+          "lang": "ko",
+          "published_at": "2026-11-11T10:33:00Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261111-0856",
+      "headline": "메모리 가격 급등에 저가폰 원가 부담 가중",
+      "summary": [
+        "저가형 스마트폰 부품 원가에서 메모리가 차지하는 비중이 54%로 절반을 넘어섰다고 보도됐다.",
+        "1년 사이 메모리 원가 비중이 약 2.7배로 뛰어 원가 상승분을 판매가에 반영하기 어려운 상황이다.",
+        "제조사들의 수익성 압박이 커지며 저가폰 가격 인상 요구가 높아질 것으로 보인다."
+      ],
+      "category": "메모리",
+      "tags": [
+        "메모리 가격",
+        "저가폰",
+        "부품 원가",
+        "가격 인상"
+      ],
+      "companies": [
+        "삼성전자",
+        "SK하이닉스"
+      ],
+      "event_type": "가격 동향",
+      "confirmed": true,
+      "parties": [],
+      "importance": 4,
+      "importance_reason": "가격 동향 3점, 매체 3곳 보도 +1 → 4점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-11T08:29:55Z",
+      "updated_at": "2026-11-11T09:59:05Z",
+      "articles": [
+        {
+          "key": "66fdce53509afaa9",
+          "title": "저가폰 부품원가 절반 넘은 메모리…가격 인상 압박",
+          "url": "https://www.yna.co.kr/view/AKR20261111160200017",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-11T08:29:55Z"
+        },
+        {
+          "key": "5d52155f0c18ece4",
+          "title": "메모리값 급등에 저가폰 부품원가 비중 54%⋯1년 새 2.7배 ↑",
+          "url": "https://www.inews24.com/view/2025198",
+          "source": "아이뉴스24",
+          "lang": "ko",
+          "published_at": "2026-11-11T08:31:23Z"
+        },
+        {
+          "key": "411853d3e72f92e4",
+          "title": "저가폰 덮친 ‘메모리 쇼크’… 원가 절반 넘겼다",
+          "url": "https://www.dt.co.kr/article/12094677",
+          "source": "디지털타임스",
+          "lang": "ko",
+          "published_at": "2026-11-11T09:59:05Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 4
+    },
+    {
+      "id": "c20261111-0860",
+      "headline": "삼성전자 노조, 호남팹 조성을 임단협 카드로 제시",
+      "summary": [
+        "삼성전자 반도체 노조가 호남 반도체 클러스터 조성을 임금·단체협약 협상 카드로 내놓았다.",
+        "이재명 대통령은 지난 7월 노동쟁의 대상이 지나치게 넓어지고 있다고 지적했고 고용노동부도 교섭 범위에 우려를 표했다.",
+        "정부와 노조의 입장 차가 드러나면서 투자 계획과 노사 협상이 얽힌 새로운 갈등 양상이 주목된다."
+      ],
+      "category": "정책/무역",
+      "tags": [
+        "호남팹",
+        "임단협",
+        "노동쟁의",
+        "반도체 클러스터",
+        "노조 교섭"
+      ],
+      "companies": [
+        "삼성전자"
+      ],
+      "event_type": "경영진 교체",
+      "confirmed": false,
+      "parties": [
+        "삼성전자"
+      ],
+      "importance": 3,
+      "importance_reason": "경영진 교체 3점, 관심 기업(삼성전자) +1, 미확정 -1 → 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-11T09:43:49Z",
+      "updated_at": "2026-11-11T09:43:49Z",
+      "articles": [
+        {
+          "key": "0efe9a6d0f0fdbc1",
+          "title": "\"호남팹 임단협 하자\"… 정부 안중 없는 삼전 노조",
+          "url": "https://www.dt.co.kr/article/12094674",
+          "source": "디지털타임스",
+          "lang": "ko",
+          "published_at": "2026-11-11T09:43:49Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
+    },
+    {
+      "id": "c20261111-0859",
+      "headline": "어보브반도체, 대표 보수 해결 위해 정관 변경 추진",
+      "summary": [
+        "어보브반도체가 8개월째 보수를 받지 못한 최원 대표 문제 해결을 위해 정관 변경을 추진한다.",
+        "정관에 보수한도를 정하고 이사회가 개별 보수를 정하는 방식이며, 12월 18일 임시주총에서 상정한다.",
+        "정관 변경은 특별결의 사항이라 보수한도 승인보다 많은 찬성이 필요해 주주 동의 여부가 관건이다."
+      ],
+      "category": "정책/무역",
+      "tags": [
+        "정관 변경",
+        "이사 보수",
+        "임시주총",
+        "특별결의"
+      ],
+      "companies": [
+        "어보브반도체"
+      ],
+      "event_type": "경영진 교체",
+      "confirmed": true,
+      "parties": [
+        "어보브반도체"
+      ],
+      "importance": 3,
+      "importance_reason": "경영진 교체 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-11T09:36:08Z",
+      "updated_at": "2026-11-11T09:36:08Z",
+      "articles": [
+        {
+          "key": "871843dce7090f89",
+          "title": "8개월째 대표 월급 못 준 어보브반도체… 꺼낸 카드가?",
+          "url": "https://www.thelec.kr/news/articleView.html?idxno=65296",
+          "source": "디일렉",
+          "lang": "ko",
+          "published_at": "2026-11-11T09:36:08Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
+    },
+    {
+      "id": "c20261111-0858",
+      "headline": "AMD, 산업용 6세대 EPYC 임베디드 CPU 공개",
+      "summary": [
+        "AMD가 10일(현지시간) 산업 장비용 6세대 CPU '에픽 임베디드 9006' 시리즈를 공개했다.",
+        "반도체 자동 검사 장비와 기업용 저장장치 제어 시스템처럼 대량 데이터 처리가 필요한 장비를 겨냥했다.",
+        "반도체 검사 장비 등 산업용 고성능 CPU 시장에서 AMD의 입지를 넓힐 제품으로 볼 수 있다."
+      ],
+      "category": "AI반도체",
+      "tags": [
+        "에픽 임베디드 9006",
+        "산업용 CPU",
+        "반도체 검사 장비",
+        "데이터 처리"
+      ],
+      "companies": [
+        "AMD",
+        "삼성전자"
+      ],
+      "event_type": "신제품·신기술·양산",
+      "confirmed": true,
+      "parties": [
+        "AMD"
+      ],
+      "importance": 5,
+      "importance_reason": "신제품·신기술·양산 5점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-11T09:30:58Z",
+      "updated_at": "2026-11-11T09:30:58Z",
+      "articles": [
+        {
+          "key": "b09b534816dff452",
+          "title": "AMD, 신형 산업용 CPU 공개…삼성과 메모리 검사 협력",
+          "url": "https://www.inews24.com/view/2025220",
+          "source": "아이뉴스24",
+          "lang": "ko",
+          "published_at": "2026-11-11T09:30:58Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 5
+    },
+    {
+      "id": "c20261111-0857",
+      "headline": "중국 Moonshot AI, 미국 제재 칩 우회 접근 의혹",
+      "summary": [
+        "중국 AI 기업 Moonshot AI가 미국 제재 대상 엔비디아 칩에 접근했다는 보도가 나왔다.",
+        "기사 본문은 이미지 크레딧만 있어 구체적 수량이나 경로는 확인되지 않는다.",
+        "미국 수출 통제의 실효성과 중국 AI 기업의 칩 확보 경쟁에 대한 논란이 커질 수 있다."
+      ],
+      "category": "정책/무역",
+      "tags": [
+        "수출규제",
+        "엔비디아",
+        "AI반도체",
+        "Moonshot AI",
+        "칩 우회"
+      ],
+      "companies": [
+        "Moonshot AI",
+        "엔비디아"
+      ],
+      "event_type": "소송·특허",
+      "confirmed": false,
+      "parties": [
+        "Moonshot AI",
+        "엔비디아"
+      ],
+      "importance": 2,
+      "importance_reason": "소송·특허 3점, 미확정 -1 → 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-11T09:18:11Z",
+      "updated_at": "2026-11-11T09:18:11Z",
+      "articles": [
+        {
+          "key": "81055520e5937646",
+          "title": "Moonshot AI reportedly accessed restricted Nvidia chips in China despite US ban",
+          "url": "https://www.digitimes.com/news/a20261111VL223/moonshot-nvidia-chips-beijing-exports.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-11T09:18:11Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261109-0705",
+      "headline": "EV그룹, 패키징 기술로 양자컴퓨팅 큐비트 확장 지원",
+      "summary": [
+        "EV그룹이 양자 칩 개발사와 제조사의 큐비트 확장 제조 요건을 지원하고 있다고 밝혔다.",
+        "첨단 패키징, 이종 집적, 포토닉스 분야 전문성으로 새로운 설계와 공정을 개발·검증하도록 돕는다.",
+        "양자 컴퓨팅 제조 장비·공정 수요가 커지는 흐름을 보여주며, 맥킨지는 2035년 경제효과를 최대 2조7000억달러로 전망했다."
+      ],
+      "category": "장비/소재/부품",
+      "tags": [
+        "양자컴퓨팅",
+        "큐비트 확장",
+        "첨단 패키징",
+        "이종 집적",
+        "포토닉스"
+      ],
+      "companies": [
+        "EV그룹"
+      ],
+      "event_type": "업계 일반",
+      "confirmed": true,
+      "parties": [
+        "EV그룹"
+      ],
+      "importance": 3,
+      "importance_reason": "업계 일반 2점, 매체 3곳 보도 +1 → 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "both",
+      "first_seen": "2026-11-09T21:24:25Z",
+      "updated_at": "2026-11-11T08:30:00Z",
+      "articles": [
+        {
+          "key": "cb74273188e3c42b",
+          "title": "EV Group Advances Qubit Scaling Through Semiconductor Packaging Technology",
+          "url": "https://www.semiconductor-digest.com/ev-group-advances-qubit-scaling-through-semiconductor-packaging-technology/?utm_source=rss&utm_medium=rss&utm_campaign=ev-group-advances-qubit-scaling-through-semiconductor-packaging-technology",
+          "source": "Semiconductor Digest",
+          "lang": "en",
+          "published_at": "2026-11-09T21:24:25Z"
+        },
+        {
+          "key": "f8ee160c5447d11a",
+          "title": "EVG, 첨단 본딩 기술로 양자컴퓨팅 개발 지원",
+          "url": "https://www.thelec.kr/news/articleView.html?idxno=65241",
+          "source": "디일렉",
+          "lang": "ko",
+          "published_at": "2026-11-11T00:33:17Z"
+        },
+        {
+          "key": "589d07bd01f63a0e",
+          "title": "EV그룹, 첨단 패키징 분야 전문성 기반 양자 컴퓨팅 큐비트 확장 가속화 지원",
+          "url": "https://www.epnc.co.kr/news/articleView.html?idxno=409614",
+          "source": "테크월드뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-11T08:30:00Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
+    },
+    {
+      "id": "c20261106-0597",
+      "headline": "다이아몬드 파운드리, 200mm 단결정 다이아몬드 웨이퍼 공개",
+      "summary": [
+        "다이아몬드 파운드리가 200mm 단결정 다이아몬드 웨이퍼 성장에 성공했다고 발표했다.",
+        "기사들은 이 웨이퍼를 세계 최초 사례로 소개하며 직경 200mm 규격의 단결정 다이아몬드를 다뤘다.",
+        "반도체 기판 소재로서 다이아몬드의 대구경화 가능성을 보여준 사례로 업계의 관심을 모으고 있다."
+      ],
+      "category": "장비/소재/부품",
+      "tags": [
+        "단결정 다이아몬드",
+        "200mm 웨이퍼",
+        "차세대 기판",
+        "대구경화"
+      ],
+      "companies": [
+        "Diamond Foundry"
+      ],
+      "event_type": "신제품·신기술·양산",
+      "confirmed": true,
+      "parties": [
+        "Diamond Foundry"
+      ],
+      "importance": 5,
+      "importance_reason": "신제품·신기술·양산 5점, 매체 3곳 보도 +1 → 5점(최고점)",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-06T16:03:48Z",
+      "updated_at": "2026-11-11T08:20:00Z",
+      "articles": [
+        {
+          "key": "a2899d7e48e17f1b",
+          "title": "Diamond Foundry Announces First-Ever D200mm Single-Crystal Diamond",
+          "url": "https://www.semiconductor-digest.com/diamond-foundry-announces-first-ever-d200mm-single-crystal-diamond/?utm_source=rss&utm_medium=rss&utm_campaign=diamond-foundry-announces-first-ever-d200mm-single-crystal-diamond",
+          "source": "Semiconductor Digest",
+          "lang": "en",
+          "published_at": "2026-11-06T16:03:48Z"
+        },
+        {
+          "key": "3d7353949e3a09ce",
+          "title": "Diamond Foundry creates world's first 200mm single-crystal diamond wafer",
+          "url": "https://www.tomshardware.com/pc-components/cooling/diamond-foundry-creates-worlds-first-200mm-single-crystal-diamond-wafer-massive-gem-aims-to-solve-ai-chip-cooling-crisis-envisioned-as-a-cooling-material-for-semiconductors",
+          "source": "Tom's Hardware",
+          "lang": "en",
+          "published_at": "2026-11-08T15:25:00Z"
+        },
+        {
+          "key": "4cea7d191de1bd31",
+          "title": "Diamond Foundry says it has grown a 200mm single-crystal diamond",
+          "url": "https://www.digitimes.com/news/a20261111PR201/200mm-2026-silicon-manufacturing-growth.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-11T08:20:00Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 6
+    },
+    {
+      "id": "c20261111-0855",
+      "headline": "Quadric Chimera GPNPU, 가변 길이 프롬프트 단일 바이너리 처리",
+      "summary": [
+        "Quadric의 Chimera GPNPU는 설정한 최대 용량 안에서 하나의 그래프로 모든 길이의 프롬프트를 처리하는 방식을 제시했다.",
+        "기존 컴파일 스택은 1024토큰용 그래프를 50토큰 입력에도 전체 위치로 계산해 나머지를 패딩으로 낭비하며, 길이 구간별 바이너리를 따로 만들어야 했다.",
+        "엣지 기기에서 길이별 바이너리 관리와 패딩 연산 낭비를 줄일 수 있어, 온디바이스 LLM 설계 비용 절감에 의미가 있다."
+      ],
+      "category": "AI반도체",
+      "tags": [
+        "Chimera GPNPU",
+        "가변 길이 프롬프트",
+        "온디바이스 LLM",
+        "엣지 AI",
+        "패딩 연산"
+      ],
+      "companies": [
+        "Quadric"
+      ],
+      "event_type": "업계 일반",
+      "confirmed": true,
+      "parties": [
+        "Quadric"
+      ],
+      "importance": 2,
+      "importance_reason": "업계 일반 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-11T08:02:29Z",
+      "updated_at": "2026-11-11T08:02:29Z",
+      "articles": [
+        {
+          "key": "9a12fbd255652a96",
+          "title": "Variable-Length Prompts on Chimera GPNPU",
+          "url": "https://semiengineering.com/variable-length-prompts-on-chimera-gpnpu/",
+          "source": "Semiconductor Engineering",
+          "lang": "en",
+          "published_at": "2026-11-11T08:02:29Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261111-0854",
+      "headline": "UCIe 2.5D·3D 멀티다이 연결 설계 차이 정리",
+      "summary": [
+        "UCIe를 2.5D 패키지와 3D 적층 설계에 적용할 때의 차이를 다룬 백서가 공개됐다.",
+        "2.5D에서는 패키지 채널의 삽입 손실과 크로스토크가, 3D에서는 짧은 수직 연결과 미세 피치 본딩이 핵심 변수로 제시됐다.",
+        "멀티다이 설계에서 인터페이스, 패키지 토폴로지, 구현 전략을 맞추는 엔지니어링 고려사항을 설명한다."
+      ],
+      "category": "AI반도체",
+      "tags": [
+        "UCIe",
+        "2.5D 패키징",
+        "3D 적층",
+        "멀티다이",
+        "다이투다이 연결"
+      ],
+      "companies": [],
+      "event_type": "업계 일반",
+      "confirmed": true,
+      "parties": [],
+      "importance": 2,
+      "importance_reason": "업계 일반 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-11T08:01:52Z",
+      "updated_at": "2026-11-11T08:01:52Z",
+      "articles": [
+        {
+          "key": "987135d0ff5e42c4",
+          "title": "UCIe Connectivity for 2.5D and 3D Multi-Die Designs",
+          "url": "https://semiengineering.com/ucie-connectivity-for-2-5d-and-3d-multi-die-designs/",
+          "source": "Semiconductor Engineering",
+          "lang": "en",
+          "published_at": "2026-11-11T08:01:52Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261111-0853",
+      "headline": "반도체 블로그 리뷰: 인터커넥트·AI 인프라 기술 동향",
+      "summary": [
+        "시놉시스·지멘스·케이던스 등 업계 기술 전문가들이 블로그에서 인터커넥트와 검증 기법을 다뤘다.",
+        "AI 인프라 연산 확장을 위해 데이터 전송 대역폭과 전력 효율이 핵심이라는 분석이 제시됐다.",
+        "SEMI 심포지엄에서는 AI 영향으로 반도체 산업 매출이 2030년경 3조 달러까지 성장할 것이라는 전망이 나왔다."
+      ],
+      "category": "실적/투자/시장",
+      "tags": [
+        "인터커넥트",
+        "AI 인프라",
+        "아날로그 검증",
+        "반도체 시장 전망"
+      ],
+      "companies": [
+        "시놉시스",
+        "지멘스",
+        "케이던스",
+        "Arm",
+        "키사이트"
+      ],
+      "event_type": "시장 전망·통계",
+      "confirmed": true,
+      "parties": [],
+      "importance": 2,
+      "importance_reason": "시장 전망·통계 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-11T08:01:21Z",
+      "updated_at": "2026-11-11T08:01:21Z",
+      "articles": [
+        {
+          "key": "427bf6b33d8242e1",
+          "title": "Blog Review: Nov. 11",
+          "url": "https://semiengineering.com/blog-review-nov-11-3/",
+          "source": "Semiconductor Engineering",
+          "lang": "en",
+          "published_at": "2026-11-11T08:01:21Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261111-0852",
+      "headline": "호남 반도체 예산안 국회 예산소위 보류, 여야 충돌",
+      "summary": [
+        "국회 산업위 예산소위가 1조5천억원 규모의 호남 반도체 예산안 심사를 보류했다.",
+        "여당은 예산을 4배로 늘리자고 주장하고 야당은 삭감을 요구하며 충돌했다.",
+        "예산 향방에 따라 호남권 반도체 클러스터 사업 추진 일정이 영향을 받을 전망이다."
+      ],
+      "category": "정책/무역",
+      "tags": [
+        "호남 반도체",
+        "국회 예산",
+        "예산소위",
+        "반도체 클러스터"
+      ],
+      "companies": [],
+      "event_type": "지역·인프라",
+      "confirmed": false,
+      "parties": [],
+      "importance": 1,
+      "importance_reason": "지역·인프라 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-11T07:59:01Z",
+      "updated_at": "2026-11-11T07:59:01Z",
+      "articles": [
+        {
+          "key": "784db64857a88c4e",
+          "title": "산자소위, 호남반도체 예산 보류…與 \"4배로\"·국힘 \"삭감\" 충돌",
+          "url": "https://www.yna.co.kr/view/AKR20261111152000001",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-11T07:59:01Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261111-0850",
+      "headline": "삼성전자 평택 방류수 수온저감시설 내년 봄 가동 예정",
+      "summary": [
+        "경기 평택시는 삼성전자 평택사업장의 반도체 방류수 수온을 낮추는 시설을 발표했다.",
+        "이 시설은 내년 봄 정식 가동될 예정이며, 기사 요약본에 세부 수치는 나오지 않았다.",
+        "지역 환경 부담을 줄이는 인프라 조치로, 반도체 생산 현장의 환경 대응 사례가 된다."
+      ],
+      "category": "장비/소재/부품",
+      "tags": [
+        "수온저감시설",
+        "방류수",
+        "평택사업장",
+        "환경규제"
+      ],
+      "companies": [
+        "삼성전자"
+      ],
+      "event_type": "지역·인프라",
+      "confirmed": true,
+      "parties": [
+        "삼성전자"
+      ],
+      "importance": 3,
+      "importance_reason": "지역·인프라 2점, 관심 기업(삼성전자) +1 → 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-11T07:50:00Z",
+      "updated_at": "2026-11-11T07:50:00Z",
+      "articles": [
+        {
+          "key": "7be6386055a92e2c",
+          "title": "삼성전자 평택사업장 반도체 방류수 수온저감시설 내년 봄 가동",
+          "url": "https://www.yna.co.kr/view/AKR20261111149400061",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-11T07:50:00Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
+    },
+    {
+      "id": "c20261111-0851",
+      "headline": "삼성전자, 실리콘 포토닉스 특허 확보 보도",
+      "summary": [
+        "삼성전자가 Rockley로부터 실리콘 포토닉스 특허 4건을 사들였다는 보도가 나왔다.",
+        "기사 본문은 SEDEX 2026에서 CPO 광 인터커넥트 시연을 선보였다는 내용만 담고 있어 특허 거래 세부 내용은 확인되지 않는다.",
+        "CPO 기술 경쟁이 가속되는 가운데 광 연결 기술 확보가 차세대 AI 반도체 인터커넥트 경쟁력에 영향을 줄 수 있다."
+      ],
+      "category": "장비/소재/부품",
+      "tags": [
+        "실리콘 포토닉스",
+        "CPO",
+        "광 인터커넥트",
+        "특허"
+      ],
+      "companies": [
+        "삼성전자",
+        "Rockley"
+      ],
+      "event_type": "소송·특허",
+      "confirmed": false,
+      "parties": [
+        "삼성전자",
+        "Rockley"
+      ],
+      "importance": 3,
+      "importance_reason": "소송·특허 3점, 관심 기업(삼성전자) +1, 미확정 -1 → 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-11T07:50:00Z",
+      "updated_at": "2026-11-11T07:50:00Z",
+      "articles": [
+        {
+          "key": "9f9965abcf5ecff2",
+          "title": "Samsung reportedly buys four silicon photonics patents from Rockley",
+          "url": "https://www.digitimes.com/news/a20261111VL219/samsung-silicon-photonics-2026-cpo.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-11T07:50:00Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
+    },
+    {
+      "id": "c20261111-0849",
+      "headline": "호남 반도체 클러스터 부지 공사 사전 준비 착수",
+      "summary": [
+        "LH가 광주 군공항 부지에 들어설 호남 반도체 클러스터 산업단지 조성 공사의 사전 준비에 나섰다.",
+        "기사에는 건설 장비 보관 부지 확보 작업이 포함된 것으로 보이나 세부 수치와 일정은 확인되지 않았다.",
+        "지역 반도체 산업 기반 조성이 본격화되는 신호로, 호남권 반도체 생태계 구축에 의미가 있다."
+      ],
+      "category": "장비/소재/부품",
+      "tags": [
+        "호남 반도체 클러스터",
+        "산업단지",
+        "군공항 부지",
+        "부지 조성"
+      ],
+      "companies": [
+        "LH"
+      ],
+      "event_type": "지역·인프라",
+      "confirmed": true,
+      "parties": [
+        "LH"
+      ],
+      "importance": 2,
+      "importance_reason": "지역·인프라 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-11T07:48:56Z",
+      "updated_at": "2026-11-11T07:48:56Z",
+      "articles": [
+        {
+          "key": "c143d37d292ffd41",
+          "title": "LH, 호남 반도체 부지 터닦기 공사 사전 준비 착수",
+          "url": "https://www.yna.co.kr/view/AKR20261111151000054",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-11T07:48:56Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261111-0848",
+      "headline": "한국공학대 남옥현 교수, 국제 반도체 학회 국내 대학 유일 기조강연",
+      "summary": [
+        "한국공학대 남옥현 교수 연구팀이 중국 시안에서 열린 제12회 APWS 2026에서 기조강연을 맡았다.",
+        "기사 본문이 짧게 잘려 있어 강연의 구체적 연구 내용과 세부 성과는 확인되지 않는다.",
+        "다이아몬드 기반 차세대 반도체 연구 역량이 국제 무대에서 인정받았다는 점이 의미다."
+      ],
+      "category": "AI반도체",
+      "tags": [
+        "다이아몬드 반도체",
+        "차세대 반도체",
+        "APWS 2026",
+        "기조강연"
+      ],
+      "companies": [
+        "한국공학대학교"
+      ],
+      "event_type": "홍보·수상",
+      "confirmed": true,
+      "parties": [],
+      "importance": 1,
+      "importance_reason": "홍보·수상 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-11T07:40:46Z",
+      "updated_at": "2026-11-11T07:40:46Z",
+      "articles": [
+        {
+          "key": "7bdff080fe5646d3",
+          "title": "한국공학대 남옥현 교수, APWS 2026에서 국내 대학 유일 기조강연",
+          "url": "https://www.dt.co.kr/article/12094614",
+          "source": "디지털타임스",
+          "lang": "ko",
+          "published_at": "2026-11-11T07:40:46Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261111-0847",
+      "headline": "삼성전기 실리콘커패시터 신사업, 인텔과 1.5조 공급계약",
+      "summary": [
+        "삼성전기가 미래 신사업인 실리콘커패시터 제품을 마벨향으로 양산하고 올해 5월 인텔과 장기공급계약을 체결했다.",
+        "계약 규모는 1조5570억원이며 장 대표는 1000억원 이상의 의미 있는 매출을 목표로 제시했었다.",
+        "1000억원대 목표로 출발한 신사업이 조 단위 물량을 확보해 삼성전기의 새로운 성장 동력이 될 전망이다."
+      ],
+      "category": "실적/투자/시장",
+      "tags": [
+        "실리콘커패시터",
+        "장기공급계약",
+        "FC-BGA",
+        "미래 신사업"
+      ],
+      "companies": [
+        "삼성전기",
+        "인텔",
+        "마벨"
+      ],
+      "event_type": "수주·공급",
+      "confirmed": true,
+      "parties": [
+        "삼성전기",
+        "인텔"
+      ],
+      "importance": 3,
+      "importance_reason": "수주·공급 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-11T07:39:02Z",
+      "updated_at": "2026-11-11T07:39:02Z",
+      "articles": [
+        {
+          "key": "74727c7259690d1d",
+          "title": "장덕현 승부수 통했다…미래 성장판 열린 삼성전기",
+          "url": "https://www.thelec.kr/news/articleView.html?idxno=65271",
+          "source": "디일렉",
+          "lang": "ko",
+          "published_at": "2026-11-11T07:39:02Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
+    },
+    {
+      "id": "c20261111-0846",
+      "headline": "캐논, 12월 KrF 노광장비 출시 예정",
+      "summary": [
+        "캐논이 시간당 400장 처리 성능을 갖춘 KrF 노광장비를 12월 출시한다는 소식이다.",
+        "기사 본문이 사실상 없어 출시 세부 사양과 가격 등 추가 정보는 확인되지 않는다.",
+        "성숙 공정용 장비 수요에 영향을 줄 수 있는 신제품 소식으로 볼 수 있다."
+      ],
+      "category": "장비/소재/부품",
+      "tags": [
+        "KrF 노광장비",
+        "캐논",
+        "웨이퍼 처리량",
+        "노광장비"
+      ],
+      "companies": [
+        "캐논"
+      ],
+      "event_type": "업계 일반",
+      "confirmed": false,
+      "parties": [
+        "캐논"
+      ],
+      "importance": 1,
+      "importance_reason": "업계 일반 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-11T07:30:00Z",
+      "updated_at": "2026-11-11T07:30:00Z",
+      "articles": [
+        {
+          "key": "bc430dd9eba5ca63",
+          "title": "Canon to launch KrF lithography scanner rated at 400 wafers per hour in December",
+          "url": "https://www.digitimes.com/news/a20261111PR200/canon-launch-scanner-2026-wafer.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-11T07:30:00Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261110-0759",
+      "headline": "삼성전자, 3D 큐브-H 설계 키트 2027년 초 목표",
+      "summary": [
+        "삼성전자가 첨단 패키징 기술 3D 큐브-H의 첫 설계 키트를 2027년 초까지 내놓는 것을 목표로 하고 있다.",
+        "이재용 회장이 2026년 11월 1일 일본 요코하마의 첨단 패키지 연구소를 방문했다는 소식이 함께 전해졌다.",
+        "3D 패키징 경쟁이 심화되는 가운데 설계 생태계 확보를 위한 움직임으로 해석된다."
+      ],
+      "category": "파운드리/시스템반도체",
+      "tags": [
+        "3D 큐브-H",
+        "첨단 패키징",
+        "설계 키트",
+        "2027년"
+      ],
+      "companies": [
+        "삼성전자"
+      ],
+      "event_type": "업계 일반",
+      "confirmed": false,
+      "parties": [
+        "삼성전자"
+      ],
+      "importance": 2,
+      "importance_reason": "업계 일반 2점, 관심 기업(삼성전자) +1, 미확정 -1 → 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "both",
+      "first_seen": "2026-11-10T05:44:03Z",
+      "updated_at": "2026-11-11T07:25:00Z",
+      "articles": [
+        {
+          "key": "b47c3f8e4bb4f5e1",
+          "title": "삼성전자, 첨단 패키징 '3D 큐브-H' 내년 초 개발완료 목표",
+          "url": "https://zdnet.co.kr/view/?no=20261110104822",
+          "source": "ZDNet Korea",
+          "lang": "ko",
+          "published_at": "2026-11-10T05:44:03Z"
+        },
+        {
+          "key": "00c6d723d1f9d041",
+          "title": "Samsung targets early 2027 for first 3D Cube-H design kit",
+          "url": "https://www.digitimes.com/news/a20261111VL210/samsung-3d-design-2027-technology.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-11T07:25:00Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261111-0844",
+      "headline": "PC 완제품 재고 증가, 2027년 메모리 조달 계획 조정 움직임",
+      "summary": [
+        "TrendForce는 1년 넘게 이어진 메모리 가격 상승이 소비자 가전 업계의 원가 부담을 키우고 있다고 분석했다.",
+        "노트북 출하량이 2026년 3분기부터 전분기 대비 급감할 것으로 전망되며, PC 업체들은 판매 부진과 완제품 재고 누적에 직면했다.",
+        "이에 일부 PC 업체는 2027년 메모리 조달 계획을 조정하고 있어 메모리 수요 흐름에 영향을 줄 수 있다."
+      ],
+      "category": "메모리",
+      "tags": [
+        "메모리 가격",
+        "노트북 출하",
+        "완제품 재고",
+        "2027 조달 계획"
+      ],
+      "companies": [
+        "TrendForce"
+      ],
+      "event_type": "시장 전망·통계",
+      "confirmed": true,
+      "parties": [],
+      "importance": 2,
+      "importance_reason": "시장 전망·통계 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-11T07:20:31Z",
+      "updated_at": "2026-11-11T07:20:31Z",
+      "articles": [
+        {
+          "key": "946ca5339c9fd778",
+          "title": "Mounting Finished-Goods Inventories Prompt Some PC OEMs to Adjust Memory Procurement Plans for 2027, Says TrendForce",
+          "url": "https://www.trendforce.com/presscenter/news/20261111-13303.html",
+          "source": "TrendForce",
+          "lang": "en",
+          "published_at": "2026-11-11T07:20:31Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261111-0843",
+      "headline": "AMD, TSMC 2나노 공정 바탕 3세대 EPYC 로드맵 공개",
+      "summary": [
+        "AMD가 3세대에 걸친 EPYC 서버 CPU 로드맵을 공개했다고 DigiTimes Asia가 보도했다.",
+        "기사 본문은 이미지 캡션만 있어 제품 사양이나 출시 일정 등 구체적 수치는 확인되지 않는다.",
+        "TSMC 2나노 공정 진전과 맞물려 차세대 서버 칩 경쟁과 파운드리 수요에 영향을 줄 전망이다."
+      ],
+      "category": "AI반도체",
+      "tags": [
+        "EPYC",
+        "2나노",
+        "TSMC",
+        "서버 CPU",
+        "로드맵"
+      ],
+      "companies": [
+        "AMD",
+        "TSMC"
+      ],
+      "event_type": "업계 일반",
+      "confirmed": true,
+      "parties": [
+        "AMD",
+        "TSMC"
+      ],
+      "importance": 2,
+      "importance_reason": "업계 일반 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-11T06:58:18Z",
+      "updated_at": "2026-11-11T06:58:18Z",
+      "articles": [
+        {
+          "key": "9750a2ce2da0533d",
+          "title": "AMD unveils three-gen EPYC roadmap as TSMC 2nm process advances",
+          "url": "https://www.digitimes.com/news/a20261111PD259/amd-2nm-tsmc-data-center-cpu.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-11T06:58:18Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261111-0842",
+      "headline": "코오롱인더, 폴더블 소재 효과에 3분기 영업익 66%↑",
+      "summary": [
+        "코오롱인더스트리가 3분기 연결 매출 1조 2747억원, 영업이익 402억원을 잠정 집계해 11일 공시했다.",
+        "전년 같은 기간 대비 매출은 9.8%, 영업이익은 66.0% 늘었으며 폴더블용 투명 CPI 필름 공급 확대가 주요 요인이었다.",
+        "폴더블 디스플레이 소재 수요가 실적을 끌어올린 것으로, 고부가 소재 중심 사업 구조의 효과로 볼 수 있다."
+      ],
+      "category": "실적/투자/시장",
+      "tags": [
+        "투명 CPI 필름",
+        "폴더블 디스플레이",
+        "3분기 실적",
+        "고부가 소재"
+      ],
+      "companies": [
+        "코오롱인더스트리"
+      ],
+      "event_type": "실적",
+      "confirmed": true,
+      "parties": [
+        "코오롱인더스트리"
+      ],
+      "importance": 3,
+      "importance_reason": "실적 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-11T06:50:56Z",
+      "updated_at": "2026-11-11T06:50:56Z",
+      "articles": [
+        {
+          "key": "94d37e582f2afd46",
+          "title": "코오롱인더, 폴더블 소재 힘입어 호실적…3분기 영업익 전년비 66%↑",
+          "url": "https://zdnet.co.kr/view/?no=20261111155056",
+          "source": "ZDNet Korea",
+          "lang": "ko",
+          "published_at": "2026-11-11T06:50:56Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
+    },
+    {
+      "id": "c20261111-0841",
+      "headline": "AMD, 6세대 에픽 베니스 정식 출시…서버 CPU 경쟁 본격화",
+      "summary": [
+        "AMD가 Zen 6 기반 6세대 서버 CPU 에픽 '베니스'를 공식 출시하고 정식 판매에 들어갔다.",
+        "주요 서버 제조사들이 베니스 기반 시스템 출하를 시작했으며 마이크로소프트 애저와 오라클 클라우드도 언급됐다.",
+        "가격 대비 성능을 앞세운 AMD의 서버 CPU 점유율 확대 전략이 본격화될 전망이다."
+      ],
+      "category": "AI반도체",
+      "tags": [
+        "6세대 에픽",
+        "베니스",
+        "Zen 6",
+        "서버 CPU",
+        "가성비"
+      ],
+      "companies": [
+        "AMD",
+        "엔비디아",
+        "마이크로소프트",
+        "오라클"
+      ],
+      "event_type": "신제품·신기술·양산",
+      "confirmed": true,
+      "parties": [
+        "AMD"
+      ],
+      "importance": 5,
+      "importance_reason": "신제품·신기술·양산 5점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-11T06:47:13Z",
+      "updated_at": "2026-11-11T06:47:13Z",
+      "articles": [
+        {
+          "key": "bf37b85a59081142",
+          "title": "AMD, 6세대 에픽 '베니스' 공식 출시...\"엔비디아 대비 성능 3.7배\"",
+          "url": "https://www.thelec.kr/news/articleView.html?idxno=65270",
+          "source": "디일렉",
+          "lang": "ko",
+          "published_at": "2026-11-11T06:47:13Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 5
+    },
+    {
+      "id": "c20261111-0840",
+      "headline": "엠케이피, 올해 매출 두 배 전망…美 장비사와 양산 논의",
+      "summary": [
+        "엠케이피가 반도체 장비용 MFC 주문 급증에 힘입어 올해 매출이 작년의 두 배가 될 것이라고 밝혔다.",
+        "전석환 대표는 올해 연간 매출 400억원, 이익률 20% 수준을 예상했고 미국 장비사 A사와 대규모 양산 공급을 논의 중이다.",
+        "A사와의 계약이 성사되면 내년 매출도 크게 늘어날 전망이며 장비 부품 업체의 성장 신호로 볼 수 있다."
+      ],
+      "category": "장비/소재/부품",
+      "tags": [
+        "MFC",
+        "질량유량제어기",
+        "반도체 장비",
+        "양산 공급"
+      ],
+      "companies": [
+        "엠케이피",
+        "A사"
+      ],
+      "event_type": "가격 동향",
+      "confirmed": false,
+      "parties": [
+        "엠케이피",
+        "A사"
+      ],
+      "importance": 2,
+      "importance_reason": "가격 동향 3점, 미확정 -1 → 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-11T06:45:30Z",
+      "updated_at": "2026-11-11T06:45:30Z",
+      "articles": [
+        {
+          "key": "7244b8a06e6a9634",
+          "title": "엠케이피 \"내년 매출 최대 800억\"…美대형 장비사와 양산 공급 논의",
+          "url": "https://www.thelec.kr/news/articleView.html?idxno=65283",
+          "source": "디일렉",
+          "lang": "ko",
+          "published_at": "2026-11-11T06:45:30Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261111-0839",
+      "headline": "화순 동복댐 증축, 반도체 산단 용수 확보와 이주단지 조성",
+      "summary": [
+        "정부가 호남 반도체 국가산업단지 용수 공급을 위해 화순 동복댐 증축을 추진하고 있다.",
+        "수몰되는 주민 280가구를 위해 이주단지를 조성하는 방안이 함께 다뤄지고 있다.",
+        "반도체 산단의 용수 인프라 확충은 지역 산업 기반 마련의 전제 조건으로 의미가 크다."
+      ],
+      "category": "정책/무역",
+      "tags": [
+        "동복댐",
+        "호남 반도체 국가산업단지",
+        "용수 공급",
+        "이주단지",
+        "수몰 주민"
+      ],
+      "companies": [],
+      "event_type": "지역·인프라",
+      "confirmed": false,
+      "parties": [],
+      "importance": 1,
+      "importance_reason": "지역·인프라 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-11T06:42:34Z",
+      "updated_at": "2026-11-11T06:42:34Z",
+      "articles": [
+        {
+          "key": "6d0b967565a53426",
+          "title": "화순 동복댐 증축 280가구 수몰주민 위한 이주단지 조성",
+          "url": "https://www.yna.co.kr/view/AKR20261111131800054",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-11T06:42:34Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261108-0624",
+      "headline": "TSMC, 3D D램 진출설 부인하고 파운드리 집중 강조",
+      "summary": [
+        "TSMC가 엔비디아 대상 3D D램 개발 보도에 대해 핵심 파운드리 사업에 집중하겠다고 입장을 밝혔다.",
+        "기사 본문이 제공되지 않아 구체적인 일정이나 수치는 확인할 수 없다.",
+        "메모리 시장 진입 보도를 부인한 것으로, 메모리 업계 경쟁 구도에 대한 해석에 영향을 줄 수 있다."
+      ],
+      "category": "파운드리/시스템반도체",
+      "tags": [
+        "3D D램",
+        "파운드리",
+        "엔비디아",
+        "TSMC"
+      ],
+      "companies": [
+        "TSMC",
+        "엔비디아"
+      ],
+      "event_type": "업계 일반",
+      "confirmed": true,
+      "parties": [
+        "TSMC"
+      ],
+      "importance": 2,
+      "importance_reason": "업계 일반 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "both",
+      "first_seen": "2026-11-08T01:08:52Z",
+      "updated_at": "2026-11-11T06:37:55Z",
+      "articles": [
+        {
+          "key": "fa6c92739af364e6",
+          "title": "TSMC, 3D D램 진출설에 \"핵심 파운드리 사업 집중\" 부인",
+          "url": "https://zdnet.co.kr/view/?no=20261107230421",
+          "source": "ZDNet Korea",
+          "lang": "ko",
+          "published_at": "2026-11-08T01:08:52Z"
+        },
+        {
+          "key": "b79fdd518f773a94",
+          "title": "TSMC reaffirms foundry focus after report of 3D DRAM plans for Nvidia",
+          "url": "https://www.digitimes.com/news/a20261109VL202/tsmc-taiwan-dram-nvidia-3d.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-09T01:06:10Z"
+        },
+        {
+          "key": "8d4642e2ce807d7e",
+          "title": "TSMC unlikely to enter 3D DRAM; CXMT expansion a bigger threat",
+          "url": "https://www.digitimes.com/news/a20261111PD251/dram-tsmc-3d-cxmt-expansion.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-11T06:37:55Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261111-0837",
+      "headline": "소형 메모리 구매사, 직접 공급에서 사실상 배제",
+      "summary": [
+        "기사 제목에 따르면 소형 메모리 구매사들이 직접 공급 체계에서 사실상 배제됐다는 Smith의 발언이 보도됐다.",
+        "본문은 이미지 출처 표기인 'Credit: SK Hynix' 한 줄뿐이라 구체적인 수치나 일정은 확인되지 않는다.",
+        "공급이 대형 고객 중심으로 쏠린다는 신호로 읽히지만, 세부 내용은 원문 확인이 필요하다."
+      ],
+      "category": "메모리",
+      "tags": [
+        "메모리 공급",
+        "직접 공급",
+        "중소 구매사",
+        "SK하이닉스"
+      ],
+      "companies": [
+        "SK하이닉스"
+      ],
+      "event_type": "업계 일반",
+      "confirmed": false,
+      "parties": [],
+      "importance": 1,
+      "importance_reason": "업계 일반 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-11T06:35:00Z",
+      "updated_at": "2026-11-11T06:35:00Z",
+      "articles": [
+        {
+          "key": "033add9e6f5999c4",
+          "title": "Smaller memory buyers 'basically shut out' of direct supply, Smith says",
+          "url": "https://www.digitimes.com/news/a20261110VL218/spot-market-electronics-hbm-chips-chairman.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-11T06:35:00Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261111-0801",
+      "headline": "SK하이닉스 LPDDR5X, 산업용 기능안전 국제인증 획득",
+      "summary": [
+        "SK하이닉스가 LPDDR5X 제품과 개발 프로세스에 대해 IEC 61508 SIL 3 인증을 받았다고 11일 발표했다.",
+        "지난 1월 차량용 기능안전 인증에 이어 적용처를 로봇과 스마트팩토리 등 산업용으로 넓히는 것이다.",
+        "피지컬 AI 시장에서 메모리 신뢰성을 앞세워 고객 확보를 노리는 행보로 풀이된다."
+      ],
+      "category": "메모리",
+      "tags": [
+        "LPDDR5X",
+        "기능안전",
+        "IEC 61508",
+        "피지컬 AI",
+        "SIL 3"
+      ],
+      "companies": [
+        "SK하이닉스"
+      ],
+      "event_type": "소송·특허",
+      "confirmed": true,
+      "parties": [
+        "SK하이닉스"
+      ],
+      "importance": 5,
+      "importance_reason": "소송·특허 3점, 관심 기업(SK하이닉스) +1, 매체 6곳 보도 +1 → 5점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-11T01:08:06Z",
+      "updated_at": "2026-11-11T06:33:41Z",
+      "articles": [
+        {
+          "key": "0b0225ac0d9c5997",
+          "title": "SK하이닉스, 피지컬 AI 메모리 안전·보안 강화…국제 인증 2종 획득",
+          "url": "https://www.dt.co.kr/article/12094448",
+          "source": "디지털타임스",
+          "lang": "ko",
+          "published_at": "2026-11-11T01:08:06Z"
+        },
+        {
+          "key": "aa0fd2af316d5c4b",
+          "title": "SK하이닉스, 메모리 안전성·보안성 입증…피지컬 AI 주도권 잡는다",
+          "url": "https://www.epnc.co.kr/news/articleView.html?idxno=409569",
+          "source": "테크월드뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-11T01:13:41Z"
+        },
+        {
+          "key": "cfe256eceb070d4b",
+          "title": "SK하이닉스, 안전·보안 국제 인증으로 피지컬 AI 메모리 신뢰성 강화",
+          "url": "https://www.kipost.net/news/articleView.html?idxno=343201",
+          "source": "KIPOST",
+          "lang": "ko",
+          "published_at": "2026-11-11T01:22:49Z"
+        },
+        {
+          "key": "8034b95585c39c2a",
+          "title": "SK하이닉스, 저전력 D램 안전·보안 국제인증…피지컬 AI 공략",
+          "url": "https://www.yna.co.kr/view/AKR20261111067600003",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-11T01:43:51Z"
+        },
+        {
+          "key": "466099136758151a",
+          "title": "SK하이닉스, '피지컬 AI' 메모리 보안인증 라인업 확대",
+          "url": "https://zdnet.co.kr/view/?no=20261111111359",
+          "source": "ZDNet Korea",
+          "lang": "ko",
+          "published_at": "2026-11-11T02:59:50Z"
+        },
+        {
+          "key": "7ede6a04d15044d3",
+          "title": "SK하이닉스 LPDDR5X, 산업용 기능안전 인증 획득",
+          "url": "https://www.thelec.kr/news/articleView.html?idxno=65280",
+          "source": "디일렉",
+          "lang": "ko",
+          "published_at": "2026-11-11T06:33:41Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 5
+    },
+    {
+      "id": "c20261111-0836",
+      "headline": "인피니언 최대 분기 실적, 전력반도체 AI 성장세 전환",
+      "summary": [
+        "인피니언이 역대 최대 분기 실적을 기록했다는 소식이 전해졌다.",
+        "기사 본문은 사진 크레딧만 있어 구체적 매출·이익 수치와 일정은 확인되지 않는다.",
+        "전력반도체가 경기 회복 국면을 넘어 AI 수요가 이끄는 성장으로 옮겨가고 있음을 보여준다."
+      ],
+      "category": "실적/투자/시장",
+      "tags": [
+        "전력반도체",
+        "인피니언",
+        "AI 데이터센터",
+        "실적"
+      ],
+      "companies": [
+        "인피니언"
+      ],
+      "event_type": "실적",
+      "confirmed": true,
+      "parties": [
+        "인피니언"
+      ],
+      "importance": 3,
+      "importance_reason": "실적 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-11T06:20:54Z",
+      "updated_at": "2026-11-11T06:20:54Z",
+      "articles": [
+        {
+          "key": "abaf2636875c81bf",
+          "title": "Infineon's record quarter shows power chips moving from cyclical recovery to AI-led growth",
+          "url": "https://www.digitimes.com/news/a20261111VL217/infineon-power-semiconductors-data-growth-2026.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-11T06:20:54Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
+    },
+    {
+      "id": "c20261110-0780",
+      "headline": "LG화학 여수공장 반도체 세정 소재 증설 검토",
+      "summary": [
+        "LG화학이 전남 여수 공장에 반도체 소재 생산시설 증설을 검토하는 것으로 알려졌다.",
+        "기사에 구체적인 투자 규모와 일정은 나와 있지 않으며, 증설 계획은 검토 단계다.",
+        "반도체 소재 국내 생산 확대 흐름 속에서 지역 사회의 관심이 쏠리는 상황이다."
+      ],
+      "category": "장비/소재/부품",
+      "tags": [
+        "IPA",
+        "반도체 세정 소재",
+        "여수공장",
+        "생산시설 증설"
+      ],
+      "companies": [
+        "LG화학"
+      ],
+      "event_type": "설비 투자",
+      "confirmed": false,
+      "parties": [
+        "LG화학"
+      ],
+      "importance": 2,
+      "importance_reason": "설비 투자 3점, 미확정 -1 → 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-10T09:49:34Z",
+      "updated_at": "2026-11-11T06:15:35Z",
+      "articles": [
+        {
+          "key": "47539719ada983eb",
+          "title": "LG화학, 여수공장서 ‘반도체 세정 소재’ 증설 검토",
+          "url": "https://www.dt.co.kr/article/12094372",
+          "source": "디지털타임스",
+          "lang": "ko",
+          "published_at": "2026-11-10T09:49:34Z"
+        },
+        {
+          "key": "1b97b10332f059a3",
+          "title": "LG화학 여수공장 반도체 소재 IPA 생산시설 증설 검토",
+          "url": "https://www.yna.co.kr/view/AKR20261111126800054",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-11T06:15:35Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261111-0835",
+      "headline": "레나테크놀로지, 알칼리 식각으로 유리기판 미세홀 공략",
+      "summary": [
+        "독일 식각장비사 레나테크놀로지가 유리기판 TGV 형성에 알칼리 식각 공정을 핵심으로 제시했다.",
+        "알칼리 식각은 테이퍼 각도가 최대 1도까지 낮아져 산성 식각(3~5도)보다 같은 면적에 더 많은 홀을 배치할 수 있다.",
+        "다만 낮은 쓰루풋을 고온 공정으로 보완하는 방식이며, 이는 패키징 유리기판 양산 경쟁력과 직결될 것으로 보인다."
+      ],
+      "category": "장비/소재/부품",
+      "tags": [
+        "유리기판",
+        "TGV",
+        "알칼리 식각",
+        "테이퍼 각도",
+        "LIDE",
+        "반도체 패키징"
+      ],
+      "companies": [
+        "레나테크놀로지",
+        "LPKF"
+      ],
+      "event_type": "업계 일반",
+      "confirmed": false,
+      "parties": [
+        "레나테크놀로지"
+      ],
+      "importance": 1,
+      "importance_reason": "업계 일반 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-11T06:14:32Z",
+      "updated_at": "2026-11-11T06:14:32Z",
+      "articles": [
+        {
+          "key": "04eea620db101f32",
+          "title": "유리기판 난제 미세홀 형성…알칼리 소재로 뚫는다",
+          "url": "https://zdnet.co.kr/view/?no=20261111100326",
+          "source": "ZDNet Korea",
+          "lang": "ko",
+          "published_at": "2026-11-11T06:14:32Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261111-0834",
+      "headline": "호남 반도체 산단 송전선로 내년 착공, 주민 이주 과제",
+      "summary": [
+        "호남권 반도체 산업단지에 전력을 공급할 송전선로 공사가 내년 1월 시작될 예정이다.",
+        "산업용수 확보를 위한 동복댐 증축도 추진되며, 약 280가구의 이주가 예상된다.",
+        "전력·용수 인프라는 확보되지만 주민 보상과 정착 지원이 산단 조성의 과제로 남았다."
+      ],
+      "category": "정책/무역",
+      "tags": [
+        "송전선로",
+        "산업단지",
+        "동복댐",
+        "나주 에너지 거점",
+        "전력 인프라"
+      ],
+      "companies": [],
+      "event_type": "지역·인프라",
+      "confirmed": true,
+      "parties": [],
+      "importance": 2,
+      "importance_reason": "지역·인프라 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-11T06:02:29Z",
+      "updated_at": "2026-11-11T06:02:29Z",
+      "articles": [
+        {
+          "key": "792a3e8fde6a4ac3",
+          "title": "호남 반도체 산단 전력망 내년 착공…나주 에너지 거점 육성",
+          "url": "https://www.dt.co.kr/article/12094564",
+          "source": "디지털타임스",
+          "lang": "ko",
+          "published_at": "2026-11-11T06:02:29Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261111-0833",
+      "headline": "알리바바, 칩 설계 자회사 T-Head 홍콩 IPO 추진",
+      "summary": [
+        "알리바바가 반도체 설계 자회사 T-Head의 홍콩 증시 상장을 위해 관련 서류를 제출했다.",
+        "기사 본문이 제공되지 않아 상장 규모와 일정 등 구체적 수치는 확인되지 않는다.",
+        "중국 자체 AI 칩 설계 역량이 자본시장을 통해 확장될 수 있다는 점에서 의미가 있다."
+      ],
+      "category": "실적/투자/시장",
+      "tags": [
+        "T-Head",
+        "홍콩 IPO",
+        "AI반도체",
+        "칩 설계",
+        "중국 반도체"
+      ],
+      "companies": [
+        "알리바바",
+        "T-Head"
+      ],
+      "event_type": "재무·주주",
+      "confirmed": false,
+      "parties": [
+        "알리바바",
+        "T-Head"
+      ],
+      "importance": 1,
+      "importance_reason": "재무·주주 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-11T05:43:42Z",
+      "updated_at": "2026-11-11T05:43:42Z",
+      "articles": [
+        {
+          "key": "b2c3b917dc86081d",
+          "title": "Alibaba files to spin off chip design unit T-Head for Hong Kong IPO",
+          "url": "https://www.digitimes.com/news/a20261111VL216/alibaba-t-head-ipo-spin-off-design.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-11T05:43:42Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261111-0813",
+      "headline": "삼성전자 동반성장지수 15년 연속 최우수 등급",
+      "summary": [
+        "삼성전자가 동반성장위원회 동반성장지수 평가에서 최우수 등급을 받았다고 11일 밝혔다.",
+        "15년 연속 최우수 등급을 받은 기업은 삼성전자가 유일하다고 전해졌다.",
+        "삼성전자는 스마트공장에 이어 제조 AI까지 중소기업 현장에 확대하며 협력사 지원을 넓히고 있다."
+      ],
+      "category": "실적/투자/시장",
+      "tags": [
+        "동반성장지수",
+        "스마트공장",
+        "제조 AI",
+        "협력사 지원"
+      ],
+      "companies": [
+        "삼성전자"
+      ],
+      "event_type": "홍보·수상",
+      "confirmed": true,
+      "parties": [
+        "삼성전자"
+      ],
+      "importance": 3,
+      "importance_reason": "홍보·수상 1점, 관심 기업(삼성전자) +1, 매체 5곳 보도 +1 → 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-11T03:00:00Z",
+      "updated_at": "2026-11-11T05:41:14Z",
+      "articles": [
+        {
+          "key": "8750c717185fe8b8",
+          "title": "삼성전자, 동반성장지수 15년 연속 최우수…도입 이후 유일",
+          "url": "https://www.dt.co.kr/article/12094488",
+          "source": "디지털타임스",
+          "lang": "ko",
+          "published_at": "2026-11-11T03:00:00Z"
+        },
+        {
+          "key": "18c6c324586d094b",
+          "title": "삼성전자, 협력사 경쟁력 높였다…동반성장 최우수 15년 연속 최우수",
+          "url": "https://www.epnc.co.kr/news/articleView.html?idxno=409580",
+          "source": "테크월드뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-11T03:00:00Z"
+        },
+        {
+          "key": "cc2f8e514ac096c9",
+          "title": "삼성전자, 동반성장 평가 '최우수'…국내 유일 15년 연속",
+          "url": "https://www.yna.co.kr/view/AKR20261111087200003",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-11T03:00:02Z"
+        },
+        {
+          "key": "3621df59d131f8f4",
+          "title": "삼성전자, 동반성장지수 15년 연속 '최우수' 국내 유일",
+          "url": "https://zdnet.co.kr/view/?no=20261111105105",
+          "source": "ZDNet Korea",
+          "lang": "ko",
+          "published_at": "2026-11-11T03:00:04Z"
+        },
+        {
+          "key": "7a5c2b58360923ed",
+          "title": "삼성전자, 협력사에 '제조 AI' 심는다…기업 최초 동반성장지수 15년 연속 최우수",
+          "url": "https://www.etnews.com/20261111000350",
+          "source": "전자신문",
+          "lang": "ko",
+          "published_at": "2026-11-11T05:41:14Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
+    },
+    {
+      "id": "c20261111-0832",
+      "headline": "익산시, 반도체 소부장 특화단지 미래 전략 논의",
+      "summary": [
+        "전북 익산시가 신동 익산공공영상미디어센터에서 반도체 소부장 특화단지의 미래를 주제로 타운홀미팅을 열었다.",
+        "기사 본문이 짧아 구체적인 참석 인원, 세부 계획과 수치는 확인되지 않았다.",
+        "지역 차원에서 소부장 특화단지 육성 방향을 주민과 함께 모색하는 움직임으로 볼 수 있다."
+      ],
+      "category": "장비/소재/부품",
+      "tags": [
+        "소부장 특화단지",
+        "반도체 소부장",
+        "타운홀미팅",
+        "익산 산업단지"
+      ],
+      "companies": [],
+      "event_type": "지역·인프라",
+      "confirmed": true,
+      "parties": [],
+      "importance": 2,
+      "importance_reason": "지역·인프라 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-11T05:34:04Z",
+      "updated_at": "2026-11-11T05:34:04Z",
+      "articles": [
+        {
+          "key": "a8964217961a0b9f",
+          "title": "익산시, 반도체 소부장 특화단지 미래 그린다…타운홀미팅 개최",
+          "url": "https://www.yna.co.kr/view/AKR20261111116400055",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-11T05:34:04Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261111-0831",
+      "headline": "구글 TPU 확대, 삼성·SK하이닉스 HBM 수요 다변화 기회",
+      "summary": [
+        "구글이 자체 AI 칩 TPU를 자사 데이터센터 밖으로 판매 확대하고 있으며, 신규 TPU 시스템 2종을 공개했다.",
+        "기사에는 TPU 8i Max 등 신제품명만 언급되었고 구체적 수치나 출하 일정은 확인되지 않았다.",
+        "엔비디아 중심 GPU 생태계 밖으로 HBM 수요처가 넓어질 수 있어 삼성전자와 SK하이닉스에 긍정적 요인이다."
+      ],
+      "category": "AI반도체",
+      "tags": [
+        "TPU",
+        "HBM",
+        "구글 AI칩",
+        "엔비디아 대안"
+      ],
+      "companies": [
+        "구글",
+        "삼성전자",
+        "SK하이닉스",
+        "엔비디아"
+      ],
+      "event_type": "수주·공급",
+      "confirmed": true,
+      "parties": [
+        "구글",
+        "삼성전자",
+        "SK하이닉스"
+      ],
+      "importance": 4,
+      "importance_reason": "수주·공급 3점, 관심 기업(SK하이닉스, 삼성전자) +1 → 4점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-11T05:24:11Z",
+      "updated_at": "2026-11-11T05:24:11Z",
+      "articles": [
+        {
+          "key": "299256e0ad3dc1ac",
+          "title": "Google's AI chip expansion opens new doors for Samsung, SK hynix",
+          "url": "https://www.koreaherald.com/article/10933783",
+          "source": "Korea Herald",
+          "lang": "en",
+          "published_at": "2026-11-11T05:24:11Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 4
+    },
+    {
+      "id": "c20261111-0829",
+      "headline": "모건스탠리·노무라, AI 메모리 호황 지속 기간 두고 목표가 격차",
+      "summary": [
+        "모건스탠리가 SK하이닉스 목표가를 38% 낮춰 160만 원으로, 삼성전자는 19% 낮춰 30만 9천 원으로 제시했다.",
+        "노무라와 모건스탠리는 2027년 이후 메모리 수익성에 대해 엇갈린 전망을 내놓고 있다.",
+        "칩 공급 증가와 데이터센터 지연 위험이 부각되며 메모리 업황 피크 우려가 커지고 있다."
+      ],
+      "category": "실적/투자/시장",
+      "tags": [
+        "AI 메모리",
+        "목표주가",
+        "HBM",
+        "데이터센터",
+        "공급 증가"
+      ],
+      "companies": [
+        "SK하이닉스",
+        "삼성전자",
+        "모건스탠리",
+        "노무라"
+      ],
+      "event_type": "시장 전망·통계",
+      "confirmed": true,
+      "parties": [
+        "모건스탠리",
+        "노무라"
+      ],
+      "importance": 2,
+      "importance_reason": "시장 전망·통계 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-11T04:53:51Z",
+      "updated_at": "2026-11-11T04:53:51Z",
+      "articles": [
+        {
+          "key": "4bd08cb8475f7a4a",
+          "title": "Samsung, SK hynix price targets diverge nearly threefold over AI outlook",
+          "url": "https://www.koreaherald.com/article/10933728",
+          "source": "Korea Herald",
+          "lang": "en",
+          "published_at": "2026-11-11T04:53:51Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261111-0828",
+      "headline": "파워로직, AI 칩 부족에 게이밍 매출 39% 급감",
+      "summary": [
+        "파워로직의 매출이 전년 대비 39% 감소했다는 보도가 나왔다.",
+        "기사 본문이 없어 세부 수치와 사유의 구체적 내용은 확인할 수 없다.",
+        "AI 칩 공급 부족이 게이밍 부문 매출 감소로 이어졌다는 점에서 관련 수요 흐름을 보여준다."
+      ],
+      "category": "실적/투자/시장",
+      "tags": [
+        "AI칩 부족",
+        "게이밍",
+        "매출 감소",
+        "파워로직"
+      ],
+      "companies": [
+        "파워로직"
+      ],
+      "event_type": "실적",
+      "confirmed": false,
+      "parties": [
+        "파워로직"
+      ],
+      "importance": 2,
+      "importance_reason": "실적 3점, 미확정 -1 → 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-11T04:49:22Z",
+      "updated_at": "2026-11-11T04:49:22Z",
+      "articles": [
+        {
+          "key": "289f5f23edefd044",
+          "title": "Powerlogic revenue falls 39% as AI chip shortages hit gaming",
+          "url": "https://www.digitimes.com/news/a20261110PD245/powerlogic-revenue-chips-ai-applications-growth.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-11T04:49:22Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261111-0827",
+      "headline": "엔비디아, GPU에 광 인터커넥트 길 여는 OOI 구조 공개",
+      "summary": [
+        "엔비디아가 GPU에 광 인터커넥트를 도입할 수 있는 OOI 아키텍처를 선보인 것으로 전해졌다.",
+        "기사 본문은 사진 출처 표기만 남아 있어 구체적인 사양·일정·수치는 확인되지 않는다.",
+        "GPU 간 데이터 전송을 광신호로 바꾸는 흐름이 AI 가속기 설계에 영향을 줄 수 있다."
+      ],
+      "category": "AI반도체",
+      "tags": [
+        "OOI 아키텍처",
+        "광 인터커넥트",
+        "GPU",
+        "엔비디아 AI 가속기"
+      ],
+      "companies": [
+        "엔비디아"
+      ],
+      "event_type": "업계 일반",
+      "confirmed": false,
+      "parties": [
+        "엔비디아"
+      ],
+      "importance": 1,
+      "importance_reason": "업계 일반 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-11T04:49:14Z",
+      "updated_at": "2026-11-11T04:49:14Z",
+      "articles": [
+        {
+          "key": "16b61a63f86ae851",
+          "title": "Nvidia's OOI architecture paves way for optical interconnects in GPUs",
+          "url": "https://www.digitimes.com/news/a20261110PD250/nvidia-digitimes-interposer-bandwidth-silicon.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-11T04:49:14Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261111-0826",
+      "headline": "엔비디아 보안 조사에 대만 공급망 발주 점검",
+      "summary": [
+        "엔비디아가 보안 관련 조사를 받으면서 대만 공급망 발주가 면밀히 들여다보이고 있다는 보도가 나왔다.",
+        "기사 본문이 제공되지 않아 조사의 구체적 내용, 대상 기업, 발주 규모는 확인되지 않는다.",
+        "AI 반도체 공급망 전반의 불확실성이 커질 수 있어 관련 업체들의 주문 흐름을 주시할 필요가 있다."
+      ],
+      "category": "AI반도체",
+      "tags": [
+        "엔비디아",
+        "보안 조사",
+        "대만 공급망",
+        "발주"
+      ],
+      "companies": [
+        "엔비디아",
+        "TSMC"
+      ],
+      "event_type": "업계 일반",
+      "confirmed": false,
+      "parties": [
+        "엔비디아"
+      ],
+      "importance": 1,
+      "importance_reason": "업계 일반 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-11T04:49:00Z",
+      "updated_at": "2026-11-11T04:49:00Z",
+      "articles": [
+        {
+          "key": "bb2086b54091b758",
+          "title": "Nvidia security probe puts Taiwan supply chain orders under scrutiny",
+          "url": "https://www.digitimes.com/news/a20261110PD248/nvidia-security-taiwan-supply-chain-taiwan-ai-server.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-11T04:49:00Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261111-0825",
+      "headline": "SK하이닉스, HBM 베테랑 미주 사업 총괄 발탁",
+      "summary": [
+        "SK하이닉스가 HBM 베테랑 안현을 미주 사업 책임자로 발탁했다.",
+        "기사에는 발탁 시점과 구체적 역할 범위에 대한 세부 수치나 일정이 명시되지 않았다.",
+        "경쟁이 심화되는 가운데 미국 시장 대응력을 높이려는 인사로 해석된다."
+      ],
+      "category": "메모리",
+      "tags": [
+        "HBM",
+        "미주사업",
+        "인사",
+        "경쟁 심화"
+      ],
+      "companies": [
+        "SK하이닉스",
+        "TSMC"
+      ],
+      "event_type": "경영진 교체",
+      "confirmed": true,
+      "parties": [
+        "SK하이닉스"
+      ],
+      "importance": 4,
+      "importance_reason": "경영진 교체 3점, 관심 기업(SK하이닉스) +1 → 4점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-11T04:48:41Z",
+      "updated_at": "2026-11-11T04:48:41Z",
+      "articles": [
+        {
+          "key": "ee52796952da9431",
+          "title": "SK Hynix taps HBM veteran to lead US business as competition intensifies",
+          "url": "https://www.digitimes.com/news/a20261110VL209/hbm-sk-hynix-competition-business-development.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-11T04:48:41Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 4
+    },
+    {
+      "id": "c20261111-0804",
+      "headline": "SK하이닉스 생산직 채용 재개, 학력 제한 폐지",
+      "summary": [
+        "SK하이닉스가 11월 탤런트 하이웨이 메인트·오퍼레이터 전임직 채용 공고를 내고 17일까지 서류를 접수한다.",
+        "학력 제한은 지난 6월 폐지됐고, 최종 선발은 SKCT 필기와 12월 면접으로 진행된다.",
+        "증권가 전망대로 초과이익분배금 재원이 28조원이면 인당 약 8억원 성과급이 예상돼 지원 경쟁이 치열해질 전망이다."
+      ],
+      "category": "메모리",
+      "tags": [
+        "생산직 채용",
+        "학력 제한 폐지",
+        "초과이익분배금",
+        "성과급",
+        "하이웨이"
+      ],
+      "companies": [
+        "SK하이닉스"
+      ],
+      "event_type": "채용·인력",
+      "confirmed": true,
+      "parties": [
+        "SK하이닉스"
+      ],
+      "importance": 4,
+      "importance_reason": "채용·인력 2점, 관심 기업(SK하이닉스) +1, 매체 4곳 보도 +1 → 4점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-11T01:27:13Z",
+      "updated_at": "2026-11-11T04:45:37Z",
+      "articles": [
+        {
+          "key": "c57a5e40b490148c",
+          "title": "SK하이닉스, '파격적 성과급' 기대감 속 하반기 생산직 채용",
+          "url": "https://www.yna.co.kr/view/AKR20261111061700003",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-11T01:27:13Z"
+        },
+        {
+          "key": "76fa2346ad0f362d",
+          "title": "SK하이닉스, 하반기 생산직 채용…학력 제한 없애고 인재 확보",
+          "url": "https://www.dt.co.kr/article/12094486",
+          "source": "디지털타임스",
+          "lang": "ko",
+          "published_at": "2026-11-11T02:17:00Z"
+        },
+        {
+          "key": "7f494ef0318f1060",
+          "title": "SK하이닉스 생산직 채용에 들썩…\"학력 무관·억대 성과급 기대\"",
+          "url": "https://www.inews24.com/view/2024982",
+          "source": "아이뉴스24",
+          "lang": "ko",
+          "published_at": "2026-11-11T03:32:42Z"
+        },
+        {
+          "key": "426b8639a38c2915",
+          "title": "학력폐지·억대 성과급...SK하이닉스, 생산직 채용 '후끈'",
+          "url": "https://zdnet.co.kr/view/?no=20261111133026",
+          "source": "ZDNet Korea",
+          "lang": "ko",
+          "published_at": "2026-11-11T04:45:37Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 4
+    },
+    {
+      "id": "c20261111-0830",
+      "headline": "젠슨 황 리스크, 엔비디아 경영권 흔들리나",
+      "summary": [
+        "엔비디아 젠슨 황 CEO의 사생활 논란이 중국 정보기관 연계 의혹과 맞물리며 확산 중이다.",
+        "황 CEO는 현재 직책을 유지하며 실적발표를 앞두고 본사에서 고위임원 회의를 주관한 것으로 알려졌다.",
+        "이사회 조사 결과에 따라 유지, 권한 분산, 사임 요구 등 경영 지배구조 변화 가능성이 거론된다."
+      ],
+      "category": "실적/투자/시장",
+      "tags": [
+        "젠슨 황",
+        "지배구조 리스크",
+        "내부통제",
+        "미중 패권 경쟁",
+        "보안"
+      ],
+      "companies": [
+        "엔비디아"
+      ],
+      "event_type": "경영진 교체",
+      "confirmed": false,
+      "parties": [
+        "엔비디아"
+      ],
+      "importance": 2,
+      "importance_reason": "경영진 교체 3점, 미확정 -1 → 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-11T04:40:27Z",
+      "updated_at": "2026-11-11T04:40:27Z",
+      "articles": [
+        {
+          "key": "87bf4e4f42ca0a07",
+          "title": "유지냐, 교체냐...젠슨 황 앞에 놓인 길은",
+          "url": "https://zdnet.co.kr/view/?no=20261111011126",
+          "source": "ZDNet Korea",
+          "lang": "ko",
+          "published_at": "2026-11-11T04:40:27Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261111-0824",
+      "headline": "인텔, 18A 공정 기반 Wildcat Lake AI PC 칩 확대",
+      "summary": [
+        "인텔이 18A 공정을 활용한 Wildcat Lake AI PC용 칩 적용 범위를 넓히고 있다는 보도가 나왔다.",
+        "기사 본문이 제공되지 않아 구체적인 제품 출시 일정이나 수치는 확인되지 않는다.",
+        "자체 공정 기반 AI PC 칩 확대는 인텔 파운드리 및 PC 시장 경쟁력에 의미가 있다."
+      ],
+      "category": "파운드리/시스템반도체",
+      "tags": [
+        "18A",
+        "Wildcat Lake",
+        "AI PC",
+        "인텔 파운드리"
+      ],
+      "companies": [
+        "인텔"
+      ],
+      "event_type": "업계 일반",
+      "confirmed": false,
+      "parties": [
+        "인텔"
+      ],
+      "importance": 1,
+      "importance_reason": "업계 일반 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-11T04:36:24Z",
+      "updated_at": "2026-11-11T04:36:24Z",
+      "articles": [
+        {
+          "key": "1b028756528e30ad",
+          "title": "Intel expands 18A reach with Wildcat Lake AI PC chips",
+          "url": "https://www.digitimes.com/news/a20261111PD211/intel-ai-pc-processor-packaging-tsmc.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-11T04:36:24Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261111-0823",
+      "headline": "화친, AI 서버 넘어 1.5억 달러 웨이퍼 파운드리 투자",
+      "summary": [
+        "중국 화친(Huaqin)이 AI 서버 사업을 넘어 웨이퍼 파운드리에 1억 5천만 달러를 투자하는 방향을 보도됐다.",
+        "기사 본문이 'Credit: Caixin'뿐이라 투자 시점, 공장 규모, 공정 세부 내용은 확인할 수 없다.",
+        "중국 내 제조 기업의 반도체 생산 영역 확장 움직임으로, 사업 다각화 신호로 볼 수 있다."
+      ],
+      "category": "파운드리/시스템반도체",
+      "tags": [
+        "웨이퍼 파운드리",
+        "AI 서버",
+        "사업 다각화",
+        "1.5억 달러 투자"
+      ],
+      "companies": [
+        "화친"
+      ],
+      "event_type": "설비 투자",
+      "confirmed": false,
+      "parties": [
+        "화친"
+      ],
+      "importance": 2,
+      "importance_reason": "설비 투자 3점, 미확정 -1 → 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-11T04:03:51Z",
+      "updated_at": "2026-11-11T04:03:51Z",
+      "articles": [
+        {
+          "key": "738f3c755d9e1ee7",
+          "title": "China's Huaqin looks beyond AI servers with US$150M wafer foundry investment",
+          "url": "https://www.digitimes.com/news/a20261110VL208/huaqin-wafer-fab-investment.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-11T04:03:51Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261111-0822",
+      "headline": "인광 OLED 발광체, 효율 100%에도 청색은 과제",
+      "summary": [
+        "OLED 발광체 시리즈 2편으로 인광(PHOLED) 기술을 다룬다.",
+        "인광 소재는 이론상 내부 양자효율 100%를 낼 수 있으며, 이리듐 기반 적색·녹색에 이미 적용됐다.",
+        "다만 청색 인광 소재의 상용화는 아직 어려워, 디스플레이 업계의 수명·효율 과제로 남아 있다."
+      ],
+      "category": "디스플레이",
+      "tags": [
+        "인광 OLED",
+        "PHOLED",
+        "이리듐 화합물",
+        "청색 OLED",
+        "발광체"
+      ],
+      "companies": [],
+      "event_type": "업계 일반",
+      "confirmed": false,
+      "parties": [],
+      "importance": 1,
+      "importance_reason": "업계 일반 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-11T04:00:05Z",
+      "updated_at": "2026-11-11T04:00:05Z",
+      "articles": [
+        {
+          "key": "173d086fdab581c1",
+          "title": "OLED Emitter Systems, Part 2: Phosphorescence - 100% efficiency, still waiting on blue",
+          "url": "https://www.oled-info.com/oled-emitter-systems-part-2-phosphorescence-100-efficiency-still-waiting-blue",
+          "source": "OLED-info",
+          "lang": "en",
+          "published_at": "2026-11-11T04:00:05Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261111-0821",
+      "headline": "젠슨 황 논란 속 엔비디아 독립 조사 착수",
+      "summary": [
+        "엔비디아 이사회가 한국계 전직 연방검사를 독립 조사 책임자로 선임했다는 소식이 전해졌다.",
+        "젠슨 황 CEO는 중국 정보기관 연계 의심 여성과의 불륜 논란에도 정상 출근해 업무를 이어가고 있다.",
+        "회사 지배구조와 리더십 리스크가 부각되며 일주일 뒤 실적 발표 컨퍼런스콜의 시장 관심이 커졌다."
+      ],
+      "category": "실적/투자/시장",
+      "tags": [
+        "젠슨 황",
+        "엔비디아",
+        "독립 조사",
+        "지배구조",
+        "실적 발표"
+      ],
+      "companies": [
+        "엔비디아"
+      ],
+      "event_type": "경영진 교체",
+      "confirmed": true,
+      "parties": [
+        "엔비디아"
+      ],
+      "importance": 3,
+      "importance_reason": "경영진 교체 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-11T03:56:57Z",
+      "updated_at": "2026-11-11T03:56:57Z",
+      "articles": [
+        {
+          "key": "9633e7ade7ed5509",
+          "title": "젠슨 황, 불륜 논란에도 정상 출근…일주일 뒤 실적 발표 컨콜 등장할까",
+          "url": "https://www.inews24.com/view/2024991",
+          "source": "아이뉴스24",
+          "lang": "ko",
+          "published_at": "2026-11-11T03:56:57Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
+    },
+    {
+      "id": "c20261111-0820",
+      "headline": "중국 HISIGK, MEMS·AR 광학 특화 노광 장비 진출",
+      "summary": [
+        "중국 HISIGK가 MEMS와 AR 광학 분야를 겨냥한 특화형 리소그래피 장비 사업에 나선 것으로 보도됐다.",
+        "기사 본문이 사진 크레딧만 있어 구체적인 제품 사양, 출시 일정, 수치는 확인되지 않는다.",
+        "대형 노광기 시장과 다른 틈새 영역 공략이라는 점에서 중국 장비업체의 사업 다변화 흐름으로 볼 수 있다."
+      ],
+      "category": "장비/소재/부품",
+      "tags": [
+        "리소그래피",
+        "MEMS",
+        "AR 광학",
+        "노광 장비"
+      ],
+      "companies": [
+        "HISIGK"
+      ],
+      "event_type": "업계 일반",
+      "confirmed": false,
+      "parties": [],
+      "importance": 1,
+      "importance_reason": "업계 일반 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-11T03:55:00Z",
+      "updated_at": "2026-11-11T03:55:00Z",
+      "articles": [
+        {
+          "key": "809d6b09c56e53ca",
+          "title": "China's HISIGK takes a specialty route into lithography with MEMS, AR optics",
+          "url": "https://www.digitimes.com/news/a20261111VL208/mems-ar-optics-200mm-production.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-11T03:55:00Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261111-0819",
+      "headline": "퀄컴, 연간 보고서에 삼성·마이크론을 메모리 공급사로 명시",
+      "summary": [
+        "퀄컴이 연간 보고서(10-K 성격의 제출 문서)에서 삼성전자와 마이크론을 메모리 공급업체로 언급했다.",
+        "기사 본문이 사실상 없어 구체적인 계약 규모나 공급 조건, 수치는 확인되지 않는다.",
+        "메모리 공급처 공개는 주요 고객사의 메모리 조달 구조를 보여주는 자료로 참고할 만하다."
+      ],
+      "category": "메모리",
+      "tags": [
+        "메모리 공급망",
+        "퀄컴",
+        "연간 보고서",
+        "메모리 조달"
+      ],
+      "companies": [
+        "퀄컴",
+        "삼성전자",
+        "마이크론"
+      ],
+      "event_type": "재무·주주",
+      "confirmed": true,
+      "parties": [],
+      "importance": 2,
+      "importance_reason": "재무·주주 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-11T03:36:41Z",
+      "updated_at": "2026-11-11T03:36:41Z",
+      "articles": [
+        {
+          "key": "080c173fc66e0aa5",
+          "title": "Qualcomm names Samsung, Micron as memory suppliers in annual filing",
+          "url": "https://www.digitimes.com/news/a20261111VL209/qualcomm-samsung-automotive-micron-revenue.html?chid=10",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-11T03:36:41Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261109-0687",
+      "headline": "SK하이닉스, 엔비디아 기술로 메모리 시뮬레이션 가속",
+      "summary": [
+        "SK하이닉스가 엔비디아 기술을 활용해 메모리 칩 시뮬레이션 속도를 높인 사례가 소개됐다.",
+        "기사에는 반도체 공정 분석이 30배 빨라졌다는 내용이 담겼으며, 김정한 연구원이 관련 응용 사례를 발표했다.",
+        "메모리 연구개발에 AI 기반 가속 기술이 쓰이기 시작했음을 보여주는 사례로 볼 수 있다."
+      ],
+      "category": "AI반도체",
+      "tags": [
+        "메모리 시뮬레이션",
+        "엔비디아 AI",
+        "공정 분석 가속",
+        "SK하이닉스 R&D"
+      ],
+      "companies": [
+        "SK하이닉스",
+        "엔비디아"
+      ],
+      "event_type": "업계 일반",
+      "confirmed": true,
+      "parties": [
+        "SK하이닉스",
+        "엔비디아"
+      ],
+      "importance": 3,
+      "importance_reason": "업계 일반 2점, 관심 기업(SK하이닉스) +1 → 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "both",
+      "first_seen": "2026-11-09T08:52:49Z",
+      "updated_at": "2026-11-11T02:58:46Z",
+      "articles": [
+        {
+          "key": "211e7b117edce893",
+          "title": "SK하이닉스, 반도체 공정 분석 30배 가속한 비결은 엔비디아 AI",
+          "url": "https://www.inews24.com/view/2024254",
+          "source": "아이뉴스24",
+          "lang": "ko",
+          "published_at": "2026-11-09T08:52:49Z"
+        },
+        {
+          "key": "154b280682da63ca",
+          "title": "SK Hynix taps Nvidia to speed up memory chip simulations",
+          "url": "https://www.digitimes.com/news/a20261111PD235/sk-hynix-nvidia-gpu-data-memory-chips.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-11T02:58:46Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
+    },
+    {
+      "id": "c20261111-0812",
+      "headline": "호남 반도체 산단 전력망 구축, 타 지역 변압기 전용 논란 해명",
+      "summary": [
+        "기후에너지환경부 장관이 호남 반도체 산업단지 전력망을 조기 구축하기 위해 다른 지역 변압기를 전용하지 않겠다고 밝혔다.",
+        "기사에 따르면 대구 등 다른 지역에 들어설 변전소의 변압기를 가져다 쓰는 방안이 논란이 된 것으로 보인다.",
+        "반도체 산단의 전력 인프라 확보 방식이 지역 간 형평성 쟁점으로 번질 수 있어 주목된다."
+      ],
+      "category": "정책/무역",
+      "tags": [
+        "전력망",
+        "변전소",
+        "호남 반도체 산단",
+        "변압기",
+        "지역 인프라"
+      ],
+      "companies": [],
+      "event_type": "지역·인프라",
+      "confirmed": true,
+      "parties": [],
+      "importance": 2,
+      "importance_reason": "지역·인프라 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-11T02:50:03Z",
+      "updated_at": "2026-11-11T02:50:03Z",
+      "articles": [
+        {
+          "key": "9cd789b89d02875c",
+          "title": "기후장관 \"호남 반도체 위해 다른 지역 변압기 전용 안해\"",
+          "url": "https://www.yna.co.kr/view/AKR20261111091700530",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-11T02:50:03Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261111-0818",
+      "headline": "칩모스, 10개월 누적 매출 30% 증가와 2022년 이후 최대 이익",
+      "summary": [
+        "칩모스가 올해 10개월 누적 매출이 전년 대비 30% 늘었다고 발표했다.",
+        "같은 기간 영업이익 규모는 2022년 이후 가장 높은 수준을 기록한 것으로 보도됐다.",
+        "반도체 후공정·테스트 수요가 회복되고 있음을 보여주는 신호로 해석된다."
+      ],
+      "category": "실적/투자/시장",
+      "tags": [
+        "후공정",
+        "반도체 테스트",
+        "실적 개선",
+        "매출 성장"
+      ],
+      "companies": [
+        "칩모스"
+      ],
+      "event_type": "실적",
+      "confirmed": true,
+      "parties": [
+        "칩모스"
+      ],
+      "importance": 3,
+      "importance_reason": "실적 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-11T02:48:02Z",
+      "updated_at": "2026-11-11T02:48:02Z",
+      "articles": [
+        {
+          "key": "bb7ab246a7a36fd7",
+          "title": "ChipMOS posts highest profit since 2022, revenue up 30% in 10 months",
+          "url": "https://www.digitimes.com/news/a20261111PD208/chipmos-profit-testing-packaging-revenue.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-11T02:48:02Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
+    },
+    {
+      "id": "c20261111-0811",
+      "headline": "AI가 HBM 설계·성능 분석을 돕는 반도체 연구 변화",
+      "summary": [
+        "KAIST 김정호 교수가 AI로 반도체 설계와 성능 분석을 자동화하는 연구실 변화를 공개했다.",
+        "연구자가 직접 프로그램을 실행하고 결과를 확인하던 작업을 AI가 대신하는 방식이다.",
+        "설계 시간을 줄이는 방향의 변화로, 기사에 제시된 구체적 수치는 확인되지 않는다."
+      ],
+      "category": "AI반도체",
+      "tags": [
+        "AI 반도체 설계",
+        "HBM",
+        "성능 분석",
+        "KAIST"
+      ],
+      "companies": [
+        "KAIST"
+      ],
+      "event_type": "업계 일반",
+      "confirmed": true,
+      "parties": [
+        "KAIST"
+      ],
+      "importance": 2,
+      "importance_reason": "업계 일반 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-11T02:41:56Z",
+      "updated_at": "2026-11-11T02:41:56Z",
+      "articles": [
+        {
+          "key": "5f36b220a3f96c90",
+          "title": "\"HBM 설계도 AI가 돕는다\"…김정호 교수, 반도체 연구실의 변화 공개",
+          "url": "https://www.inews24.com/view/2024960",
+          "source": "아이뉴스24",
+          "lang": "ko",
+          "published_at": "2026-11-11T02:41:56Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261110-0786",
+      "headline": "앨리스 황 연루 엔비디아 GPU 24만개 중국 우회 수출 의혹",
+      "summary": [
+        "미국 IT매체 디인포메이션은 앨리스 황이 중국에 엔비디아 GPU를 우회 수출했다고 보도했다.",
+        "관련 GPU는 약 24만 개로 대부분 H100·H200이며 일부 A100이 포함됐다고 전해졌다.",
+        "엔비디아 이사회는 자체 조사에 착수하고 외부 로펌을 선임해 수출 통제 논란이 커질 전망이다."
+      ],
+      "category": "정책/무역",
+      "tags": [
+        "수출규제",
+        "엔비디아 GPU",
+        "H100",
+        "H200",
+        "우회 수출"
+      ],
+      "companies": [
+        "엔비디아",
+        "메가스피드",
+        "디인포메이션"
+      ],
+      "event_type": "소송·특허",
+      "confirmed": false,
+      "parties": [
+        "엔비디아",
+        "메가스피드"
+      ],
+      "importance": 3,
+      "importance_reason": "소송·특허 3점, 매체 3곳 보도 +1, 미확정 -1 → 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-10T21:25:21Z",
+      "updated_at": "2026-11-11T02:41:21Z",
+      "articles": [
+        {
+          "key": "7d8845cf8a91be25",
+          "title": "美 IT매체 “젠슨황 연인 앨리스황, 10조원 규모 엔비디아 칩 중국으로 밀반입”",
+          "url": "https://www.dt.co.kr/article/12094410",
+          "source": "디지털타임스",
+          "lang": "ko",
+          "published_at": "2026-11-10T21:25:21Z"
+        },
+        {
+          "key": "ac6ef8afef8f412f",
+          "title": "\"앨리스 황, 엔비디아 GPU 24만개 중국 우회 수출 관여\"",
+          "url": "https://zdnet.co.kr/view/?no=20261111085646",
+          "source": "ZDNet Korea",
+          "lang": "ko",
+          "published_at": "2026-11-11T00:52:40Z"
+        },
+        {
+          "key": "957bffcba408a6e0",
+          "title": "[영상] \"엔비디아 AI칩 24만개 중국행…앨리스황, 모호함으로 추적피해\"",
+          "url": "https://www.yna.co.kr/view/AKR20261111088600704",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-11T02:41:21Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
+    },
+    {
+      "id": "c20261111-0817",
+      "headline": "ASMedia, 칩 공급 비용 상승으로 자체 브랜드 가격 인상",
+      "summary": [
+        "ASMedia가 자체 브랜드 제품의 가격을 올리기로 했다는 보도가 나왔다.",
+        "기사 본문에는 인상 폭이나 적용 시점 등 구체적 수치가 제시되지 않았다.",
+        "공급 비용 상승이 칩 가격 전반으로 이어질 수 있는지 주목된다."
+      ],
+      "category": "실적/투자/시장",
+      "tags": [
+        "ASMedia",
+        "칩 가격 인상",
+        "공급 비용",
+        "자체 브랜드"
+      ],
+      "companies": [
+        "ASMedia"
+      ],
+      "event_type": "가격 동향",
+      "confirmed": true,
+      "parties": [
+        "ASMedia"
+      ],
+      "importance": 3,
+      "importance_reason": "가격 동향 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-11T02:40:34Z",
+      "updated_at": "2026-11-11T02:40:34Z",
+      "articles": [
+        {
+          "key": "cdcbae450594b797",
+          "title": "ASMedia raises own-brand prices as chip supply costs climb",
+          "url": "https://www.digitimes.com/news/a20261111PD204/asmedia-revenue-gross-margin-osat-pcie.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-11T02:40:34Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
+    },
+    {
+      "id": "c20261111-0816",
+      "headline": "엔비디아 창업자 중심 브랜드 모델의 지속 가능성 논평",
+      "summary": [
+        "DigiTimes Asia가 엔비디아의 창업자 중심 브랜드 전략이 유지될 수 있는지 논평했다.",
+        "기사 본문은 사실상 없고 제목과 출처 표기만 확인되어 구체적 수치나 일정은 알 수 없다.",
+        "업계에서는 창업자 이미지에 의존한 브랜드 운영의 한계를 가늠하는 시각으로 읽힐 수 있다."
+      ],
+      "category": "실적/투자/시장",
+      "tags": [
+        "엔비디아",
+        "브랜드 전략",
+        "창업자 리더십",
+        "AI반도체"
+      ],
+      "companies": [
+        "엔비디아"
+      ],
+      "event_type": "업계 일반",
+      "confirmed": false,
+      "parties": [],
+      "importance": 1,
+      "importance_reason": "업계 일반 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-11T02:33:20Z",
+      "updated_at": "2026-11-11T02:33:20Z",
+      "articles": [
+        {
+          "key": "fe24d783be48d09e",
+          "title": "Commentary: Can Nvidia's founder-centric brand model hold up",
+          "url": "https://www.digitimes.com/news/a20261111PD237/nvidia-brand-scandal-ceo-jensen-huang.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-11T02:33:20Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261111-0809",
+      "headline": "씨케이솔루션 3분기 영업이익 18배 급증, 반도체·데이터센터 확대",
+      "summary": [
+        "씨케이솔루션이 올해 3분기 연결 매출 1077억원, 영업이익 109억원을 기록했다고 발표했다.",
+        "매출은 전년 동기 대비 61%, 전분기 대비 27% 늘었고 영업이익은 전분기 6억원에서 크게 증가했다.",
+        "배터리 드라이룸 중심에서 벗어나 반도체 제조 인프라와 데이터센터 공사 수주를 확대한 성과다."
+      ],
+      "category": "실적/투자/시장",
+      "tags": [
+        "3분기 실적",
+        "반도체 인프라",
+        "데이터센터",
+        "사업 다각화",
+        "드라이룸"
+      ],
+      "companies": [
+        "씨케이솔루션",
+        "SK하이닉스"
+      ],
+      "event_type": "실적",
+      "confirmed": true,
+      "parties": [
+        "씨케이솔루션"
+      ],
+      "importance": 3,
+      "importance_reason": "실적 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-11T02:18:05Z",
+      "updated_at": "2026-11-11T02:18:05Z",
+      "articles": [
+        {
+          "key": "12e2c4b7578684c7",
+          "title": "씨케이솔루션, 3분기 영업이익 109억원...18배 증가",
+          "url": "https://www.thelec.kr/news/articleView.html?idxno=65252",
+          "source": "디일렉",
+          "lang": "ko",
+          "published_at": "2026-11-11T02:18:05Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
+    },
+    {
+      "id": "c20261111-0815",
+      "headline": "엔비디아 조사, 앨리스 황의 접근성이 AI칩 우위로 이어졌나",
+      "summary": [
+        "엔비디아 내부 인물이 CEO 젠슨 황과의 접근성을 통해 AI칩 관련 이점을 얻었는지 조사 대상이 됐다는 보도다.",
+        "기사 본문이 사실상 없어 구체적인 조사 주체, 범위, 일정과 수치는 확인되지 않는다.",
+        "다만 AI칩 공급을 둘러싼 내부 거래나 우대 여부가 쟁점이 될 경우 업계 신뢰와 규제 리스크로 이어질 수 있다."
+      ],
+      "category": "AI반도체",
+      "tags": [
+        "엔비디아",
+        "AI칩",
+        "내부 조사",
+        "젠슨 황"
+      ],
+      "companies": [
+        "엔비디아"
+      ],
+      "event_type": "소송·특허",
+      "confirmed": false,
+      "parties": [
+        "엔비디아"
+      ],
+      "importance": 2,
+      "importance_reason": "소송·특허 3점, 미확정 -1 → 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-11T02:12:33Z",
+      "updated_at": "2026-11-11T02:12:33Z",
+      "articles": [
+        {
+          "key": "e83d1dfb761d6793",
+          "title": "Nvidia probe: Did Alice Huang's access to Jensen Huang yield an AI chip advantage?",
+          "url": "https://www.digitimes.com/news/a20261111VL205/nvidia-jensen-huang-business-commercial-2025.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-11T02:12:33Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261111-0808",
+      "headline": "ICsense, 의료용 맞춤형 ASIC 수요에 힘입어 사상 최대 실적",
+      "summary": [
+        "TDK 계열 유럽 팹리스 ICsense가 22년 역사상 최대 실적을 발표했다.",
+        "매출은 30% 늘었고 이익은 50% 넘게 증가했으며, 뇌-컴퓨터 인터페이스 등 의료기기용 맞춤형 칩 수요가 성장을 이끌었다.",
+        "대형 파운드리가 대량 생산에 집중하면서 소량 맞춤 칩을 설계부터 공급까지 맡는 전문 팹리스의 입지가 넓어지고 있다."
+      ],
+      "category": "실적/투자/시장",
+      "tags": [
+        "ASIC",
+        "의료용 반도체",
+        "뇌-컴퓨터 인터페이스",
+        "팹리스",
+        "아날로그·혼합신호 칩"
+      ],
+      "companies": [
+        "ICsense",
+        "TDK"
+      ],
+      "event_type": "실적",
+      "confirmed": true,
+      "parties": [
+        "ICsense"
+      ],
+      "importance": 3,
+      "importance_reason": "실적 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-11T02:02:05Z",
+      "updated_at": "2026-11-11T02:02:05Z",
+      "articles": [
+        {
+          "key": "bcc93bf1dba7c58f",
+          "title": "ICsense Reports Record Growth as Demand Rises for Specialized Medical ASICs",
+          "url": "https://www.semiconductor-digest.com/icsense-reports-record-growth-as-demand-rises-for-specialized-medical-asics/?utm_source=rss&utm_medium=rss&utm_campaign=icsense-reports-record-growth-as-demand-rises-for-specialized-medical-asics",
+          "source": "Semiconductor Digest",
+          "lang": "en",
+          "published_at": "2026-11-11T02:02:05Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
+    },
+    {
+      "id": "c20261111-0807",
+      "headline": "라피더스, 2나노 양산 목표 일정 지연 보도",
+      "summary": [
+        "일본 라피더스가 2나노 칩 양산 목표 일정에서 뒤처졌다는 보도가 나왔다.",
+        "기사 본문은 사진 출처 표기만 있어 구체적 연기 기간이나 새 일정은 확인되지 않는다.",
+        "일정 차질은 일본의 반도체 부흥 계획과 2나노 공정 확보 전략에 대한 의문을 키울 수 있다."
+      ],
+      "category": "파운드리/시스템반도체",
+      "tags": [
+        "2나노",
+        "라피더스",
+        "양산 일정",
+        "일본 반도체"
+      ],
+      "companies": [
+        "라피더스"
+      ],
+      "event_type": "실적",
+      "confirmed": false,
+      "parties": [
+        "라피더스"
+      ],
+      "importance": 2,
+      "importance_reason": "실적 3점, 미확정 -1 → 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-11T01:59:26Z",
+      "updated_at": "2026-11-11T01:59:26Z",
+      "articles": [
+        {
+          "key": "5443cd3534782a67",
+          "title": "Rapidus reportedly falls behind schedule on 2nm chip production target, raising questions over Japan's chip ambitions",
+          "url": "https://www.digitimes.com/news/a20261111VL204/rapidus-2nm-production-manufacturing-development.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-11T01:59:26Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261110-0777",
+      "headline": "삼성 초기업노조, 메가프로젝트 근무지 이동 노사합의 요구",
+      "summary": [
+        "초기업노조가 2027년 임단협 요구안 1차안에서 신규 사업장 근무지 이동 시 노사 사전 합의를 요구했다.",
+        "요구안에는 부임여비와 근로조건 사전 합의, 분기별 사업 진행 설명 조항과 복지포인트 인상 등이 담겼다.",
+        "호남권 메가프로젝트를 겨냥한 것으로 해석되며, 임금인상률은 내년 1월 총회 전 확정될 예정이다."
+      ],
+      "category": "정책/무역",
+      "tags": [
+        "임단협",
+        "메가프로젝트",
+        "근무지 이동",
+        "노사합의",
+        "초기업노조"
+      ],
+      "companies": [
+        "삼성전자"
+      ],
+      "event_type": "경영진 교체",
+      "confirmed": true,
+      "parties": [
+        "삼성전자",
+        "초기업노동조합 삼성전자지부"
+      ],
+      "importance": 4,
+      "importance_reason": "경영진 교체 3점, 관심 기업(삼성전자) +1 → 4점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-10T08:22:58Z",
+      "updated_at": "2026-11-11T01:59:11Z",
+      "articles": [
+        {
+          "key": "9408c9493a535bae",
+          "title": "삼전 초기업노조 \"메가프로젝트로 근무지 이동시 노사합의해야\"",
+          "url": "https://www.yna.co.kr/view/AKR20261110158100003",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-10T08:22:58Z"
+        },
+        {
+          "key": "1ec148880eaf35c9",
+          "title": "삼성 초기업노조 \"근무지 이동 시 노사합의해야\"…호남 메가프로젝트 겨냥",
+          "url": "https://zdnet.co.kr/view/?no=20261111102722",
+          "source": "ZDNet Korea",
+          "lang": "ko",
+          "published_at": "2026-11-11T01:59:11Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 4
+    },
+    {
+      "id": "c20261111-0806",
+      "headline": "파인테크, 공동 대표 선임으로 볼륨 생산 포트폴리오 확대",
+      "summary": [
+        "파인테크가 앙드레 티만을 공동 CEO로 선임해 경영진을 확대했다고 발표했다.",
+        "티만은 11월 1일부로 CEO 카를로타 바우만과 함께 회사를 이끌며 양산 전환을 지원한다.",
+        "포토닉스·양자기술·반도체 분야 양산용 장비를 강화해 개발부터 양산까지 일관된 경로를 제공한다."
+      ],
+      "category": "장비/소재/부품",
+      "tags": [
+        "다이 본딩",
+        "첨단 패키징",
+        "이종집적",
+        "볼륨 생산",
+        "포토닉스"
+      ],
+      "companies": [
+        "파인테크",
+        "Nikon SLM Solutions"
+      ],
+      "event_type": "경영진 교체",
+      "confirmed": true,
+      "parties": [
+        "파인테크"
+      ],
+      "importance": 3,
+      "importance_reason": "경영진 교체 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-11T01:56:00Z",
+      "updated_at": "2026-11-11T01:56:00Z",
+      "articles": [
+        {
+          "key": "4fa4b18f7bd226d6",
+          "title": "Finetech Expands its Portfolio for Volume Production",
+          "url": "https://www.semiconductor-digest.com/finetech-expands-its-portfolio-for-volume-production/?utm_source=rss&utm_medium=rss&utm_campaign=finetech-expands-its-portfolio-for-volume-production",
+          "source": "Semiconductor Digest",
+          "lang": "en",
+          "published_at": "2026-11-11T01:56:00Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
+    },
+    {
+      "id": "c20261111-0805",
+      "headline": "Hummink, 패키징 결함 수리 모듈 BIRD 공개",
+      "summary": [
+        "Hummink가 SEMICON Europa 2026에서 마이크론 단위 인쇄·결함 수리 모듈 BIRD를 선보였다.",
+        "HPCaP 기술은 현재 디스플레이 라인에서 파일럿 단계이며, 반도체·첨단 패키징으로 적용을 넓힐 계획이다.",
+        "FOPLP에서 RDL 결함 수리로 패널 폐기를 줄여 수율 개선 효과를 기대할 수 있다."
+      ],
+      "category": "장비/소재/부품",
+      "tags": [
+        "첨단 패키징",
+        "HPCaP",
+        "결함 수리",
+        "FOPLP",
+        "RDL"
+      ],
+      "companies": [
+        "Hummink"
+      ],
+      "event_type": "업계 일반",
+      "confirmed": true,
+      "parties": [
+        "Hummink"
+      ],
+      "importance": 2,
+      "importance_reason": "업계 일반 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-11T01:52:50Z",
+      "updated_at": "2026-11-11T01:52:50Z",
+      "articles": [
+        {
+          "key": "98198d87550ae9cd",
+          "title": "Hummink Unveils the BIRD Module at SEMICON Europa 2026",
+          "url": "https://www.semiconductor-digest.com/hummink-unveils-the-bird-module-at-semicon-europa-2026/?utm_source=rss&utm_medium=rss&utm_campaign=hummink-unveils-the-bird-module-at-semicon-europa-2026",
+          "source": "Semiconductor Digest",
+          "lang": "en",
+          "published_at": "2026-11-11T01:52:50Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261109-0686",
+      "headline": "삼성전자·엔비디아, AI로 반도체 시뮬레이션 최대 3800배 가속 시연",
+      "summary": [
+        "삼성전자와 엔비디아가 AI 기반 반도체 시뮬레이션에서 최대 3,800배 속도 향상을 시연했다고 보도됐다.",
+        "기사 본문이 제한적이어서 구체적인 적용 공정, 시험 조건, 일정은 확인되지 않는다.",
+        "반도체 설계·공정 검증 시간을 크게 줄일 수 있어 AI 활용 개발 효율화의 의미가 있다."
+      ],
+      "category": "AI반도체",
+      "tags": [
+        "AI 시뮬레이션",
+        "GPU 가속",
+        "반도체 설계",
+        "엔비디아",
+        "삼성전자"
+      ],
+      "companies": [
+        "삼성전자",
+        "엔비디아"
+      ],
+      "event_type": "업계 일반",
+      "confirmed": true,
+      "parties": [
+        "삼성전자",
+        "엔비디아"
+      ],
+      "importance": 3,
+      "importance_reason": "업계 일반 2점, 관심 기업(삼성전자) +1 → 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "both",
+      "first_seen": "2026-11-09T08:52:38Z",
+      "updated_at": "2026-11-11T01:47:24Z",
+      "articles": [
+        {
+          "key": "8f5b51dec85a9127",
+          "title": "삼성전자 \"엔비디아 AI로 반도체 시뮬레이션 4000배 가속\"",
+          "url": "https://www.inews24.com/view/2024251",
+          "source": "아이뉴스24",
+          "lang": "ko",
+          "published_at": "2026-11-09T08:52:38Z"
+        },
+        {
+          "key": "7374c8c5e2301156",
+          "title": "Samsung and Nvidia demonstrate up to 3,800-fold speedup in chip simulation",
+          "url": "https://www.digitimes.com/news/a20261111PD241/nvidia-samsung-gpu-2026-materials.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-11T01:47:24Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
+    },
+    {
+      "id": "c20261111-0814",
+      "headline": "샌디스크, 피지컬 AI·IoT용 임베디드 저장장치 공개",
+      "summary": [
+        "샌디스크가 일렉트로니카 2026에서 임베디드 낸드 드라이브 '아이낸드 CL EM181'을 공개했다.",
+        "64·128·256GB 용량에 읽기 300MB/s, 쓰기 225MB/s를 지원하며 e.MMC 5.1 인터페이스를 쓴다.",
+        "셋톱박스, 스마트 TV, 보안 카메라 등 IoT 기기에 기존 설계를 유지한 채 적용할 수 있다."
+      ],
+      "category": "메모리",
+      "tags": [
+        "임베디드 낸드",
+        "e.MMC 5.1",
+        "스마트SLC",
+        "피지컬 AI",
+        "IoT"
+      ],
+      "companies": [
+        "샌디스크"
+      ],
+      "event_type": "신제품·신기술·양산",
+      "confirmed": true,
+      "parties": [
+        "샌디스크"
+      ],
+      "importance": 5,
+      "importance_reason": "신제품·신기술·양산 5점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-11T01:33:46Z",
+      "updated_at": "2026-11-11T01:33:46Z",
+      "articles": [
+        {
+          "key": "c1d58f7b83a2e4cd",
+          "title": "샌디스크, 피지컬 AI·IoT용 임베디드 저장장치 공개",
+          "url": "https://zdnet.co.kr/view/?no=20261111103330",
+          "source": "ZDNet Korea",
+          "lang": "ko",
+          "published_at": "2026-11-11T01:33:46Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 5
+    },
+    {
+      "id": "c20261110-0742",
+      "headline": "애플 OLED 아이패드 에어, 2027년 초 출시 전망",
+      "summary": [
+        "애플이 2027년 초 아이패드 에어 두 모델에 OLED 디스플레이를 도입할 예정이라고 디지타임스가 보도했다.",
+        "2027년 아이패드 에어 출하량은 400만~500만 대로 전망되며, 아이패드 프로는 300만~400만 대로 목표에 못 미친다.",
+        "OLED 적용 확대는 디스플레이 패널 수요 증가로 이어질 수 있으나 공식 발표는 아직 없다."
+      ],
+      "category": "디스플레이",
+      "tags": [
+        "OLED",
+        "아이패드 에어",
+        "8.5인치 OLED",
+        "M5 칩",
+        "패널 공급"
+      ],
+      "companies": [
+        "애플",
+        "삼성디스플레이"
+      ],
+      "event_type": "시장 전망·통계",
+      "confirmed": false,
+      "parties": [
+        "애플"
+      ],
+      "importance": 1,
+      "importance_reason": "시장 전망·통계 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "both",
+      "first_seen": "2026-11-10T03:28:54Z",
+      "updated_at": "2026-11-11T01:26:42Z",
+      "articles": [
+        {
+          "key": "bd5e0bb9854b46cc",
+          "title": "Apple's OLED iPad Air targets 2027, SDC leads panel supply",
+          "url": "https://www.digitimes.com/news/a20261110PD211/apple-sdc-2027-ipad-air-panel.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-10T03:28:54Z"
+        },
+        {
+          "key": "1737f36fc43b0220",
+          "title": "\"아이패드 에어도 OLED 입는다…내년 초 출시\"",
+          "url": "https://zdnet.co.kr/view/?no=20261111101003",
+          "source": "ZDNet Korea",
+          "lang": "ko",
+          "published_at": "2026-11-11T01:26:42Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261111-0803",
+      "headline": "호남 반도체 산단 폄훼 중단 촉구 성명",
+      "summary": [
+        "전남광주반도체포럼이 11일 성명을 내고 호남권 반도체 국가산업단지 조성을 둘러싼 정치권 논란을 비판했다.",
+        "성명은 전남광주 행정통합과 관련된 정치권의 산단 폄훼 발언 중단을 요구한 것으로 전해졌다.",
+        "지역 반도체 산업 기반에 대한 논쟁이 지역 정치 쟁점으로 번지는 상황을 보여준다."
+      ],
+      "category": "정책/무역",
+      "tags": [
+        "호남 반도체 산단",
+        "국가산업단지",
+        "전남광주 행정통합",
+        "지역 반도체"
+      ],
+      "companies": [],
+      "event_type": "지역·인프라",
+      "confirmed": true,
+      "parties": [],
+      "importance": 2,
+      "importance_reason": "지역·인프라 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-11T01:21:48Z",
+      "updated_at": "2026-11-11T01:21:48Z",
+      "articles": [
+        {
+          "key": "827f30436c6de69d",
+          "title": "전남광주반도체포럼 \"호남 반도체 산단 폄훼 중단해야\"",
+          "url": "https://www.yna.co.kr/view/AKR20261111062600054",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-11T01:21:48Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261110-0719",
+      "headline": "AP시스템 반도체 장비 신규 수주 1000억원 돌파",
+      "summary": [
+        "AP시스템이 올해 반도체 부문 신규 수주가 이달 기준 1000억원을 넘었다고 10일 밝혔다.",
+        "지난해 반도체 매출 652억원의 약 1.5배이며, 매출은 2027년까지 나눠 인식된다.",
+        "RTP 장비 수주 증가가 주된 배경이며, 메모리 제조사 내 점유율 확대가 성장 동력이 되고 있다."
+      ],
+      "category": "장비/소재/부품",
+      "tags": [
+        "RTP",
+        "급속열처리",
+        "낸드 플래시",
+        "D램",
+        "수주"
+      ],
+      "companies": [
+        "AP시스템",
+        "삼성전자"
+      ],
+      "event_type": "수주·공급",
+      "confirmed": true,
+      "parties": [
+        "AP시스템"
+      ],
+      "importance": 3,
+      "importance_reason": "수주·공급 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-10T00:18:10Z",
+      "updated_at": "2026-11-11T01:02:10Z",
+      "articles": [
+        {
+          "key": "7f0b0c1b3ae23e1c",
+          "title": "AP시스템, \"올해 반도체장비 신규수주 1000억원\"",
+          "url": "https://zdnet.co.kr/view/?no=20261110084740",
+          "source": "ZDNet Korea",
+          "lang": "ko",
+          "published_at": "2026-11-10T00:18:10Z"
+        },
+        {
+          "key": "e85bdb0ae5b421af",
+          "title": "AP시스템, 반도체 부문 신규 수주 1000억원 돌파",
+          "url": "https://www.thelec.kr/news/articleView.html?idxno=65229",
+          "source": "디일렉",
+          "lang": "ko",
+          "published_at": "2026-11-11T01:02:10Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
+    },
+    {
+      "id": "c20261111-0799",
+      "headline": "LG전자, 이페이퍼 디스플레이 관리 앱 'LG 사이니지 매니저' 출시",
+      "summary": [
+        "LG전자가 상업용 저전력 디스플레이 LG 이페이퍼 디스플레이의 모바일 관리 앱을 출시했다.",
+        "스마트폰과 블루투스로 연결해 네트워크 설정, 배터리 잔량 확인, 콘텐츠 편집과 배포를 할 수 있다.",
+        "상업용 디스플레이의 관리 편의성을 높여 사이니지 제품의 사용성을 강화하는 의미가 있다."
+      ],
+      "category": "디스플레이",
+      "tags": [
+        "이페이퍼 디스플레이",
+        "사이니지",
+        "상업용 디스플레이",
+        "모바일 관리 앱"
+      ],
+      "companies": [
+        "LG전자"
+      ],
+      "event_type": "업계 일반",
+      "confirmed": true,
+      "parties": [
+        "LG전자"
+      ],
+      "importance": 4,
+      "importance_reason": "업계 일반 2점, 관심 기업(LG전자) +1, 매체 4곳 보도 +1 → 4점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-11T01:00:00Z",
+      "updated_at": "2026-11-11T01:00:06Z",
+      "articles": [
+        {
+          "key": "b69638559466591b",
+          "title": "LG전자, 이페이퍼 디스플레이 관리 앱 출시",
+          "url": "https://www.thelec.kr/news/articleView.html?idxno=65246",
+          "source": "디일렉",
+          "lang": "ko",
+          "published_at": "2026-11-11T01:00:00Z"
+        },
+        {
+          "key": "80834fd6c5750d77",
+          "title": "LG전자, ‘이페이퍼 디스플레이’를 스마트폰으로 손쉽게 관리하는 앱 ' LG 사이니지 매니저' 출",
+          "url": "https://www.kipost.net/news/articleView.html?idxno=343205",
+          "source": "KIPOST",
+          "lang": "ko",
+          "published_at": "2026-11-11T01:00:00Z"
+        },
+        {
+          "key": "1f29379c60a2090c",
+          "title": "LG전자 E-페이퍼 디스플레이, 모바일 앱으로 손쉽게 관리",
+          "url": "https://www.yna.co.kr/view/AKR20261111040100003",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-11T01:00:02Z"
+        },
+        {
+          "key": "0b722d244bd1bd48",
+          "title": "“스마트폰으로 콘텐츠 편집”…LG전자, 이페이퍼 디스플레이 관리 앱 출시",
+          "url": "https://www.dt.co.kr/article/12094424",
+          "source": "디지털타임스",
+          "lang": "ko",
+          "published_at": "2026-11-11T01:00:06Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 4
+    },
+    {
+      "id": "c20261111-0800",
+      "headline": "삼성전자, 공공나노팹에 중고 장비 이전해 기능 고도화 지원",
+      "summary": [
+        "삼성전자가 국가 공공나노팹 기능 고도화를 위해 중고 장비를 이전하기로 했다.",
+        "기사에는 이전 장비의 규모, 시기, 금액 등 구체적 수치가 나오지 않았다.",
+        "국내 반도체 연구·인력 인프라 확충에 민간 장비가 쓰이는 사례로 볼 수 있다."
+      ],
+      "category": "장비/소재/부품",
+      "tags": [
+        "공공나노팹",
+        "중고 장비",
+        "장비 이전",
+        "반도체 인프라"
+      ],
+      "companies": [
+        "삼성전자"
+      ],
+      "event_type": "재무·주주",
+      "confirmed": true,
+      "parties": [
+        "삼성전자"
+      ],
+      "importance": 3,
+      "importance_reason": "재무·주주 2점, 관심 기업(삼성전자) +1 → 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-11T01:00:00Z",
+      "updated_at": "2026-11-11T01:00:00Z",
+      "articles": [
+        {
+          "key": "d095ff1164d61b39",
+          "title": "삼성전자, 공공나노팹에 장비·노하우 나눈다",
+          "url": "https://www.yna.co.kr/view/AKR20261111052500017",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-11T01:00:00Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
+    },
+    {
+      "id": "c20261110-0776",
+      "headline": "퀄리타스반도체, 모빌린트 피지컬 AI SoC에 인터페이스 IP 공급",
+      "summary": [
+        "퀄리타스반도체가 모빌린트에 PCIe·MIPI 서브시스템 등 인터페이스 IP 통합 솔루션을 공급한다고 밝혔다.",
+        "모빌린트는 이 솔루션으로 NPU 기반 시스템온칩을 개발하며, 로봇과 자율주행차 등 피지컬 AI용 칩이다.",
+        "모빌린트는 지난달 휴머노이드용 AI 연산 플랫폼 개발을 밝힌 바 있어 AI 칩 설계 생태계 협력이 넓어지는 흐름이다."
+      ],
+      "category": "AI반도체",
+      "tags": [
+        "인터페이스 IP",
+        "PCIe 서브시스템",
+        "MIPI",
+        "NPU",
+        "피지컬 AI",
+        "칩렛"
+      ],
+      "companies": [
+        "퀄리타스반도체",
+        "모빌린트"
+      ],
+      "event_type": "수주·공급",
+      "confirmed": true,
+      "parties": [
+        "퀄리타스반도체",
+        "모빌린트"
+      ],
+      "importance": 3,
+      "importance_reason": "수주·공급 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-10T08:19:12Z",
+      "updated_at": "2026-11-11T00:33:07Z",
+      "articles": [
+        {
+          "key": "efc2672c8534dbd9",
+          "title": "퀄리타스반도체, 모빌린트에 초고속 IP 통합 솔루션 공급…NPU 기반 AI SoC 협력",
+          "url": "https://zdnet.co.kr/view/?no=20261110170018",
+          "source": "ZDNet Korea",
+          "lang": "ko",
+          "published_at": "2026-11-10T08:19:12Z"
+        },
+        {
+          "key": "daade3fcaa29f4a2",
+          "title": "퀄리타스반도체, 모빌린트 로봇용 SoC에 통합 솔루션 공급",
+          "url": "https://www.thelec.kr/news/articleView.html?idxno=65235",
+          "source": "디일렉",
+          "lang": "ko",
+          "published_at": "2026-11-11T00:33:07Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
+    },
+    {
+      "id": "c20261111-0795",
+      "headline": "반도체 수출 급증, 1조 달러 달성 임박 전망",
+      "summary": [
+        "이달 초 반도체 수출이 작년 같은 기간보다 4배 이상 급증하며 전체 수출액도 두 배 이상 늘었다.",
+        "기사에 따르면 반도체 수출 호조로 누적 수출 규모가 1조 달러 달성에 가까워졌다는 전망이 나온다.",
+        "이는 국내 반도체 업황 회복세가 수출 전반을 끌어올리고 있음을 보여주는 지표로 해석된다."
+      ],
+      "category": "실적/투자/시장",
+      "tags": [
+        "반도체 수출",
+        "수출 통계",
+        "1조 달러",
+        "업황 회복"
+      ],
+      "companies": [],
+      "event_type": "시장 전망·통계",
+      "confirmed": true,
+      "parties": [],
+      "importance": 2,
+      "importance_reason": "시장 전망·통계 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-11T00:31:26Z",
+      "updated_at": "2026-11-11T00:31:26Z",
+      "articles": [
+        {
+          "key": "f3891a05e2ca3c9c",
+          "title": "반도체 수출 4배로 껑충…'1조 달러' 곧 달성 전망(종합)",
+          "url": "https://www.yna.co.kr/view/AKR20261111035651002",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-11T00:31:26Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261111-0794",
+      "headline": "TSMC, AI 기업 투자 위해 전용 투자사 설립",
+      "summary": [
+        "TSMC가 Anthropic과 OpenAI에 대한 투자를 계획하고 이를 위한 투자 회사를 설립했다는 보도가 나왔다.",
+        "기사 본문이 제목과 크레딧만 포함되어 투자 규모와 지분율 등 구체적 수치와 일정은 확인되지 않는다.",
+        "파운드리 선두 기업이 AI 기업 지분 투자로 반도체 전략을 넓히는 움직임으로, 수요처 확보 측면에서 의미가 있다."
+      ],
+      "category": "실적/투자/시장",
+      "tags": [
+        "AI반도체",
+        "투자",
+        "파운드리",
+        "반도체 전략"
+      ],
+      "companies": [
+        "TSMC",
+        "Anthropic",
+        "OpenAI"
+      ],
+      "event_type": "설비 투자",
+      "confirmed": false,
+      "parties": [
+        "TSMC",
+        "Anthropic",
+        "OpenAI"
+      ],
+      "importance": 2,
+      "importance_reason": "설비 투자 3점, 미확정 -1 → 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-11T00:19:57Z",
+      "updated_at": "2026-11-11T00:19:57Z",
+      "articles": [
+        {
+          "key": "335ea80d4c6c4be5",
+          "title": "TSMC plans investments in Anthropic, OpenAI; sets up investment firm to expand semiconductor strategy",
+          "url": "https://www.digitimes.com/news/a20261111PD200/tsmc-investment-taiwan-anthropic-openai.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-11T00:19:57Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261111-0793",
+      "headline": "SK그룹, 2027년 사업전략 논의 위해 CEO 세미나 개최",
+      "summary": [
+        "SK그룹이 이번 주 주요 계열사 최고경영진을 모아 3일간 CEO 세미나를 연다고 업계 소식통이 전했다.",
+        "세미나는 최태원 회장 주관으로 목요일부터 토요일까지 진행되며 내년 사업전략을 논의하는 연례 행사다.",
+        "반도체부터 통신까지 아우르는 그룹 차원의 내년 방향이 정해질 자리여서 계열사 투자 기조에 영향을 줄 전망이다."
+      ],
+      "category": "실적/투자/시장",
+      "tags": [
+        "CEO 세미나",
+        "2027 사업전략",
+        "최태원",
+        "계열사 경영진"
+      ],
+      "companies": [
+        "SK그룹"
+      ],
+      "event_type": "경영진 교체",
+      "confirmed": true,
+      "parties": [
+        "SK그룹"
+      ],
+      "importance": 3,
+      "importance_reason": "경영진 교체 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-11T00:17:34Z",
+      "updated_at": "2026-11-11T00:17:34Z",
+      "articles": [
+        {
+          "key": "cf91102889552b82",
+          "title": "SK Group to hold CEO seminar to discuss 2027 business strategies",
+          "url": "https://www.koreaherald.com/article/10933066",
+          "source": "Korea Herald",
+          "lang": "en",
+          "published_at": "2026-11-11T00:17:34Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
     }
   ]
 }
