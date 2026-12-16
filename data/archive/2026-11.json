@@ -38166,6 +38166,674 @@
       ],
       "type_checked": true,
       "importance_raw": 1
+    },
+    {
+      "id": "c20261116-1159",
+      "headline": "닛신보 마이크로, 양면 실장 실리콘 기판 Si-MB 개발",
+      "summary": [
+        "닛신보 마이크로 디바이시스가 실리콘 기판 양면에 IC와 외부 부품을 실장하는 3D 패키징 기술 Si-MB를 개발했다고 전했다.",
+        "기사는 소형 실리콘 기판의 양면에 칩과 수동소자를 올리고 봉지하는 구조를 설명하나 본문이 잘려 세부 수치는 확인되지 않는다.",
+        "고밀도 실장이 필요한 전력·모듈 반도체 패키징에서 부품 면적 절감 선택지가 넓어질 수 있다는 점에서 의미가 있다."
+      ],
+      "category": "장비/소재/부품",
+      "tags": [
+        "Si-MB",
+        "3D 패키징",
+        "실리콘 기판",
+        "수동소자 내장",
+        "고밀도 실장"
+      ],
+      "companies": [
+        "닛신보 마이크로 디바이시스"
+      ],
+      "event_type": "업계 일반",
+      "confirmed": true,
+      "parties": [
+        "닛신보 마이크로 디바이시스"
+      ],
+      "importance": 2,
+      "importance_reason": "업계 일반 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-16T17:00:00Z",
+      "updated_at": "2026-11-16T17:00:00Z",
+      "articles": [
+        {
+          "key": "9587530ad4966b5c",
+          "title": "Silicon Motherboard Enables Double-Sided Integration of ICs and Passive Components",
+          "url": "https://www.eetimes.com/silicon-motherboard-enables-double-sided-integration-of-ics-and-passive-components/",
+          "source": "EE Times",
+          "lang": "en",
+          "published_at": "2026-11-16T17:00:00Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261113-0999",
+      "headline": "젠슨 황 엔비디아 CEO 사임, 33년 만의 퇴진",
+      "summary": [
+        "엔비디아 젠슨 황 CEO가 11월 12일 사임하며 33년간 이끌어 온 회사를 떠나게 됐다.",
+        "사임은 황 CEO의 개인 관계를 둘러싼 일련의 보도 이후 이뤄진 것으로 전해졌다.",
+        "엔비디아의 리더십 공백과 후계 구도가 업계의 주요 관심사로 떠올랐다."
+      ],
+      "category": "AI반도체",
+      "tags": [
+        "젠슨 황",
+        "CEO 사임",
+        "후계 구도",
+        "엔비디아 리더십",
+        "AI 반도체"
+      ],
+      "companies": [
+        "엔비디아"
+      ],
+      "event_type": "경영진 교체",
+      "confirmed": true,
+      "parties": [
+        "엔비디아"
+      ],
+      "importance": 4,
+      "importance_reason": "경영진 교체 3점, 매체 4곳 보도 +1 → 4점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "both",
+      "first_seen": "2026-11-13T02:56:02Z",
+      "updated_at": "2026-11-16T13:59:50Z",
+      "articles": [
+        {
+          "key": "838f0004bb0eebda",
+          "title": "[영상] 내쫓긴 젠슨황 엔비디아 CEO…33년 만에 불명예 퇴진",
+          "url": "https://www.yna.co.kr/view/AKR20261113086000704",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-13T02:56:02Z"
+        },
+        {
+          "key": "b0c86f2231080b21",
+          "title": "젠슨 황, 불명예 퇴진에 실리콘밸리 술렁…일각선 '황어게인'",
+          "url": "https://www.inews24.com/view/2026167",
+          "source": "아이뉴스24",
+          "lang": "ko",
+          "published_at": "2026-11-13T22:00:00Z"
+        },
+        {
+          "key": "0e16eb814da96371",
+          "title": "세계 최고 AI 기업 엔비디아에 '2인자'가 없었다... 왜",
+          "url": "https://zdnet.co.kr/view/?no=20261114020337",
+          "source": "ZDNet Korea",
+          "lang": "ko",
+          "published_at": "2026-11-14T00:00:34Z"
+        },
+        {
+          "key": "f499b0a5c2f2e2fc",
+          "title": "[안광섭 AI 진테제] 젠슨 황 사태로 엔비디아가 잃은 것",
+          "url": "https://zdnet.co.kr/view/?no=20261114102419",
+          "source": "ZDNet Korea",
+          "lang": "ko",
+          "published_at": "2026-11-14T01:24:19Z"
+        },
+        {
+          "key": "18580437861e0f1d",
+          "title": "Technology as a Trojan Horse",
+          "url": "https://www.eetimes.com/technology-as-a-trojan-horse/",
+          "source": "EE Times",
+          "lang": "en",
+          "published_at": "2026-11-16T13:59:50Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 4
+    },
+    {
+      "id": "c20261116-1160",
+      "headline": "유티아이, 아이폰 듀오 UTG 소량 납품 시작했으나 적자 지속",
+      "summary": [
+        "유티아이가 3분기 누적 영업손실 436억원, 매출 172억원을 기록했다고 16일 밝혔다.",
+        "10월 마지막 주부터 삼성디스플레이에 아이폰 듀오 패널 커버윈도 UTG를 소량 공급했고, 연말까지 55만~60만개 납품을 기대한다고 밝혔다.",
+        "양산 일정은 1개 분기 밀렸고 UTG 매출 비중은 8%에 그쳐 실적 회복은 내년 물량에 달려 있다."
+      ],
+      "category": "디스플레이",
+      "tags": [
+        "UTG",
+        "아이폰 듀오",
+        "폴더블 패널",
+        "커버윈도",
+        "삼성디스플레이"
+      ],
+      "companies": [
+        "유티아이",
+        "삼성디스플레이",
+        "렌즈 테크놀러지",
+        "애플",
+        "도우인시스",
+        "삼성전자"
+      ],
+      "event_type": "실적",
+      "confirmed": true,
+      "parties": [
+        "유티아이"
+      ],
+      "importance": 3,
+      "importance_reason": "실적 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-16T13:44:22Z",
+      "updated_at": "2026-11-16T13:44:22Z",
+      "articles": [
+        {
+          "key": "1124afbabc0e216b",
+          "title": "유티아이, 3분기 누적 영업손실 436억...매출 172억의 2.5배",
+          "url": "https://zdnet.co.kr/view/?no=20261116223144",
+          "source": "ZDNet Korea",
+          "lang": "ko",
+          "published_at": "2026-11-16T13:44:22Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
+    },
+    {
+      "id": "c20261116-1157",
+      "headline": "세메스, 산학 협력으로 장비 기술 난제 해결 나서",
+      "summary": [
+        "반도체 장비업체 세메스가 대학·연구기관과 손잡고 공정장비의 기술적 난제 해결에 나섰다.",
+        "올해부터 기업이 장비 개발 중 겪는 어려움을 공모 과제에 반영해 21개 팀을 선정했다.",
+        "차세대 장비에 필요한 핵심 기술 확보를 넓혀 장비 경쟁력 강화에 기여할 전망이다."
+      ],
+      "category": "장비/소재/부품",
+      "tags": [
+        "공정장비",
+        "산학협력",
+        "차세대 장비",
+        "기술 공모"
+      ],
+      "companies": [
+        "세메스"
+      ],
+      "event_type": "인수합병",
+      "confirmed": true,
+      "parties": [
+        "세메스"
+      ],
+      "importance": 2,
+      "importance_reason": "인수합병 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-16T10:37:07Z",
+      "updated_at": "2026-11-16T10:37:07Z",
+      "articles": [
+        {
+          "key": "23cde5e176bd9df5",
+          "title": "세메스, 반도체 장비 난제 해결할 산학 기술 발굴…21개팀 선정",
+          "url": "https://www.inews24.com/view/2026774",
+          "source": "아이뉴스24",
+          "lang": "ko",
+          "published_at": "2026-11-16T10:37:07Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261116-1156",
+      "headline": "삼성전기 반도체기판 영업이익 322% 급증, 수익성 개선",
+      "summary": [
+        "삼성전기의 올해 3분기 누적 반도체 패키지기판 영업이익이 전년 동기 대비 322% 증가했다.",
+        "반도체 패키지기판 평균판매가격 상승으로 매출과 수익성이 함께 개선된 것으로 나타났다.",
+        "기판 사업의 수익성 회복이 가속되고 있어 업계 실적 흐름에 긍정적 신호로 해석된다."
+      ],
+      "category": "실적/투자/시장",
+      "tags": [
+        "반도체 패키지기판",
+        "영업이익",
+        "평균판매가격",
+        "수익성 개선"
+      ],
+      "companies": [
+        "삼성전기"
+      ],
+      "event_type": "실적",
+      "confirmed": true,
+      "parties": [
+        "삼성전기"
+      ],
+      "importance": 3,
+      "importance_reason": "실적 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-16T10:36:22Z",
+      "updated_at": "2026-11-16T10:36:22Z",
+      "articles": [
+        {
+          "key": "eb30b1223015e1ed",
+          "title": "삼성전기, 반도체기판 영업이익 322% 급증⋯수익성 개선 가속",
+          "url": "https://www.inews24.com/view/2026844",
+          "source": "아이뉴스24",
+          "lang": "ko",
+          "published_at": "2026-11-16T10:36:22Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
+    },
+    {
+      "id": "c20261116-1155",
+      "headline": "젠슨 황 엔비디아 전 CEO 퇴진에 대만 업계 응원",
+      "summary": [
+        "대만 기술업계가 젠슨 황 엔비디아 전 CEO의 갑작스러운 퇴진에 응원 메시지를 보내기로 했다.",
+        "대만 공상시보에 따르면 타이베이101 외벽에 황 전 CEO를 지지하는 메시지를 띄울 예정이다.",
+        "기사 본문이 중간에 끊겨 퇴진 배경과 엔비디아의 후속 경영 체제는 확인되지 않는다."
+      ],
+      "category": "실적/투자/시장",
+      "tags": [
+        "젠슨 황",
+        "CEO 퇴진",
+        "엔비디아",
+        "대만 응원",
+        "타이베이101"
+      ],
+      "companies": [
+        "엔비디아"
+      ],
+      "event_type": "경영진 교체",
+      "confirmed": false,
+      "parties": [
+        "엔비디아"
+      ],
+      "importance": 2,
+      "importance_reason": "경영진 교체 3점, 미확정 -1 → 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-16T10:02:21Z",
+      "updated_at": "2026-11-16T10:02:21Z",
+      "articles": [
+        {
+          "key": "5f8bad881b64be1d",
+          "title": "\"대만은 젠슨 황을 사랑합니다\"…타이베이101에 응원 메시지",
+          "url": "https://www.inews24.com/view/2026842",
+          "source": "아이뉴스24",
+          "lang": "ko",
+          "published_at": "2026-11-16T10:02:21Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261116-1154",
+      "headline": "LG디스플레이 3분기 누적 매출 17조, OLED 비중 확대",
+      "summary": [
+        "LG디스플레이가 올해 3분기 누적 매출 17조4231억원, 원재료 매입액 6조8587억원을 공시했다.",
+        "매출과 영업이익은 전년 동기보다 줄었지만 OLED 매출 비중은 높아진 것으로 나타났다.",
+        "수익성은 약화됐으나 OLED 중심 사업 구조 전환이 가속되고 있다는 점에서 의미가 있다."
+      ],
+      "category": "실적/투자/시장",
+      "tags": [
+        "3분기 실적",
+        "OLED",
+        "매출 비중",
+        "원재료 매입"
+      ],
+      "companies": [
+        "LG디스플레이"
+      ],
+      "event_type": "실적",
+      "confirmed": true,
+      "parties": [
+        "LG디스플레이"
+      ],
+      "importance": 4,
+      "importance_reason": "실적 3점, 관심 기업(LG디스플레이) +1 → 4점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-16T09:43:13Z",
+      "updated_at": "2026-11-16T09:43:13Z",
+      "articles": [
+        {
+          "key": "973bd42034c236e6",
+          "title": "LG디스플레이, 3분기 누적 매출 17.4조⋯원재료 매입 6.9조",
+          "url": "https://www.inews24.com/view/2026831",
+          "source": "아이뉴스24",
+          "lang": "ko",
+          "published_at": "2026-11-16T09:43:13Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 4
+    },
+    {
+      "id": "c20261116-1153",
+      "headline": "글로벌테크놀로지, 9개월 누적 매출 지난해 연간 실적 넘어서",
+      "summary": [
+        "글로벌테크놀로지가 올해 3분기 매출 131억원을 공시하며 전년 대비 86.9% 증가했다고 밝혔다.",
+        "올해 1~3분기 누적 매출은 419억원으로 지난해 연간 매출 297억원을 넘어섰고, 누적 영업이익은 7억원으로 흑자 전환했다.",
+        "LDI 공급 확대가 실적을 이끌며 LED 구동칩 수요 회복이 팹리스 업체 실적에 긍정적 신호로 읽힌다."
+      ],
+      "category": "실적/투자/시장",
+      "tags": [
+        "LED 구동칩",
+        "LDI",
+        "3분기 실적",
+        "누적 매출",
+        "팹리스"
+      ],
+      "companies": [
+        "글로벌테크놀로지"
+      ],
+      "event_type": "실적",
+      "confirmed": true,
+      "parties": [
+        "글로벌테크놀로지"
+      ],
+      "importance": 3,
+      "importance_reason": "실적 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-16T08:52:38Z",
+      "updated_at": "2026-11-16T08:52:38Z",
+      "articles": [
+        {
+          "key": "cd6edb3cc9061068",
+          "title": "글로벌테크놀로지, 3분기 누적 매출 419억원...지난해 연매출 상회",
+          "url": "https://www.thelec.kr/news/articleView.html?idxno=65490",
+          "source": "디일렉",
+          "lang": "ko",
+          "published_at": "2026-11-16T08:52:38Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
+    },
+    {
+      "id": "c20261116-1152",
+      "headline": "디바이스 수주잔고 1000억 돌파, 누적 매출 웃돌아",
+      "summary": [
+        "디바이스의 반도체·디스플레이 장비 수주잔고가 9월 말 기준 1016억원으로 집계됐다.",
+        "올해 1~3분기 누적 매출 873억원보다 16.4% 많으며, 전년 동기 570억원 대비 크게 늘었다.",
+        "삼성전자, SK하이닉스, 중국 디스플레이 업체 수주로 향후 매출 성장 기반이 넓어졌다."
+      ],
+      "category": "장비/소재/부품",
+      "tags": [
+        "수주잔고",
+        "반도체 장비",
+        "디스플레이 장비",
+        "3분기 실적"
+      ],
+      "companies": [
+        "디바이스",
+        "삼성전자",
+        "SK하이닉스"
+      ],
+      "event_type": "실적",
+      "confirmed": true,
+      "parties": [
+        "디바이스",
+        "삼성전자",
+        "SK하이닉스"
+      ],
+      "importance": 4,
+      "importance_reason": "실적 3점, 관심 기업(SK하이닉스, 삼성전자) +1 → 4점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-16T08:49:22Z",
+      "updated_at": "2026-11-16T08:49:22Z",
+      "articles": [
+        {
+          "key": "133ee2431cba2152",
+          "title": "디바이스, 수주잔고 1000억 돌파…3분기 누적 매출 넘었다",
+          "url": "https://www.thelec.kr/news/articleView.html?idxno=65469",
+          "source": "디일렉",
+          "lang": "ko",
+          "published_at": "2026-11-16T08:49:22Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 4
+    },
+    {
+      "id": "c20261116-1151",
+      "headline": "케이씨텍, SK하이닉스에 700억원대 세정장비 수주",
+      "summary": [
+        "케이씨텍이 SK하이닉스로부터 698억9551만원 규모 웨이퍼 세정장비를 수주했다고 16일 공시했다.",
+        "최종 납기는 내년 6월 25일이며 대금은 납품 후 90%, 검수 후 10%를 받는다.",
+        "이달 들어 211억원대 장비 계약을 포함해 약 910억원을 수주해 장비 업계에 긍정적이다."
+      ],
+      "category": "장비/소재/부품",
+      "tags": [
+        "웨이퍼 세정장비",
+        "수주",
+        "SK하이닉스",
+        "반도체 장비"
+      ],
+      "companies": [
+        "케이씨텍",
+        "SK하이닉스"
+      ],
+      "event_type": "수주·공급",
+      "confirmed": true,
+      "parties": [
+        "케이씨텍",
+        "SK하이닉스"
+      ],
+      "importance": 4,
+      "importance_reason": "수주·공급 3점, 관심 기업(SK하이닉스) +1 → 4점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-16T08:45:31Z",
+      "updated_at": "2026-11-16T08:45:31Z",
+      "articles": [
+        {
+          "key": "55f7164031a1f295",
+          "title": "케이씨텍, SK하이닉스에 700억원 규모 세정장비 공급",
+          "url": "https://www.thelec.kr/news/articleView.html?idxno=65494",
+          "source": "디일렉",
+          "lang": "ko",
+          "published_at": "2026-11-16T08:45:31Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 4
+    },
+    {
+      "id": "c20261116-1150",
+      "headline": "삼성전자 세트 적자 속 가동률 개선, 투자 역대 최대",
+      "summary": [
+        "삼성전자가 16일 공시한 3분기 보고서에서 TV·가전·스마트폰을 맡은 세트 사업부의 적자 지속이 확인됐다.",
+        "세트 사업부는 2개 분기 연속 적자를 기록했지만 가동률은 작년보다 개선된 것으로 나타났다.",
+        "투자 규모는 역대 최대 수준으로 알려져 세트 부문 부진 속에서도 반도체 등 핵심 투자는 이어지는 흐름이다."
+      ],
+      "category": "실적/투자/시장",
+      "tags": [
+        "3분기 실적",
+        "세트 적자",
+        "가동률",
+        "역대 최대 투자"
+      ],
+      "companies": [
+        "삼성전자"
+      ],
+      "event_type": "실적",
+      "confirmed": true,
+      "parties": [
+        "삼성전자"
+      ],
+      "importance": 4,
+      "importance_reason": "실적 3점, 관심 기업(삼성전자) +1 → 4점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-16T08:44:45Z",
+      "updated_at": "2026-11-16T08:44:45Z",
+      "articles": [
+        {
+          "key": "5b2946871fb0dd87",
+          "title": "삼성전자, TV·스마트폰 적자에도 가동률 개선…투자 역대 최대",
+          "url": "https://www.dt.co.kr/article/12095496",
+          "source": "디지털타임스",
+          "lang": "ko",
+          "published_at": "2026-11-16T08:44:45Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 4
+    },
+    {
+      "id": "c20261116-1149",
+      "headline": "SK하이닉스 3분기 누적 설비투자 31조원 역대 최대",
+      "summary": [
+        "SK하이닉스의 올해 1~3분기 누적 설비투자액이 31조2천억원으로 집계됐다.",
+        "이는 역대 최고치로, 분기 누적 기준 설비투자 규모가 사상 최대를 기록했다.",
+        "대규모 투자가 메모리 생산능력 확대로 이어질지 주목된다."
+      ],
+      "category": "실적/투자/시장",
+      "tags": [
+        "설비투자",
+        "역대 최대",
+        "메모리",
+        "생산능력"
+      ],
+      "companies": [
+        "SK하이닉스"
+      ],
+      "event_type": "설비 투자",
+      "confirmed": true,
+      "parties": [
+        "SK하이닉스"
+      ],
+      "importance": 4,
+      "importance_reason": "설비 투자 3점, 관심 기업(SK하이닉스) +1 → 4점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-16T08:37:26Z",
+      "updated_at": "2026-11-16T08:37:26Z",
+      "articles": [
+        {
+          "key": "04f05e8181f1d724",
+          "title": "SK하이닉스 3분기 누적 설비투자 31조원 역대 최대",
+          "url": "https://www.yna.co.kr/view/AKR20261116160500003",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-16T08:37:26Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 4
+    },
+    {
+      "id": "c20261116-1148",
+      "headline": "AMD, MI400 시리즈 확대로 엔비디아 베라 루빈 겨냥",
+      "summary": [
+        "AMD가 인스팅트 MI400 시리즈의 신규 모델 MI450X와 과학 연산용 MI430X 사양을 16일 공개했다.",
+        "MI455X는 MLPerf 오프라인 추론에서 GPU당 초당 2만1333토큰을 기록했다고 AMD가 밝혔으며 이는 베라 루빈 대비 최대 30% 높다.",
+        "AMD 자체 테스트 결과이며, 고대역폭메모리 대역폭 우위가 AI 추론 시장 경쟁 구도에 영향을 줄 전망이다."
+      ],
+      "category": "AI반도체",
+      "tags": [
+        "MI400",
+        "MI450X",
+        "MI430X",
+        "HBM4",
+        "랙스케일",
+        "추론 성능"
+      ],
+      "companies": [
+        "AMD",
+        "엔비디아"
+      ],
+      "event_type": "시장 전망·통계",
+      "confirmed": false,
+      "parties": [
+        "AMD",
+        "엔비디아"
+      ],
+      "importance": 1,
+      "importance_reason": "시장 전망·통계 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-16T08:36:04Z",
+      "updated_at": "2026-11-16T08:36:04Z",
+      "articles": [
+        {
+          "key": "a784f81c183af683",
+          "title": "AMD, 차세대 '인스팅트 MI400' GPU 라인업 확대…엔비디아 '베라루빈' 겨냥",
+          "url": "https://zdnet.co.kr/view/?no=20261116173129",
+          "source": "ZDNet Korea",
+          "lang": "ko",
+          "published_at": "2026-11-16T08:36:04Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261116-1147",
+      "headline": "메모리 가격 급등에 삼성전자 원재료비 1년새 10조 증가",
+      "summary": [
+        "삼성전자의 외부 구매 원재료비가 1년 사이 10조원가량 늘었다는 보도가 나왔다.",
+        "메모리 반도체를 중심으로 전자 부품 가격이 크게 오르면서 원가 부담이 커진 것으로 전해졌다.",
+        "메모리 가격 상승이 완제품 제조 원가를 끌어올리며 반도체·세트 업계의 수익성 관리가 과제가 될 전망이다."
+      ],
+      "category": "메모리",
+      "tags": [
+        "메모리 가격",
+        "원재료비",
+        "전자 부품",
+        "원가 부담"
+      ],
+      "companies": [
+        "삼성전자"
+      ],
+      "event_type": "가격 동향",
+      "confirmed": true,
+      "parties": [
+        "삼성전자"
+      ],
+      "importance": 4,
+      "importance_reason": "가격 동향 3점, 관심 기업(삼성전자) +1 → 4점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-16T08:15:20Z",
+      "updated_at": "2026-11-16T08:15:20Z",
+      "articles": [
+        {
+          "key": "2d00fa27106c369b",
+          "title": "삼성전자 원재료비 부담 1년 새 10조원↑…메모리값 상승 여파",
+          "url": "https://www.yna.co.kr/view/AKR20261116151200003",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-16T08:15:20Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 4
     }
   ]
 }
