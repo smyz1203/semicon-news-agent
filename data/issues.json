@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-18T18:08:55Z",
+  "updated_at": "2026-12-18T22:02:12Z",
   "issues": [
     {
       "id": "c20261130-1802",
@@ -24276,61 +24276,6 @@
           "source": "연합뉴스",
           "lang": "ko",
           "published_at": "2026-11-18T23:32:30Z"
-        }
-      ],
-      "type_checked": true,
-      "importance_raw": 2
-    },
-    {
-      "id": "c20261116-1121",
-      "headline": "TCL CSOT, 잉크젯 OLED 수율 70% 돌파…양산 확대 신호",
-      "summary": [
-        "TCL CSOT가 잉크젯 프린팅 OLED의 수율을 70%까지 끌어올린 것으로 전해졌다.",
-        "양산 초기 한 자릿수였던 수율을 빠르게 개선했으며, 2027년 생산 확대 계획이 함께 거론됐다.",
-        "삼성디스플레이·LG디스플레이가 주도하는 OLED 시장에서 중국 업체의 추격이 빨라지고 있음을 보여준다."
-      ],
-      "category": "디스플레이",
-      "tags": [
-        "잉크젯 OLED",
-        "수율",
-        "TCL CSOT",
-        "프린팅 OLED",
-        "2027 양산 확대"
-      ],
-      "companies": [
-        "TCL CSOT",
-        "삼성디스플레이",
-        "LG디스플레이"
-      ],
-      "event_type": "실적",
-      "confirmed": false,
-      "parties": [
-        "TCL CSOT"
-      ],
-      "importance": 2,
-      "importance_reason": "실적 3점, 미확정 -1 → 2점",
-      "status": "summarized",
-      "needs_summary": false,
-      "attempts": 0,
-      "region": "both",
-      "first_seen": "2026-11-16T04:05:00Z",
-      "updated_at": "2026-11-18T21:00:00Z",
-      "articles": [
-        {
-          "key": "b3486b00f0871c29",
-          "title": "TCL CSOT's 13-year printed OLED push reaches turning point with 70% yield, 2027 expansion",
-          "url": "https://www.digitimes.com/news/a20261116VL214/csot-tcl-2027-production-technology.html",
-          "source": "DigiTimes Asia",
-          "lang": "en",
-          "published_at": "2026-11-16T04:05:00Z"
-        },
-        {
-          "key": "26532a0071a679c4",
-          "title": "삼성·LGD 턱밑까지 쫓아온 中 TCL…잉크젯 OLED 수율 70% 넘겼다",
-          "url": "https://www.dt.co.kr/article/12096019",
-          "source": "디지털타임스",
-          "lang": "ko",
-          "published_at": "2026-11-18T21:00:00Z"
         }
       ],
       "type_checked": true,
