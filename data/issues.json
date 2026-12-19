@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-19T14:14:46Z",
+  "updated_at": "2026-12-19T18:32:39Z",
   "issues": [
     {
       "id": "c20261130-1802",
@@ -21516,51 +21516,6 @@
       ],
       "type_checked": true,
       "importance_raw": 3
-    },
-    {
-      "id": "c20261120-1377",
-      "headline": "동운아나텍, 로봇 모션 제어 칩 시장 진출 선언",
-      "summary": [
-        "동운아나텍이 20년간 축적한 정밀 모터 제어 기술을 바탕으로 로봇 모션 제어 시장에 진출했다.",
-        "스마트폰용 칩 사업을 휴머노이드 로봇과 자율주행차 분야로 확장하는 것이 핵심 내용이다.",
-        "글로벌 반도체 공급망 변화 속에서 다변화된 공급처 대안을 제시한다는 점에서 의미가 있다."
-      ],
-      "category": "기타",
-      "tags": [
-        "로봇 모션 제어",
-        "피지컬 AI",
-        "휴머노이드",
-        "모터 제어 칩",
-        "자율주행"
-      ],
-      "companies": [
-        "동운아나텍"
-      ],
-      "event_type": "시장 전망·통계",
-      "confirmed": true,
-      "parties": [
-        "동운아나텍"
-      ],
-      "importance": 2,
-      "importance_reason": "시장 전망·통계 2점",
-      "status": "summarized",
-      "needs_summary": false,
-      "attempts": 0,
-      "region": "ko",
-      "first_seen": "2026-11-19T16:00:00Z",
-      "updated_at": "2026-11-19T16:00:00Z",
-      "articles": [
-        {
-          "key": "8ffcebce163a9516",
-          "title": "Dongwoon Anatech Enters Robot Motion Control Market, Powering the Future of Physical AI",
-          "url": "https://www.kipost.net/news/articleView.html?idxno=343517",
-          "source": "KIPOST",
-          "lang": "ko",
-          "published_at": "2026-11-19T16:00:00Z"
-        }
-      ],
-      "type_checked": true,
-      "importance_raw": 2
     }
   ]
 }
