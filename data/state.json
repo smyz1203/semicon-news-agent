@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_success_at": "2026-12-20T06:25:01Z",
+  "last_success_at": "2026-12-20T13:23:36Z",
   "seen": {
     "158bfcb7ddb86b96": "2026-12-06T13:34:06Z",
     "3e3ac71f40524b1e": "2026-12-06T13:34:06Z",
@@ -5809,7 +5809,35 @@
     "9b716d1da91cde5a": "2026-12-20T06:25:01Z",
     "7588f2edc20d5a65": "2026-12-20T06:25:01Z",
     "4d2f103436dfad09": "2026-12-20T06:25:01Z",
-    "2fd323eda738bf2b": "2026-12-20T06:25:01Z"
+    "2fd323eda738bf2b": "2026-12-20T06:25:01Z",
+    "d30695834d5a5f36": "2026-12-20T13:23:36Z",
+    "d1635dda0f80d731": "2026-12-20T13:23:36Z",
+    "bf46a278a06bd00c": "2026-12-20T13:23:36Z",
+    "d937c1248e4a0047": "2026-12-20T13:23:36Z",
+    "a4e8df2b83401422": "2026-12-20T13:23:36Z",
+    "72b73e0781220bc3": "2026-12-20T13:23:36Z",
+    "8fd505923d0c829e": "2026-12-20T13:23:36Z",
+    "5989a986f81847dc": "2026-12-20T13:23:36Z",
+    "777eff58f394d81c": "2026-12-20T13:23:36Z",
+    "4bda6364d309ebf4": "2026-12-20T13:23:36Z",
+    "d545292ca2440385": "2026-12-20T13:23:36Z",
+    "7b0b599b9a0bd11c": "2026-12-20T13:23:36Z",
+    "e7ffaf69b691c664": "2026-12-20T13:23:36Z",
+    "6ff2e548b2207031": "2026-12-20T13:23:36Z",
+    "49cac8f834ebefb9": "2026-12-20T13:23:36Z",
+    "1d4736fb63a960ab": "2026-12-20T13:23:36Z",
+    "e15103b7ff356580": "2026-12-20T13:23:36Z",
+    "fea3040f0c3f3ced": "2026-12-20T13:23:36Z",
+    "bc605d11f66a546c": "2026-12-20T13:23:36Z",
+    "fe901a7b520f86f1": "2026-12-20T13:23:36Z",
+    "ec1b018166ff3049": "2026-12-20T13:23:36Z",
+    "2039ccfe8a131897": "2026-12-20T13:23:36Z",
+    "c61124544bd3fa60": "2026-12-20T13:23:36Z",
+    "a7aa407ce0b03ad3": "2026-12-20T13:23:36Z",
+    "348a2e58f04b863b": "2026-12-20T13:23:36Z",
+    "fdbf7bc62edc08e9": "2026-12-20T13:23:36Z",
+    "7eacd4013ae23084": "2026-12-20T13:23:36Z",
+    "a41e2787433e8f21": "2026-12-20T13:23:36Z"
   },
   "sources": {
     "thelec-semi": {
@@ -5831,71 +5859,71 @@
       "last_new_at": "2026-10-26T18:29:43Z"
     },
     "etnews": {
-      "fail_streak": 1,
-      "last_checked_at": "2026-12-20T06:25:01Z",
+      "fail_streak": 2,
+      "last_checked_at": "2026-12-20T13:23:36Z",
       "last_ok_at": "2026-12-20T01:01:51Z",
       "last_new_at": "2026-12-19T22:12:57Z",
-      "last_error": "HTTPSConnectionPool(host='rss.etnews.com', port=443): Max retries exceeded with url: /06.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='rss.etnews.com', port=443) at 0x7f4888778a40>, 'Conne"
+      "last_error": "HTTPSConnectionPool(host='rss.etnews.com', port=443): Max retries exceeded with url: /06.xml (Caused by ConnectTimeoutError(<HTTPSConnection(host='rss.etnews.com', port=443) at 0x7f0766d37fe0>, 'Conne"
     },
     "kipost": {
       "fail_streak": 0,
-      "last_checked_at": "2026-12-20T06:25:01Z",
-      "last_ok_at": "2026-12-20T06:25:01Z",
-      "last_new_at": "2026-12-20T06:25:01Z"
+      "last_checked_at": "2026-12-20T13:23:36Z",
+      "last_ok_at": "2026-12-20T13:23:36Z",
+      "last_new_at": "2026-12-20T13:23:36Z"
     },
     "dt-ict": {
       "fail_streak": 0,
-      "last_checked_at": "2026-12-20T06:25:01Z",
-      "last_ok_at": "2026-12-20T06:25:01Z",
-      "last_new_at": "2026-12-20T06:25:01Z"
+      "last_checked_at": "2026-12-20T13:23:36Z",
+      "last_ok_at": "2026-12-20T13:23:36Z",
+      "last_new_at": "2026-12-20T13:23:36Z"
     },
     "dt-industry": {
       "fail_streak": 0,
-      "last_checked_at": "2026-12-20T06:25:01Z",
-      "last_ok_at": "2026-12-20T06:25:01Z",
-      "last_new_at": "2026-12-20T06:25:01Z"
+      "last_checked_at": "2026-12-20T13:23:36Z",
+      "last_ok_at": "2026-12-20T13:23:36Z",
+      "last_new_at": "2026-12-20T13:23:36Z"
     },
     "yna-industry": {
       "fail_streak": 0,
-      "last_checked_at": "2026-12-20T06:25:01Z",
-      "last_ok_at": "2026-12-20T06:25:01Z",
-      "last_new_at": "2026-12-20T06:25:01Z"
+      "last_checked_at": "2026-12-20T13:23:36Z",
+      "last_ok_at": "2026-12-20T13:23:36Z",
+      "last_new_at": "2026-12-20T13:23:36Z"
     },
     "zdnet-kr": {
       "fail_streak": 0,
-      "last_checked_at": "2026-12-20T06:25:01Z",
-      "last_ok_at": "2026-12-20T06:25:01Z",
-      "last_new_at": "2026-12-20T06:25:01Z"
+      "last_checked_at": "2026-12-20T13:23:36Z",
+      "last_ok_at": "2026-12-20T13:23:36Z",
+      "last_new_at": "2026-12-20T13:23:36Z"
     },
     "semieng": {
       "fail_streak": 0,
-      "last_checked_at": "2026-12-20T06:25:01Z",
-      "last_ok_at": "2026-12-20T06:25:01Z",
-      "last_new_at": "2026-12-20T06:25:01Z"
+      "last_checked_at": "2026-12-20T13:23:36Z",
+      "last_ok_at": "2026-12-20T13:23:36Z",
+      "last_new_at": "2026-12-20T13:23:36Z"
     },
     "toms-semi": {
       "fail_streak": 0,
-      "last_checked_at": "2026-12-20T06:25:01Z",
-      "last_ok_at": "2026-12-20T06:25:01Z",
-      "last_new_at": "2026-12-20T06:25:01Z"
+      "last_checked_at": "2026-12-20T13:23:36Z",
+      "last_ok_at": "2026-12-20T13:23:36Z",
+      "last_new_at": "2026-12-20T13:23:36Z"
     },
     "oled-info": {
-      "fail_streak": 1,
-      "last_checked_at": "2026-12-20T06:25:01Z",
+      "fail_streak": 2,
+      "last_checked_at": "2026-12-20T13:23:36Z",
       "last_ok_at": "2026-12-20T01:01:51Z",
       "last_new_at": "2026-12-20T01:01:51Z",
       "last_error": "피드 해석 실패: <unknown>:94:2: mismatched tag"
     },
     "trendforce-semi": {
       "fail_streak": 0,
-      "last_checked_at": "2026-12-20T06:25:01Z",
-      "last_ok_at": "2026-12-20T06:25:01Z",
+      "last_checked_at": "2026-12-20T13:23:36Z",
+      "last_ok_at": "2026-12-20T13:23:36Z",
       "last_new_at": "2026-12-20T01:01:51Z"
     },
     "trendforce-display": {
       "fail_streak": 0,
-      "last_checked_at": "2026-12-20T06:25:01Z",
-      "last_ok_at": "2026-12-20T06:25:01Z",
+      "last_checked_at": "2026-12-20T13:23:36Z",
+      "last_ok_at": "2026-12-20T13:23:36Z",
       "last_new_at": "2026-11-18T08:29:03Z"
     },
     "thelec-en": {
@@ -5906,45 +5934,46 @@
     },
     "eetimes": {
       "fail_streak": 0,
-      "last_checked_at": "2026-12-20T06:25:01Z",
-      "last_ok_at": "2026-12-20T06:25:01Z",
-      "last_new_at": "2026-12-20T06:25:01Z"
+      "last_checked_at": "2026-12-20T13:23:36Z",
+      "last_ok_at": "2026-12-20T13:23:36Z",
+      "last_new_at": "2026-12-20T13:23:36Z"
     },
     "digitimes": {
       "fail_streak": 0,
-      "last_checked_at": "2026-12-20T06:25:01Z",
-      "last_ok_at": "2026-12-20T06:25:01Z",
-      "last_new_at": "2026-12-20T06:25:01Z"
+      "last_checked_at": "2026-12-20T13:23:36Z",
+      "last_ok_at": "2026-12-20T13:23:36Z",
+      "last_new_at": "2026-12-20T13:23:36Z"
     },
     "koreaherald": {
       "fail_streak": 0,
-      "last_checked_at": "2026-12-20T06:25:01Z",
-      "last_ok_at": "2026-12-20T06:25:01Z",
-      "last_new_at": "2026-12-20T06:25:01Z"
+      "last_checked_at": "2026-12-20T13:23:36Z",
+      "last_ok_at": "2026-12-20T13:23:36Z",
+      "last_new_at": "2026-12-20T13:23:36Z"
     },
     "thelec": {
       "fail_streak": 0,
-      "last_checked_at": "2026-12-20T06:25:01Z",
-      "last_ok_at": "2026-12-20T06:25:01Z",
-      "last_new_at": "2026-12-20T06:25:01Z"
+      "last_checked_at": "2026-12-20T13:23:36Z",
+      "last_ok_at": "2026-12-20T13:23:36Z",
+      "last_new_at": "2026-12-20T13:23:36Z"
     },
     "inews24-it": {
-      "fail_streak": 0,
-      "last_checked_at": "2026-12-20T06:25:01Z",
+      "fail_streak": 1,
+      "last_checked_at": "2026-12-20T13:23:36Z",
       "last_ok_at": "2026-12-20T06:25:01Z",
-      "last_new_at": "2026-12-20T06:25:01Z"
+      "last_new_at": "2026-12-20T06:25:01Z",
+      "last_error": "521 Server Error: <none> for url: https://rss.inews24.com/rss/news_it.xml"
     },
     "epnc": {
       "fail_streak": 0,
-      "last_checked_at": "2026-12-20T06:25:01Z",
-      "last_ok_at": "2026-12-20T06:25:01Z",
+      "last_checked_at": "2026-12-20T13:23:36Z",
+      "last_ok_at": "2026-12-20T13:23:36Z",
       "last_new_at": "2026-12-20T01:01:51Z"
     },
     "semidigest": {
       "fail_streak": 0,
-      "last_checked_at": "2026-12-20T06:25:01Z",
-      "last_ok_at": "2026-12-20T06:25:01Z",
-      "last_new_at": "2026-12-20T06:25:01Z"
+      "last_checked_at": "2026-12-20T13:23:36Z",
+      "last_ok_at": "2026-12-20T13:23:36Z",
+      "last_new_at": "2026-12-20T13:23:36Z"
     }
   },
   "issue_seq": 1802
