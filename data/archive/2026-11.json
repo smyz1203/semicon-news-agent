@@ -52797,6 +52797,178 @@
       ],
       "type_checked": true,
       "importance_raw": 2
+    },
+    {
+      "id": "c20261122-1448",
+      "headline": "시노펙스 정민재 부사장, 중견기업인의 날 대통령상 수상",
+      "summary": [
+        "시노펙스 정민재 부사장이 핵심 부품·소재 국산화 공로로 대통령상을 받았다고 회사가 밝혔다.",
+        "수상은 제12회 중견기업인의 날 행사에서 이뤄졌고, 반도체 공정용 필터는 약 5년간 자체 기술개발로 국산화했다.",
+        "반도체·수처리·의료 분야 해외 의존 부품의 국산화 성과가 인정받은 사례로 볼 수 있다."
+      ],
+      "category": "장비/소재/부품",
+      "tags": [
+        "반도체 공정용 필터",
+        "국산화",
+        "중견기업인의 날",
+        "대통령상",
+        "수처리 멤브레인"
+      ],
+      "companies": [
+        "시노펙스"
+      ],
+      "event_type": "홍보·수상",
+      "confirmed": true,
+      "parties": [
+        "시노펙스"
+      ],
+      "importance": 1,
+      "importance_reason": "홍보·수상 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-22T14:27:36Z",
+      "updated_at": "2026-11-22T14:27:36Z",
+      "articles": [
+        {
+          "key": "6de7515f62a74247",
+          "title": "정민재 시노펙스 부사장, 중견기업인의 날 대통령상",
+          "url": "https://www.thelec.kr/news/articleView.html?idxno=65719",
+          "source": "디일렉",
+          "lang": "ko",
+          "published_at": "2026-11-22T14:27:36Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261122-1447",
+      "headline": "AI 에이전트가 새 CPU 아키텍처를 설계했다는 주장",
+      "summary": [
+        "스타트업이 AI 에이전트로 CPU 아키텍처를 처음부터 설계했다고 주장했다.",
+        "기사 본문은 필자 소개만 담겨 있어 구체적인 설계 성능이나 일정은 확인되지 않는다.",
+        "다만 AI의 칩 설계 자동화 가능성을 보여주는 사례로, 설계 업계에 관심을 끌 수 있다."
+      ],
+      "category": "AI반도체",
+      "tags": [
+        "AI 에이전트",
+        "CPU 아키텍처",
+        "칩 설계 자동화"
+      ],
+      "companies": [],
+      "event_type": "업계 일반",
+      "confirmed": false,
+      "parties": [],
+      "importance": 1,
+      "importance_reason": "업계 일반 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-22T13:00:00Z",
+      "updated_at": "2026-11-22T13:00:00Z",
+      "articles": [
+        {
+          "key": "e1f402bb49a6062a",
+          "title": "AI agents design an entirely new CPU architecture from scratch, startup claims",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/ai-agents-design-an-entirely-new-cpu-architecture-from-scratch-startup-claims-frostbite-posts-4-59x-the-performance-per-watt-of-an-in-order-core-in-pre-silicon-tests",
+          "source": "Tom's Hardware",
+          "lang": "en",
+          "published_at": "2026-11-22T13:00:00Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261122-1446",
+      "headline": "김정관 장관 “반도체 절박” 발언, 업계 심리 위축",
+      "summary": [
+        "김정관 산업통상부 장관이 경제 6단체 대표들과 만나 반도체 업종의 미래에 대한 걱정을 드러냈다.",
+        "장관은 수출 1조달러 돌파 다음날인 20일 대화에서 절박하고 초조하다는 심경을 밝힌 것으로 전해졌다.",
+        "반도체 업계 심리가 꺾였다는 분위기 속에서 향후 산업 전략과 정책 대응에 관심이 쏠릴 전망이다."
+      ],
+      "category": "정책/무역",
+      "tags": [
+        "반도체 심리",
+        "수출 1조달러",
+        "산업통상부",
+        "경제 6단체"
+      ],
+      "companies": [],
+      "event_type": "칼럼·인터뷰",
+      "confirmed": true,
+      "parties": [
+        "산업통상부"
+      ],
+      "importance": 1,
+      "importance_reason": "칼럼·인터뷰 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-22T10:08:04Z",
+      "updated_at": "2026-11-22T10:08:04Z",
+      "articles": [
+        {
+          "key": "de260eecac517d5d",
+          "title": "‘반도체 심리’ 확 꺾였다… 김정관 “초조하고 절박”",
+          "url": "https://www.dt.co.kr/article/12096576",
+          "source": "디지털타임스",
+          "lang": "ko",
+          "published_at": "2026-11-22T10:08:04Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261122-1445",
+      "headline": "삼성전자 기부금 확대, SK하이닉스는 축소",
+      "summary": [
+        "삼성전자는 올해 3분기 누적 기부금을 전년보다 203억 원 늘렸고 SK하이닉스는 120억 원 줄였다.",
+        "기업데이터연구소 CEO스코어가 매출 상위 500대 기업 중 공시한 250곳을 분석한 결과다.",
+        "반도체 호황기에도 기업별 사회공헌 지출 방향이 엇갈렸다는 점이 드러났다."
+      ],
+      "category": "실적/투자/시장",
+      "tags": [
+        "기부금",
+        "사회공헌",
+        "3분기 누적",
+        "반도체 호황"
+      ],
+      "companies": [
+        "삼성전자",
+        "SK하이닉스"
+      ],
+      "event_type": "재무·주주",
+      "confirmed": true,
+      "parties": [
+        "삼성전자",
+        "SK하이닉스"
+      ],
+      "importance": 3,
+      "importance_reason": "재무·주주 2점, 관심 기업(SK하이닉스, 삼성전자) +1 → 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-22T09:36:00Z",
+      "updated_at": "2026-11-22T09:36:00Z",
+      "articles": [
+        {
+          "key": "e68daaec6bd289ee",
+          "title": "삼성전자 기부금 203억↑·SK하이닉스 120억↓…반도체 호황에도 차이",
+          "url": "https://www.inews24.com/view/2028989",
+          "source": "아이뉴스24",
+          "lang": "ko",
+          "published_at": "2026-11-22T09:36:00Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
     }
   ]
 }
