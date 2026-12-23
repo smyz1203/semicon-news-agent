@@ -53013,6 +53013,639 @@
       ],
       "type_checked": true,
       "importance_raw": 0
+    },
+    {
+      "id": "c20261123-1461",
+      "headline": "ASE·SPIL, 2027년 서버 CPU 패키징 시장서 암코 추월 전망",
+      "summary": [
+        "DigiTimes는 ASE와 SPIL이 2027년 암코를 앞설 것으로 보도했다.",
+        "서버 CPU가 TSMC CoWoS 외 패키징 기술로 옮겨가는 흐름이 배경으로 거론됐다.",
+        "기사 본문이 제목과 출처 표기뿐이라 구체적 수치와 일정은 확인되지 않는다."
+      ],
+      "category": "파운드리/시스템반도체",
+      "tags": [
+        "후공정 패키징",
+        "CoWoS",
+        "서버 CPU",
+        "OSAT",
+        "점유율 전망"
+      ],
+      "companies": [
+        "ASE",
+        "SPIL",
+        "암코",
+        "TSMC"
+      ],
+      "event_type": "시장 전망·통계",
+      "confirmed": false,
+      "parties": [
+        "ASE",
+        "SPIL",
+        "암코"
+      ],
+      "importance": 1,
+      "importance_reason": "시장 전망·통계 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-23T02:19:30Z",
+      "updated_at": "2026-11-23T02:19:30Z",
+      "articles": [
+        {
+          "key": "bd6242ab17c22de7",
+          "title": "ASE, SPIL to overtake Amkor in 2027 as server CPUs shift beyond TSMC CoWoS",
+          "url": "https://www.digitimes.com/news/a20261123PD215/packaging-spil-amkor-tsmc-ase.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-23T02:19:30Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261120-1418",
+      "headline": "TSMC, 미국 신규 규정 준수 방침 밝혀",
+      "summary": [
+        "TSMC는 중국 칩 설계사의 핵심 예외 조항을 없애는 새 미국 규정을 따르겠다고 밝혔다.",
+        "기사 본문이 제공되지 않아 규정의 세부 내용과 시행 시점은 확인할 수 없다.",
+        "중국 고객 대상 반도체 설계 거래에 영향을 줄 수 있어 파운드리 업계의 주목이 필요하다."
+      ],
+      "category": "정책/무역",
+      "tags": [
+        "수출규제",
+        "TSMC",
+        "중국 칩 설계",
+        "예외 조항 폐지"
+      ],
+      "companies": [
+        "TSMC"
+      ],
+      "event_type": "업계 일반",
+      "confirmed": true,
+      "parties": [
+        "TSMC"
+      ],
+      "importance": 2,
+      "importance_reason": "업계 일반 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-20T09:00:04Z",
+      "updated_at": "2026-11-23T02:17:01Z",
+      "articles": [
+        {
+          "key": "eb96f256891fa2d9",
+          "title": "TSMC says it will comply with new US rule that strips Chinese chip designers of a key exemption",
+          "url": "https://www.digitimes.com/news/a20261120VL218/tsmc-taiwan-chips-communications-samsung.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-20T09:00:04Z"
+        },
+        {
+          "key": "2c516e0131a0e4cf",
+          "title": "Weekly news roundup: TSMC to comply with new US rules; Musk approaches Korean firms for equipment",
+          "url": "https://www.digitimes.com/news/a20261123VL200/weekly-news-roundup-tsmc-sk-hynix-chips-equipment-investment.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-23T02:17:01Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261123-1460",
+      "headline": "MS·구글, TSMC CoWoS 대안으로 인텔 EMIB 검토",
+      "summary": [
+        "마이크로소프트와 구글이 TSMC CoWoS 패키징의 대안으로 인텔 EMIB 기술에 눈을 돌리고 있다는 보도다.",
+        "기사 본문은 이미지 캡션만 있어 구체적 계약 규모나 일정, 수치는 확인되지 않는다.",
+        "클라우드 업체들의 패키징 공급처 다변화 움직임으로, 인텔 파운드리의 외부 고객 확보 가능성을 시사한다."
+      ],
+      "category": "파운드리/시스템반도체",
+      "tags": [
+        "EMIB",
+        "CoWoS",
+        "첨단 패키징",
+        "클라우드 반도체"
+      ],
+      "companies": [
+        "마이크로소프트",
+        "구글",
+        "인텔",
+        "TSMC"
+      ],
+      "event_type": "수주·공급",
+      "confirmed": false,
+      "parties": [
+        "마이크로소프트",
+        "구글",
+        "인텔"
+      ],
+      "importance": 2,
+      "importance_reason": "수주·공급 3점, 미확정 -1 → 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-23T01:50:47Z",
+      "updated_at": "2026-11-23T01:50:47Z",
+      "articles": [
+        {
+          "key": "49ad32af19addef5",
+          "title": "Microsoft, Google turn to Intel EMIB as CSPs seek alternatives to TSMC CoWoS",
+          "url": "https://www.digitimes.com/news/a20261123PD209/intel-microsoft-cowos-google-tsmc.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-23T01:50:47Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261123-1459",
+      "headline": "미국 칩 규제가 대만 팹리스에 점유율 기회 제공",
+      "summary": [
+        "미국의 반도체 규제가 대만 IC 설계사들에게 시장 점유율 확대 기회를 열어주고 있다는 분석이 나왔다.",
+        "기사 본문은 제공되지 않아 구체적인 규제 내용과 수치는 확인할 수 없다.",
+        "다만 이 기회가 지속될지는 불확실해, 대만 팹리스 업계의 향후 전략이 주목된다."
+      ],
+      "category": "정책/무역",
+      "tags": [
+        "수출규제",
+        "대만 팹리스",
+        "IC 설계",
+        "시장 점유율"
+      ],
+      "companies": [
+        "TSMC"
+      ],
+      "event_type": "시장 전망·통계",
+      "confirmed": false,
+      "parties": [],
+      "importance": 1,
+      "importance_reason": "시장 전망·통계 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-23T01:50:23Z",
+      "updated_at": "2026-11-23T01:50:23Z",
+      "articles": [
+        {
+          "key": "2977b945878d1821",
+          "title": "US chip restrictions offer Taiwan IC designers a market-share opening, but will it last?",
+          "url": "https://www.digitimes.com/news/a20261123PD204/ic-taiwan-chips-ic-design-2026.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-23T01:50:23Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261123-1457",
+      "headline": "베센트 장관, 엔비디아 중국 수출 의혹 해명 촉구",
+      "summary": [
+        "미국 재무장관이 엔비디아의 대중국 반도체 수출 의혹 규명을 요구하며 경영진 조사 중임을 밝혔다.",
+        "SEC의 회계 문제 조사와 캘리포니아 주 법무부의 GPU 우회 수출 조사도 진행 중이다.",
+        "AI 반도체 수출 통제가 강화되는 가운데 엔비디아의 규제 리스크와 지배구조 논란이 커질 전망이다."
+      ],
+      "category": "정책/무역",
+      "tags": [
+        "수출규제",
+        "AI반도체",
+        "GPU 우회수출",
+        "SEC 조사",
+        "원격 접근 제한"
+      ],
+      "companies": [
+        "엔비디아",
+        "메가스피드"
+      ],
+      "event_type": "소송·특허",
+      "confirmed": false,
+      "parties": [
+        "엔비디아"
+      ],
+      "importance": 2,
+      "importance_reason": "소송·특허 3점, 미확정 -1 → 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "both",
+      "first_seen": "2026-11-23T01:21:23Z",
+      "updated_at": "2026-11-23T01:44:03Z",
+      "articles": [
+        {
+          "key": "0d38242a232de39e",
+          "title": "美 재무장관 \"엔비디아, 中 반도체 수출 의혹 해명해야\"",
+          "url": "https://zdnet.co.kr/view/?no=20261123094715",
+          "source": "ZDNet Korea",
+          "lang": "ko",
+          "published_at": "2026-11-23T01:21:23Z"
+        },
+        {
+          "key": "ed3f37a8027ebe32",
+          "title": "Treasury Secretary Bessent leaves door open to Huang's return, says Nvidia still owes answers",
+          "url": "https://www.digitimes.com/news/a20261123VL203/nvidia-usa-policy-chips-taiwan.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-23T01:44:03Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261123-1458",
+      "headline": "AI칩 발열 증가에 다이아몬드 냉각 시장 주목",
+      "summary": [
+        "AI 반도체의 발열이 커지면서 다이아몬드 기반 냉각 소재 시장에 관심이 높아지고 있다고 보도됐다.",
+        "다만 기사 본문이 제공되지 않아 구체적인 기업, 수치, 일정은 확인할 수 없다.",
+        "열 관리가 AI 칩 성능과 직결되는 만큼 차세대 냉각 기술의 중요성이 커지고 있음을 시사한다."
+      ],
+      "category": "장비/소재/부품",
+      "tags": [
+        "다이아몬드 냉각",
+        "AI반도체 발열",
+        "열관리",
+        "방열 소재"
+      ],
+      "companies": [],
+      "event_type": "시장 전망·통계",
+      "confirmed": false,
+      "parties": [],
+      "importance": 1,
+      "importance_reason": "시장 전망·통계 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-23T01:26:15Z",
+      "updated_at": "2026-11-23T01:26:15Z",
+      "articles": [
+        {
+          "key": "5f56f4cf2bc28afa",
+          "title": "Diamond cooling market gains traction as AI chip heat rises",
+          "url": "https://www.digitimes.com/news/a20261123PD202/cooling-chips-market-commercial-manufacturing.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-23T01:26:15Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261123-1456",
+      "headline": "LG전자 윈드실드 디스플레이, 미국 전문지 혁신 기술 선정",
+      "summary": [
+        "LG전자의 차세대 차량용 윈드실드 디스플레이가 미국 자동차 전문지로부터 혁신성을 인정받았다.",
+        "차량 앞유리를 대형 정보 표시 공간으로 활용하는 기술로, 기사에 구체적 수치는 나오지 않았다.",
+        "미래차 시장 공략을 위한 차량용 디스플레이 경쟁력 강화 흐름을 보여준다."
+      ],
+      "category": "디스플레이",
+      "tags": [
+        "윈드실드 디스플레이",
+        "차량용 디스플레이",
+        "미래차",
+        "LG전자"
+      ],
+      "companies": [
+        "LG전자"
+      ],
+      "event_type": "홍보·수상",
+      "confirmed": true,
+      "parties": [
+        "LG전자"
+      ],
+      "importance": 2,
+      "importance_reason": "홍보·수상 1점, 관심 기업(LG전자) +1 → 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-23T01:10:00Z",
+      "updated_at": "2026-11-23T01:10:00Z",
+      "articles": [
+        {
+          "key": "cddc1ea41b6dfbe1",
+          "title": "LG전자 앞유리 디스플레이, 美 자동차 전문지 ‘혁신 기술’ 선정",
+          "url": "https://www.dt.co.kr/article/12096619",
+          "source": "디지털타임스",
+          "lang": "ko",
+          "published_at": "2026-11-23T01:10:00Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261123-1455",
+      "headline": "인도 반도체 야망, 실행 단계의 장애물 부각",
+      "summary": [
+        "인도 반도체 산업의 추진 동향을 다룬 기사가 보도됐다.",
+        "기사 본문이 사실상 비어 있어 구체적 수치나 일정은 확인되지 않는다.",
+        "다만 인도 반도체 육성 전략의 실행 과제가 거론된 만큼 주변국 경쟁 구도 참고 가치가 있다."
+      ],
+      "category": "정책/무역",
+      "tags": [
+        "인도 반도체",
+        "반도체 육성",
+        "실행 과제"
+      ],
+      "companies": [],
+      "event_type": "업계 일반",
+      "confirmed": false,
+      "parties": [],
+      "importance": 1,
+      "importance_reason": "업계 일반 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-22T23:51:12Z",
+      "updated_at": "2026-11-22T23:51:12Z",
+      "articles": [
+        {
+          "key": "d4212b3b7d92fd6c",
+          "title": "India roundup: India's semiconductor ambitions' execution hurdles",
+          "url": "https://www.digitimes.com/news/a20261119VL210/india-roundup-cost-equipment-investment-manufacturing-xiaomi.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-22T23:51:12Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261123-1454",
+      "headline": "중국 칩 생산 거점, 싱가포르산 장비 수입 두 배로 확대",
+      "summary": [
+        "중국 반도체 생산 거점들이 싱가포르에서 만든 장비의 수입을 두 배로 늘린 것으로 보도됐다.",
+        "기사 본문은 싱가포르 탬피네스 캠퍼스 사진 설명만 담고 있어 구체적 수입 규모와 기간은 확인되지 않는다.",
+        "중국의 장비 조달 경로 변화를 보여주는 신호로, 장비 업계의 지역별 공급망 동향을 주시할 필요가 있다."
+      ],
+      "category": "장비/소재/부품",
+      "tags": [
+        "반도체 장비",
+        "싱가포르",
+        "중국 수입",
+        "공급망"
+      ],
+      "companies": [
+        "어플라이드 머티리얼즈"
+      ],
+      "event_type": "수주·공급",
+      "confirmed": false,
+      "parties": [],
+      "importance": 2,
+      "importance_reason": "수주·공급 3점, 미확정 -1 → 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-22T23:50:56Z",
+      "updated_at": "2026-11-22T23:50:56Z",
+      "articles": [
+        {
+          "key": "89ad0d6645cf4235",
+          "title": "China's chipmaking hubs double imports of Singapore-made equipment",
+          "url": "https://www.digitimes.com/news/a20261120VL216/equipment-manufacturing-sk-hynix-beijing-cxmt.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-22T23:50:56Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261122-1452",
+      "headline": "수요 기업들, 메모리 업체 투자 협력 구상 확산",
+      "summary": [
+        "메리츠증권은 여러 기업이 메모리 중장기 조달을 위해 제조업체에 투자 협력 방안을 구상 중이라고 전했다.",
+        "기사 본문이 일부만 제공되어 구체적인 투자 규모, 상대 기업, 일정은 확인되지 않는다.",
+        "메모리 공급 불안이 이어질 경우 수요처와 공급사 간 장기 계약·지분 협력이 늘 수 있다는 의미다."
+      ],
+      "category": "실적/투자/시장",
+      "tags": [
+        "메모리",
+        "중장기 조달",
+        "투자 협력",
+        "공급 계약"
+      ],
+      "companies": [
+        "메리츠증권"
+      ],
+      "event_type": "시장 전망·통계",
+      "confirmed": false,
+      "parties": [],
+      "importance": 1,
+      "importance_reason": "시장 전망·통계 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-22T23:48:14Z",
+      "updated_at": "2026-11-22T23:48:14Z",
+      "articles": [
+        {
+          "key": "e58817f6650a101a",
+          "title": "메리츠證 \"다양한 수요자들, 메모리 업체 대상 투자 등 협력 구상\"",
+          "url": "https://www.yna.co.kr/view/AKR20261123024200008",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-22T23:48:14Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261123-1453",
+      "headline": "공작기계 기업 힌윈, 한국 현지화로 반도체 증설 수요 공략",
+      "summary": [
+        "힌윈(Hiwin)이 한국 현지화를 강화해 반도체 설비 확대 수요를 잡으려는 움직임을 보이고 있다.",
+        "기사 본문이 제공되지 않아 구체적인 투자 규모나 일정, 수치는 확인할 수 없다.",
+        "반도체 장비 부품 공급망에서 한국 현지 대응이 중요해지고 있다는 점을 보여준다."
+      ],
+      "category": "장비/소재/부품",
+      "tags": [
+        "힌윈",
+        "한국 현지화",
+        "반도체 장비",
+        "반도체 증설"
+      ],
+      "companies": [
+        "힌윈",
+        "삼성전자",
+        "SK하이닉스"
+      ],
+      "event_type": "지역·인프라",
+      "confirmed": false,
+      "parties": [
+        "힌윈"
+      ],
+      "importance": 1,
+      "importance_reason": "지역·인프라 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-22T23:47:29Z",
+      "updated_at": "2026-11-22T23:47:29Z",
+      "articles": [
+        {
+          "key": "1fb883be34e2e2cd",
+          "title": "Hiwin deepens South Korea localization to capture semiconductor expansion",
+          "url": "https://www.digitimes.com/news/a20261120PD236/component-hiwin-technologies-expansion-localization-equipment.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-22T23:47:29Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261120-1387",
+      "headline": "엔비디아 경영진 교체 가능성에 대만 공급망 긴장",
+      "summary": [
+        "엔비디아 경영진 변화가 거론되며 대만 공급업체들이 황 CEO 이후 시대에 대비하고 있다는 보도가 나왔다.",
+        "기사 본문이 제공되지 않아 구체적인 인사 내용과 일정, 수치는 확인할 수 없다.",
+        "공급망 입장에서는 리더십 변화가 주문과 협력 방향에 미칠 불확실성이 핵심 쟁점이 될 것으로 보인다."
+      ],
+      "category": "AI반도체",
+      "tags": [
+        "엔비디아",
+        "경영진 교체",
+        "대만 공급망",
+        "AI반도체"
+      ],
+      "companies": [
+        "엔비디아"
+      ],
+      "event_type": "경영진 교체",
+      "confirmed": false,
+      "parties": [
+        "엔비디아"
+      ],
+      "importance": 2,
+      "importance_reason": "경영진 교체 3점, 미확정 -1 → 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-20T02:22:31Z",
+      "updated_at": "2026-11-22T23:47:01Z",
+      "articles": [
+        {
+          "key": "241d664e9c91ec88",
+          "title": "Nvidia's leadership shake-up puts two key uncertainties in focus as Taiwanese suppliers brace for post-Huang era",
+          "url": "https://www.digitimes.com/news/a20261120PD224/jensen-huang-ceo-development-supply-chain-taiwan.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-20T02:22:31Z"
+        },
+        {
+          "key": "48b3681aa5b119c2",
+          "title": "Nvidia leadership shake-up tests AI rack cadence, while Taiwan suppliers eye dual GPU-ASIC opportunities",
+          "url": "https://www.digitimes.com/news/a20261120PD233/nvidia-jensen-huang-president-google-component.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-22T23:47:01Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261122-1451",
+      "headline": "정부, AI반도체 글로벌 협력과 공급망 안정화 논의",
+      "summary": [
+        "정부가 국내 AI반도체 기업과 글로벌 빅테크 간 협력 확대를 지원하는 방안을 논의했다.",
+        "메모리와 기판 등 핵심 부품의 공급망 안정화도 함께 다뤄졌으나 구체적 수치와 일정은 기사에 나오지 않았다.",
+        "AI반도체 수요가 커지는 상황에서 핵심 부품 수급이 산업 경쟁력의 관건이 될 전망이다."
+      ],
+      "category": "정책/무역",
+      "tags": [
+        "AI반도체",
+        "공급망 안정화",
+        "글로벌 협력",
+        "메모리",
+        "기판"
+      ],
+      "companies": [],
+      "event_type": "업계 일반",
+      "confirmed": false,
+      "parties": [],
+      "importance": 1,
+      "importance_reason": "업계 일반 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-22T23:00:03Z",
+      "updated_at": "2026-11-22T23:00:03Z",
+      "articles": [
+        {
+          "key": "54291b22f2af521b",
+          "title": "[AI픽] 정부, AI반도체 글로벌 협력 확대·공급망 안정화 논의",
+          "url": "https://www.yna.co.kr/view/AKR20261120150100017",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-22T23:00:03Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261122-1450",
+      "headline": "메모리 가격 급등에 AI 서버 계약가 최대 45% 인상",
+      "summary": [
+        "메모리 가격 급등으로 AI 서버 공급업체들이 계약 체결 후에도 가격을 올리는 사례가 나타났다.",
+        "기사에 따르면 일부 AI 서버는 당초 계약 금액보다 최대 45% 높은 가격을 요구받고 있다.",
+        "메모리 원가 부담이 서버 가격으로 전가되면서 AI 인프라 투자 비용 부담이 커질 전망이다."
+      ],
+      "category": "메모리",
+      "tags": [
+        "메모리 가격",
+        "AI 서버",
+        "가격 인상",
+        "원가 전가"
+      ],
+      "companies": [],
+      "event_type": "가격 동향",
+      "confirmed": true,
+      "parties": [],
+      "importance": 3,
+      "importance_reason": "가격 동향 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-22T22:10:59Z",
+      "updated_at": "2026-11-22T22:10:59Z",
+      "articles": [
+        {
+          "key": "1523a46493947af7",
+          "title": "메모리값 폭등에 AI 서버도 ‘고무줄 가격’…“계약 뒤 45% 인상”",
+          "url": "https://www.dt.co.kr/article/12096596",
+          "source": "디지털타임스",
+          "lang": "ko",
+          "published_at": "2026-11-22T22:10:59Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
     }
   ]
 }
