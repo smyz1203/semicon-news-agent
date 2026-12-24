@@ -58519,6 +58519,185 @@
       ],
       "type_checked": true,
       "importance_raw": 3
+    },
+    {
+      "id": "c20261124-1570",
+      "headline": "삼성전자 HBM4E, 핀당 17Gbps 달성으로 속도 경신",
+      "summary": [
+        "삼성전자가 7세대 HBM4E의 동작 속도를 핀당 17Gbps까지 끌어올렸다고 밝혔다.",
+        "지난 5월 공개한 16Gbps 대비 약 6.25% 향상된 수치로, 약 6개월 만에 최고속도를 경신했다.",
+        "엔비디아가 요구한 것으로 알려진 17~18Gbps 기준에 근접하며 HBM 경쟁력 확보에 의미가 있다."
+      ],
+      "category": "메모리",
+      "tags": [
+        "HBM4E",
+        "핀당 17Gbps",
+        "차세대 HBM",
+        "엔비디아 요구 사양"
+      ],
+      "companies": [
+        "삼성전자",
+        "엔비디아"
+      ],
+      "event_type": "실적",
+      "confirmed": true,
+      "parties": [
+        "삼성전자"
+      ],
+      "importance": 4,
+      "importance_reason": "실적 3점, 관심 기업(삼성전자) +1 → 4점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-24T22:00:00Z",
+      "updated_at": "2026-11-24T22:00:00Z",
+      "articles": [
+        {
+          "key": "5cf454a40e5d4b66",
+          "title": "[단독] 삼성전자 HBM4E, 핀당 17Gbps 구현…6개월 만에 최고속도 경신",
+          "url": "https://www.inews24.com/view/2030030",
+          "source": "아이뉴스24",
+          "lang": "ko",
+          "published_at": "2026-11-24T22:00:00Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 4
+    },
+    {
+      "id": "c20261124-1568",
+      "headline": "적층 2D 반도체 다이오드, 빛으로 전자 흐름 규명",
+      "summary": [
+        "일본 연구팀이 텅스텐 디셀레나이드와 이황화몰리브덴 원자층을 쌓아 만든 다이오드의 전자 거동을 빛으로 분석했다.",
+        "연구 결과는 10월 20일 Applied Physics Letters에 발표됐으며, 광발광 분광법으로 전자가 모이는 활성 영역을 찾았다.",
+        "이 방식은 저전력 고효율 전자소자 개발에 참고가 될 수 있지만, 기사에 제시된 구체적 성능 수치는 없다."
+      ],
+      "category": "장비/소재/부품",
+      "tags": [
+        "적층 반도체",
+        "2D 반도체",
+        "다이오드",
+        "광발광 분광법",
+        "저전력 전자소자"
+      ],
+      "companies": [
+        "요코하마국립대학교"
+      ],
+      "event_type": "업계 일반",
+      "confirmed": true,
+      "parties": [],
+      "importance": 2,
+      "importance_reason": "업계 일반 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-24T19:02:45Z",
+      "updated_at": "2026-11-24T19:02:45Z",
+      "articles": [
+        {
+          "key": "778d12341c06d1e8",
+          "title": "Shining a Light on Electron Behavior in Stacked Semiconductors",
+          "url": "https://www.semiconductor-digest.com/shining-a-light-on-electron-behavior-in-stacked-semiconductors/?utm_source=rss&utm_medium=rss&utm_campaign=shining-a-light-on-electron-behavior-in-stacked-semiconductors",
+          "source": "Semiconductor Digest",
+          "lang": "en",
+          "published_at": "2026-11-24T19:02:45Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261124-1567",
+      "headline": "Festo·NOCTI, 반도체 제조 클린룸 인증 과정 개발",
+      "summary": [
+        "Festo Didactic과 NOCTI가 반도체 제조 교육용 클린룸 인증을 개발했다고 발표했다.",
+        "미국 제조업에 2024~2033년 380만 개 일자리가 필요하며 그중 190만 개가 채워지지 않을 수 있다는 전망이 함께 제시됐다.",
+        "반도체 인력 부족을 메우기 위한 실무형 자격 인증이 늘어나는 흐름을 보여준다."
+      ],
+      "category": "장비/소재/부품",
+      "tags": [
+        "클린룸 인증",
+        "반도체 인력 양성",
+        "반도체 제조 교육",
+        "산업 자격증"
+      ],
+      "companies": [
+        "Festo",
+        "NOCTI"
+      ],
+      "event_type": "채용·인력",
+      "confirmed": true,
+      "parties": [
+        "Festo",
+        "NOCTI"
+      ],
+      "importance": 2,
+      "importance_reason": "채용·인력 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-24T18:56:46Z",
+      "updated_at": "2026-11-24T18:56:46Z",
+      "articles": [
+        {
+          "key": "473abeaa90737878",
+          "title": "Festo and NOCTI Announce New Cleanroom Certification for Semiconductor Manufacturing Training",
+          "url": "https://www.semiconductor-digest.com/festo-and-nocti-announce-new-cleanroom-certification-for-semiconductor-manufacturing-training/?utm_source=rss&utm_medium=rss&utm_campaign=festo-and-nocti-announce-new-cleanroom-certification-for-semiconductor-manufacturing-training",
+          "source": "Semiconductor Digest",
+          "lang": "en",
+          "published_at": "2026-11-24T18:56:46Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261124-1566",
+      "headline": "PI, 나노미터급 정밀 XY 스테이지 V-783 출시",
+      "summary": [
+        "PI가 웨이퍼 검사·계측 장비용 평면형 XY 스테이지 V-783을 선보였다.",
+        "310×310mm 이동 범위와 360×360mm 개구부, 1nm 엔코더 분해능, ±0.07µm 반복 정밀도를 갖췄다.",
+        "일체형 평면 구조로 높이와 강성을 개선해 검사 장비의 정밀도와 사이클 타임 단축에 기여한다."
+      ],
+      "category": "장비/소재/부품",
+      "tags": [
+        "XY 스테이지",
+        "웨이퍼 검사",
+        "계측 장비",
+        "나노 정밀도",
+        "리니어 모터"
+      ],
+      "companies": [
+        "Physik Instrumente"
+      ],
+      "event_type": "업계 일반",
+      "confirmed": true,
+      "parties": [
+        "PI"
+      ],
+      "importance": 2,
+      "importance_reason": "업계 일반 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-24T18:51:51Z",
+      "updated_at": "2026-11-24T18:51:51Z",
+      "articles": [
+        {
+          "key": "6a2e0d3296d7dcbb",
+          "title": "Large XY Stage with 360x360mm Aperture Brings Nanometer Precision to Semiconductor Metrology and Wafer Inspection",
+          "url": "https://www.semiconductor-digest.com/large-xy-stage-with-360x360mm-aperture-brings-nanometer-precision-to-semiconductor-metrology-and-wafer-inspection/?utm_source=rss&utm_medium=rss&utm_campaign=large-xy-stage-with-360x360mm-aperture-brings-nanometer-precision-to-semiconductor-metrology-and-wafer-inspection",
+          "source": "Semiconductor Digest",
+          "lang": "en",
+          "published_at": "2026-11-24T18:51:51Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
     }
   ]
 }
