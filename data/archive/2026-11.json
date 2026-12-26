@@ -61998,6 +61998,1042 @@
       ],
       "type_checked": true,
       "importance_raw": 5
+    },
+    {
+      "id": "c20261126-1660",
+      "headline": "웨이비스, 한화시스템 천마 핵심부품 후속 28억 수주",
+      "summary": [
+        "웨이비스는 한화시스템으로부터 천마(K-31)용 고주파 신호발생 모듈 결합체 후속 물량 28억4500만원어치를 수주했다고 밝혔다.",
+        "해당 모듈은 수입에 의존하던 부품을 웨이비스가 국산으로 자체 개발해 대체 공급하는 핵심부품이다.",
+        "국산화로 공급망 안정성과 정비 효율이 높아졌으며, 천마 PBL 3차·순환 정비 사업의 안정 운영에 기여하게 됐다."
+      ],
+      "category": "장비/소재/부품",
+      "tags": [
+        "고주파 신호발생 모듈",
+        "천마(K-31)",
+        "PBL",
+        "국산화",
+        "방산 반도체"
+      ],
+      "companies": [
+        "웨이비스",
+        "한화시스템"
+      ],
+      "event_type": "수주·공급",
+      "confirmed": true,
+      "parties": [
+        "웨이비스",
+        "한화시스템"
+      ],
+      "importance": 3,
+      "importance_reason": "수주·공급 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-26T05:29:04Z",
+      "updated_at": "2026-11-26T05:29:04Z",
+      "articles": [
+        {
+          "key": "55bcf891d86fce2d",
+          "title": "웨이비스, 한화시스템 천마용 핵심부품 후속 수주",
+          "url": "https://www.thelec.kr/news/articleView.html?idxno=65953",
+          "source": "디일렉",
+          "lang": "ko",
+          "published_at": "2026-11-26T05:29:04Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
+    },
+    {
+      "id": "c20261126-1659",
+      "headline": "타타일렉트로닉스, 아삼 패키징 공장 2단계 계약 협상 보도",
+      "summary": [
+        "타타일렉트로닉스가 아삼주 칩 패키징 공장 2단계 건설을 위해 계약업체와 협상을 시작한 것으로 전해졌다.",
+        "기사에는 구체적인 투자 규모나 완공 일정, 계약 조건이 나와 있지 않으며 보도 내용도 제한적이다.",
+        "인도 반도체 패키징 역량 확충 흐름의 하나로 볼 수 있으나, 공식 확인 전까지는 추진 단계로 해석해야 한다."
+      ],
+      "category": "장비/소재/부품",
+      "tags": [
+        "칩 패키징",
+        "인도 반도체",
+        "아삼 공장",
+        "2단계 증설"
+      ],
+      "companies": [
+        "타타일렉트로닉스"
+      ],
+      "event_type": "설비 투자",
+      "confirmed": false,
+      "parties": [
+        "타타일렉트로닉스"
+      ],
+      "importance": 2,
+      "importance_reason": "설비 투자 3점, 미확정 -1 → 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-26T04:51:49Z",
+      "updated_at": "2026-11-26T04:51:49Z",
+      "articles": [
+        {
+          "key": "3f7d1c226388e9fc",
+          "title": "Tata Electronics reportedly opens talks with contractors for phase 2 of Assam chip packaging plant",
+          "url": "https://www.digitimes.com/news/a20261126VL205/tata-group-india-fab-chips-packaging-plant-cleanroom.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-26T04:51:49Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261126-1658",
+      "headline": "화웨이, 칩 특허 무상 라이선스로 엔비디아 견제",
+      "summary": [
+        "화웨이가 칩 관련 특허를 무상으로 라이선스하는 방안을 내놓은 것으로 보도됐다.",
+        "기사 본문은 Atlas 950 SuperPoD 전시 사진 설명만 담겨 있어 구체적 조건과 일정은 확인되지 않는다.",
+        "엔비디아가 주도하는 AI 가속기 시장에서 중국 기업이 경쟁 구도를 바꾸려는 움직임으로 볼 수 있다."
+      ],
+      "category": "AI반도체",
+      "tags": [
+        "화웨이",
+        "특허 라이선스",
+        "엔비디아",
+        "AI 가속기",
+        "Atlas 950 SuperPoD"
+      ],
+      "companies": [
+        "화웨이",
+        "엔비디아"
+      ],
+      "event_type": "소송·특허",
+      "confirmed": false,
+      "parties": [
+        "화웨이"
+      ],
+      "importance": 2,
+      "importance_reason": "소송·특허 3점, 미확정 -1 → 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-26T04:30:14Z",
+      "updated_at": "2026-11-26T04:30:14Z",
+      "articles": [
+        {
+          "key": "815911fa9eaa5a83",
+          "title": "Huawei offers free chip patent licenses to take on Nvidia",
+          "url": "https://www.digitimes.com/news/a20261126VL211/huawei-ascend-patent-ip-nvidia.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-26T04:30:14Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261126-1657",
+      "headline": "미국, 삼성·SK하이닉스 증설에 메모리 과잉 경고",
+      "summary": [
+        "미국 측이 삼성전자와 SK하이닉스의 생산 확대에 따른 메모리 공급 과잉 가능성을 경고했다.",
+        "기사 본문이 제공되지 않아 구체적인 수치와 일정은 확인되지 않는다.",
+        "메모리 업계의 공급 증가가 향후 가격 하락 압력으로 이어질 수 있다는 점이 시장의 관심 사안이다."
+      ],
+      "category": "메모리",
+      "tags": [
+        "메모리 과잉",
+        "증설",
+        "DRAM",
+        "공급 과잉"
+      ],
+      "companies": [
+        "삼성전자",
+        "SK하이닉스"
+      ],
+      "event_type": "시장 전망·통계",
+      "confirmed": false,
+      "parties": [],
+      "importance": 1,
+      "importance_reason": "시장 전망·통계 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-26T04:29:11Z",
+      "updated_at": "2026-11-26T04:29:11Z",
+      "articles": [
+        {
+          "key": "8651fbcdfa5daa6d",
+          "title": "US warns of memory glut as Samsung, SK Hynix expand",
+          "url": "https://www.digitimes.com/news/a20261126VL217/samsung-sk-hynix-demand-investment-expansion.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-26T04:29:11Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261126-1656",
+      "headline": "비전옥스, BOE 피인수 보도에 유상증자 추진 해명",
+      "summary": [
+        "비전옥스는 언론의 BOE 피인수 보도에 대해 특정 대상 대상 신주 발행을 추진 중이라고 공시했다.",
+        "회사는 현재 어떠한 투자자와도 구체적 거래 방안이나 법적 구속력 있는 계약을 체결하지 않았다고 밝혔다.",
+        "경영권 변경 여부는 불확실하며 합의에 따라 신주 발행 계획이 변경되거나 중단될 수 있다고 설명했다."
+      ],
+      "category": "실적/투자/시장",
+      "tags": [
+        "유상증자",
+        "신주 발행",
+        "경영권 변경",
+        "피인수 보도"
+      ],
+      "companies": [
+        "비전옥스",
+        "BOE"
+      ],
+      "event_type": "재무·주주",
+      "confirmed": false,
+      "parties": [
+        "비전옥스",
+        "BOE"
+      ],
+      "importance": 1,
+      "importance_reason": "재무·주주 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-26T04:23:01Z",
+      "updated_at": "2026-11-26T04:23:01Z",
+      "articles": [
+        {
+          "key": "d5a9cd916dc741b3",
+          "title": "비전옥스, BOE 피인수 보도에 \"유상증자 추진, 경영권 변경 불확실\"",
+          "url": "https://www.thelec.kr/news/articleView.html?idxno=65939",
+          "source": "디일렉",
+          "lang": "ko",
+          "published_at": "2026-11-26T04:23:01Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261126-1655",
+      "headline": "SK하이닉스, 2031년 100단 3D D램 양산 목표",
+      "summary": [
+        "SK하이닉스가 2031년까지 100단 적층 3D D램 양산을 목표로 하고 있다는 소식이 전해졌다.",
+        "기사 본문은 사진 크레딧만 제공되어 구체적인 기술 사양과 투자 계획은 확인되지 않는다.",
+        "확인된 목표 시점이 사실이라면 차세대 D램 구조 전환 경쟁에서 장기 로드맵을 제시한 의미가 있다."
+      ],
+      "category": "메모리",
+      "tags": [
+        "3D D램",
+        "100단 적층",
+        "차세대 D램",
+        "2031년 양산"
+      ],
+      "companies": [
+        "SK하이닉스"
+      ],
+      "event_type": "시장 전망·통계",
+      "confirmed": false,
+      "parties": [
+        "SK하이닉스"
+      ],
+      "importance": 2,
+      "importance_reason": "시장 전망·통계 2점, 관심 기업(SK하이닉스) +1, 미확정 -1 → 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-26T04:15:07Z",
+      "updated_at": "2026-11-26T04:15:07Z",
+      "articles": [
+        {
+          "key": "4bceb5f94e3c66ce",
+          "title": "SK Hynix eyes 100-layer 3D DRAM production by 2031",
+          "url": "https://www.digitimes.com/news/a20261126VL216/dram-sk-hynix-3d-production-manufacturing.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-26T04:15:07Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261126-1654",
+      "headline": "트럼프 과잉생산 관세, 반도체·EV·태양광 겨냥",
+      "summary": [
+        "미국 트럼프 행정부가 14개국을 대상으로 반도체, 전기차, 태양광에 과잉생산 관세를 추진하는 것으로 보도됐다.",
+        "기사 본문이 제목과 크레딧만 있어 세부 관세율과 시행 시점은 확인되지 않았다.",
+        "중국은 이를 잘못된 전제라고 반발하고 있어 반도체 공급망 무역 갈등이 커질 수 있다."
+      ],
+      "category": "정책/무역",
+      "tags": [
+        "과잉생산 관세",
+        "반도체 관세",
+        "무역 갈등",
+        "공급망"
+      ],
+      "companies": [],
+      "event_type": "업계 일반",
+      "confirmed": false,
+      "parties": [],
+      "importance": 1,
+      "importance_reason": "업계 일반 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-26T04:03:50Z",
+      "updated_at": "2026-11-26T04:03:50Z",
+      "articles": [
+        {
+          "key": "d41b49946086e2c1",
+          "title": "Trump's overcapacity tariffs target chips, EVs, solar in 14 economies; China calls it 'false proposition'",
+          "url": "https://www.digitimes.com/news/a20261126PD218/us-china-trade-war-overcapacity-tariffs-industrial-manufacturing-solar.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-26T04:03:50Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261124-1539",
+      "headline": "BOE, 비전옥스 인수 협상 확대 추진",
+      "summary": [
+        "BOE가 비전옥스 인수를 협상 중이며, 초기 단일 생산라인 논의에서 기업 전체 인수로 범위가 넓어진 것으로 전해졌다.",
+        "BOE는 비전옥스의 ViP 마스크리스 OLED 공정과 pTSF 발광 플랫폼 등 자사에 없는 기술을 확보할 수 있다.",
+        "비전옥스는 재무 부담이 큰 상황이라 인수 가격이 낮을 수 있으며, 중국 OLED 시장의 경쟁 구도도 바뀔 전망이다."
+      ],
+      "category": "디스플레이",
+      "tags": [
+        "BOE",
+        "비전옥스",
+        "AMOLED",
+        "ViP",
+        "pTSF",
+        "중국 OLED"
+      ],
+      "companies": [
+        "BOE",
+        "비전옥스"
+      ],
+      "event_type": "인수합병",
+      "confirmed": false,
+      "parties": [
+        "BOE",
+        "비전옥스"
+      ],
+      "importance": 2,
+      "importance_reason": "인수합병 2점, 매체 3곳 보도 +1, 미확정 -1 → 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "both",
+      "first_seen": "2026-11-24T06:17:35Z",
+      "updated_at": "2026-11-26T04:00:09Z",
+      "articles": [
+        {
+          "key": "06d9fdf09f4608ce",
+          "title": "中BOE, 비전옥스 인수 추진",
+          "url": "https://www.thelec.kr/news/articleView.html?idxno=65798",
+          "source": "디일렉",
+          "lang": "ko",
+          "published_at": "2026-11-24T06:17:35Z"
+        },
+        {
+          "key": "301e950906b69935",
+          "title": "BOE reportedly in talks to acquire Visionox",
+          "url": "https://www.oled-info.com/boe-reportedly-talks-acquire-visionox",
+          "source": "OLED-info",
+          "lang": "en",
+          "published_at": "2026-11-25T10:44:49Z"
+        },
+        {
+          "key": "6a1fa873e230efda",
+          "title": "BOE eyes Visionox takeover as CNY4.6 billion funding crunch looms",
+          "url": "https://www.digitimes.com/news/a20261125PD231/visionox-boe-display-takeover-government.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-26T03:55:29Z"
+        },
+        {
+          "key": "ff47d5849df4e4a6",
+          "title": "Why is BOE interested in Visionox?",
+          "url": "https://www.oled-info.com/why-boe-interested-visionox",
+          "source": "OLED-info",
+          "lang": "en",
+          "published_at": "2026-11-26T04:00:09Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261126-1652",
+      "headline": "한은 총재, 반도체 시총 대비 수익 괴리 지적",
+      "summary": [
+        "한국은행 신현송 총재가 반도체 기업의 시가총액이 수익에 비해 과도하다는 취지로 발언했다.",
+        "기사에 따르면 반도체 기업의 올해 영업이익은 700조원이고 시가총액은 2천조원으로, 수익의 약 3배 수준이다.",
+        "중앙은행 수장의 발언인 만큼 반도체 주가 밸류에이션에 대한 시장의 시각에 영향을 줄 수 있다."
+      ],
+      "category": "실적/투자/시장",
+      "tags": [
+        "반도체 시가총액",
+        "영업이익",
+        "밸류에이션",
+        "주가 거품"
+      ],
+      "companies": [
+        "삼성전자",
+        "SK하이닉스"
+      ],
+      "event_type": "시장 전망·통계",
+      "confirmed": true,
+      "parties": [],
+      "importance": 2,
+      "importance_reason": "시장 전망·통계 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-26T03:18:18Z",
+      "updated_at": "2026-11-26T03:18:18Z",
+      "articles": [
+        {
+          "key": "74472adffe867193",
+          "title": "한은 총재 \"반도체 시총 2천조, 수익 3배밖에 안돼…설명 불가\"",
+          "url": "https://www.yna.co.kr/view/AKR20261126102000002",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-26T03:18:18Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261126-1651",
+      "headline": "한은 총재 \"반도체 영업익 700조원\" 전망 발언",
+      "summary": [
+        "신현송 한국은행 총재가 올해 명목 GDP가 3천조원을 넘어설 것이라고 밝혔다.",
+        "기사에 따르면 작년 2천600조원 수준이던 명목 GDP가 올해 크게 늘어날 전망이다.",
+        "반도체 영업이익이 700조원에 이를 것이라는 발언으로, 반도체가 국내 경제 성장을 이끈다는 의미다."
+      ],
+      "category": "실적/투자/시장",
+      "tags": [
+        "명목GDP",
+        "반도체 영업이익",
+        "한국은행",
+        "경제 전망"
+      ],
+      "companies": [
+        "한국은행"
+      ],
+      "event_type": "시장 전망·통계",
+      "confirmed": true,
+      "parties": [
+        "한국은행"
+      ],
+      "importance": 2,
+      "importance_reason": "시장 전망·통계 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-26T02:35:18Z",
+      "updated_at": "2026-11-26T02:50:26Z",
+      "articles": [
+        {
+          "key": "f42fba9114b1557c",
+          "title": "[속보] 한은 총재 \"올해 명목GDP 3천조원 상회…반도체 영업익 700조원\"",
+          "url": "https://www.yna.co.kr/view/AKR20261126092000002",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-26T02:35:18Z"
+        },
+        {
+          "key": "f972591356d35c3f",
+          "title": "한은 총재 \"올해 명목GDP 3천조원 상회…반도체 영업익 700조원\"",
+          "url": "https://www.yna.co.kr/view/AKR20261126098400002",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-26T02:50:26Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261126-1650",
+      "headline": "엔비디아 경영진 변동, AI 공급망 고객 검증 주목",
+      "summary": [
+        "엔비디아의 경영진 변동이 불거지며 AI 공급망 전반에서 고객 실사가 주목받고 있다.",
+        "기사 본문은 사진 크레딧 표기만 있어 구체적인 인사 내용과 수치는 확인되지 않는다.",
+        "다만 AI 칩 수요를 좌우하는 핵심 기업의 리더십 변화는 공급망 파트너의 거래 리스크 점검을 키울 수 있다."
+      ],
+      "category": "AI반도체",
+      "tags": [
+        "AI반도체",
+        "경영진 변동",
+        "고객 실사",
+        "공급망 리스크"
+      ],
+      "companies": [
+        "엔비디아"
+      ],
+      "event_type": "경영진 교체",
+      "confirmed": false,
+      "parties": [
+        "엔비디아"
+      ],
+      "importance": 2,
+      "importance_reason": "경영진 교체 3점, 미확정 -1 → 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-26T02:34:08Z",
+      "updated_at": "2026-11-26T02:34:08Z",
+      "articles": [
+        {
+          "key": "b221e6798357fa67",
+          "title": "Nvidia leadership turmoil puts customer due diligence in spotlight across AI supply chain",
+          "url": "https://www.digitimes.com/news/a20261126PD205/nvidia-supply-chain-ceo-development.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-26T02:34:08Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261126-1649",
+      "headline": "YMTC, 삼성·SK하이닉스에 낸드 특허 라이선스 제공 보도",
+      "summary": [
+        "YMTC가 Xtacking 관련 특허를 삼성전자와 SK하이닉스에 라이선스하는 것으로 보도됐다.",
+        "기사 본문이 사실상 비어 있어 계약 조건, 금액, 적용 범위 등 구체적 수치는 확인되지 않는다.",
+        "낸드 특허 장벽이 400단 이상 고적층 메모리 경쟁 구도를 바꿀 수 있다는 점에서 업계의 관심이 크다."
+      ],
+      "category": "메모리",
+      "tags": [
+        "낸드플래시",
+        "Xtacking",
+        "400단 낸드",
+        "특허 라이선스",
+        "YMTC"
+      ],
+      "companies": [
+        "YMTC",
+        "삼성전자",
+        "SK하이닉스"
+      ],
+      "event_type": "소송·특허",
+      "confirmed": false,
+      "parties": [
+        "YMTC",
+        "삼성전자",
+        "SK하이닉스"
+      ],
+      "importance": 3,
+      "importance_reason": "소송·특허 3점, 관심 기업(SK하이닉스, 삼성전자) +1, 미확정 -1 → 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-26T02:26:05Z",
+      "updated_at": "2026-11-26T02:26:05Z",
+      "articles": [
+        {
+          "key": "f9b2c2f26f64be9d",
+          "title": "YMTC now licenses NAND tech to Samsung, SK Hynix: Inside the Xtacking patent wall reshaping 400-layer memory",
+          "url": "https://www.digitimes.com/news/a20261126VL210/samsung-sk-hynix-ymtc-nand-patent.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-26T02:26:05Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
+    },
+    {
+      "id": "c20261126-1648",
+      "headline": "삼성전자 미주법인장에 윤하룡 메모리 인사 단행",
+      "summary": [
+        "삼성전자가 DS부문 미주법인(DSA) 신임 법인장에 윤하룡 DSA 메모리 담당을 임명했다.",
+        "기사 본문이 일부만 제공되어 구체적인 조직 개편 범위와 세부 일정은 확인되지 않는다.",
+        "이번 인사는 미주 지역 반도체 사업 운영 체제를 재편하는 신호로 해석될 수 있다."
+      ],
+      "category": "실적/투자/시장",
+      "tags": [
+        "미주법인",
+        "DSA",
+        "조직 개편",
+        "메모리",
+        "법인장 인사"
+      ],
+      "companies": [
+        "삼성전자"
+      ],
+      "event_type": "경영진 교체",
+      "confirmed": true,
+      "parties": [
+        "삼성전자"
+      ],
+      "importance": 4,
+      "importance_reason": "경영진 교체 3점, 관심 기업(삼성전자) +1 → 4점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-26T02:25:22Z",
+      "updated_at": "2026-11-26T02:25:22Z",
+      "articles": [
+        {
+          "key": "dd2fafc38e9ad055",
+          "title": "삼성전자, 메모리사업부장 직속 개발체제로…미주법인장 윤하룡",
+          "url": "https://www.yna.co.kr/view/AKR20261126084300003",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-26T02:25:22Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 4
+    },
+    {
+      "id": "c20261126-1647",
+      "headline": "레조낙, 2027년 패널 패키징용 감광성 필름 양산 목표",
+      "summary": [
+        "레조낙이 패널 패키징용 감광성 필름의 2027년 생산을 목표로 하고 있다고 보도됐다.",
+        "기사 본문이 사실상 없어 구체적인 물량, 투자 규모, 고객사 등은 확인되지 않는다.",
+        "패널 레벨 패키징 소재 공급 일정이 잡힌 것으로, 관련 소재 시장 경쟁에 영향을 줄 수 있다."
+      ],
+      "category": "장비/소재/부품",
+      "tags": [
+        "감광성 필름",
+        "패널 패키징",
+        "패널 레벨 패키징",
+        "2027년 양산"
+      ],
+      "companies": [
+        "레조낙"
+      ],
+      "event_type": "설비 투자",
+      "confirmed": false,
+      "parties": [
+        "레조낙"
+      ],
+      "importance": 2,
+      "importance_reason": "설비 투자 3점, 미확정 -1 → 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-26T02:08:45Z",
+      "updated_at": "2026-11-26T02:08:45Z",
+      "articles": [
+        {
+          "key": "2b7187ec9887892d",
+          "title": "Resonac targets 2027 production of photosensitive film for panel packaging",
+          "url": "https://www.digitimes.com/news/a20261126PR202/resonac-packaging-production-2027-demand.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-26T02:08:45Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261126-1646",
+      "headline": "산업부, 홋카이도서 반도체·AI 협력 포럼 개최",
+      "summary": [
+        "산업통상부는 26일 일본 삿포로에서 일본 경제산업성 홋카이도경제산업국과 미래성장산업 포럼을 열었다.",
+        "기사 본문이 일부만 제공되어 포럼의 세부 참석자, 논의 결과, 구체적 과제는 확인되지 않는다.",
+        "양국 지방 정부 간 반도체·AI 분야 협력 확대 흐름을 보여주는 행사로, 산업 교류 측면에서 의미가 있다."
+      ],
+      "category": "정책/무역",
+      "tags": [
+        "한일 협력",
+        "미래성장산업",
+        "반도체",
+        "AI",
+        "홋카이도"
+      ],
+      "companies": [],
+      "event_type": "업계 일반",
+      "confirmed": true,
+      "parties": [],
+      "importance": 2,
+      "importance_reason": "업계 일반 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-26T02:00:01Z",
+      "updated_at": "2026-11-26T02:00:01Z",
+      "articles": [
+        {
+          "key": "3114664769e8e1f0",
+          "title": "산업부, 홋카이도서 미래성장산업포럼…반도체·AI 협력 확대",
+          "url": "https://www.yna.co.kr/view/AKR20261126067000003",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-26T02:00:01Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261126-1645",
+      "headline": "EnliTech, 반도체 검사 점유율 50% 근접… 실리콘포토닉스 양산 추진",
+      "summary": [
+        "EnliTech의 반도체 검사 장비 점유율이 50%에 가까워졌다고 보도됐다.",
+        "NT$10억 규모의 신규 공장이 실리콘포토닉스(SiPh) 양산을 목표로 추진되고 있다.",
+        "광학 인터커넥트 수요에 맞춘 검사 역량 확보는 관련 장비 시장에서 의미가 크다."
+      ],
+      "category": "장비/소재/부품",
+      "tags": [
+        "반도체 검사",
+        "실리콘포토닉스",
+        "EnliTech",
+        "양산",
+        "공장 투자"
+      ],
+      "companies": [
+        "EnliTech"
+      ],
+      "event_type": "설비 투자",
+      "confirmed": false,
+      "parties": [
+        "EnliTech"
+      ],
+      "importance": 2,
+      "importance_reason": "설비 투자 3점, 미확정 -1 → 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-26T01:55:19Z",
+      "updated_at": "2026-11-26T01:55:19Z",
+      "articles": [
+        {
+          "key": "03e0a3bd9a0700f7",
+          "title": "EnliTech's semiconductor inspection share nears 50% as NT$1 billion plant targets SiPh mass production",
+          "url": "https://www.digitimes.com/news/a20261125PD228/inspection-siph-production-demand-plant.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-26T01:55:19Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261126-1644",
+      "headline": "삼성전자서비스, 제31회 기술경진·안전혁신대회 개최",
+      "summary": [
+        "삼성전자서비스가 경기 수원 CS 아카데미에서 제31회 서비스 기술경진 및 안전혁신대회를 연다고 밝혔다.",
+        "수리 경진 5개 종목 등으로 구성되며 AI 활용 역량과 현장 안전 혁신사례를 평가한다.",
+        "AI 확산에 따른 서비스 환경 변화에 대응하고 현장 안전문화를 확산하려는 취지의 행사다."
+      ],
+      "category": "장비/소재/부품",
+      "tags": [
+        "서비스 기술경진대회",
+        "AI 활용",
+        "안전혁신",
+        "수리 엔지니어"
+      ],
+      "companies": [
+        "삼성전자서비스",
+        "삼성전자"
+      ],
+      "event_type": "채용·인력",
+      "confirmed": true,
+      "parties": [
+        "삼성전자서비스"
+      ],
+      "importance": 3,
+      "importance_reason": "채용·인력 2점, 관심 기업(삼성전자) +1 → 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-26T01:47:25Z",
+      "updated_at": "2026-11-26T01:47:25Z",
+      "articles": [
+        {
+          "key": "d6a7b36703fd431c",
+          "title": "삼성전자서비스, '서비스 기술경진 및 안전혁신대회' 개최",
+          "url": "https://www.etnews.com/20261126000204",
+          "source": "전자신문",
+          "lang": "ko",
+          "published_at": "2026-11-26T01:47:25Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
+    },
+    {
+      "id": "c20261126-1643",
+      "headline": "안보시설 국산 반도체 우선구매 제도화 추진",
+      "summary": [
+        "이형일 부총리가 반도체특별법 개정으로 국가 안보 인프라에 국산 반도체 우선구매를 제도화하겠다고 밝혔다.",
+        "정부서울청사 전략경제자문단 정책제안 보고회에서 발표됐으며 구체적인 시행 시기는 기사에 나오지 않았다.",
+        "국산 반도체 수요를 법으로 보장하려는 조치로, 국내 반도체 공급망 육성에 의미가 있다."
+      ],
+      "category": "정책/무역",
+      "tags": [
+        "반도체특별법",
+        "국산 반도체",
+        "우선구매",
+        "안보 인프라"
+      ],
+      "companies": [],
+      "event_type": "정책·규제·법",
+      "confirmed": false,
+      "parties": [],
+      "importance": 3,
+      "importance_reason": "정책·규제·법 4점, 미확정 -1 → 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-26T01:32:16Z",
+      "updated_at": "2026-11-26T01:32:16Z",
+      "articles": [
+        {
+          "key": "573ae3178884e156",
+          "title": "안보시설 국산 반도체 우선 구매…특별법 개정 추진",
+          "url": "https://www.dt.co.kr/article/12097352",
+          "source": "디지털타임스",
+          "lang": "ko",
+          "published_at": "2026-11-26T01:32:16Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
+    },
+    {
+      "id": "c20261125-1634",
+      "headline": "서울반도체, LCD TV용 WICOP 픽셀 RGB 백라이트 양산 시작",
+      "summary": [
+        "서울반도체가 LCD TV용 WICOP 픽셀 RGB 백라이트의 양산을 시작했다고 발표했다.",
+        "기사 본문이 제한적이라 세부 사양이나 생산 규모, 공급 고객사는 확인되지 않는다.",
+        "LCD에서도 OLED에 버금가는 화질을 구현할 수 있어 LCD TV 화질 경쟁력 강화에 의미가 있다."
+      ],
+      "category": "디스플레이",
+      "tags": [
+        "WICOP",
+        "RGB 백라이트",
+        "LCD TV",
+        "미니 LED"
+      ],
+      "companies": [
+        "서울반도체"
+      ],
+      "event_type": "신제품·신기술·양산",
+      "confirmed": true,
+      "parties": [
+        "서울반도체"
+      ],
+      "importance": 5,
+      "importance_reason": "신제품·신기술·양산 5점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-25T20:27:00Z",
+      "updated_at": "2026-11-26T01:26:28Z",
+      "articles": [
+        {
+          "key": "5b3a116265e1d202",
+          "title": "Seoul Semiconductor Enables Beyond-OLED Picture Quality with LCD",
+          "url": "https://www.semiconductor-digest.com/seoul-semiconductor-enables-beyond-oled-picture-quality-with-lcd/?utm_source=rss&utm_medium=rss&utm_campaign=seoul-semiconductor-enables-beyond-oled-picture-quality-with-lcd",
+          "source": "Semiconductor Digest",
+          "lang": "en",
+          "published_at": "2026-11-25T20:27:00Z"
+        },
+        {
+          "key": "ca59fe6e99f52f8e",
+          "title": "Seoul Semiconductor begins mass production of WICOP Pixel RGB backlights for LCD TVs",
+          "url": "https://www.digitimes.com/news/a20261126PR201/seoul-semiconductor-production-lcd-technology-tv.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-26T01:26:28Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 5
+    },
+    {
+      "id": "c20261125-1613",
+      "headline": "삼성디스플레이, ams오스람 최대주주 올라 마이크로LED 확보",
+      "summary": [
+        "삼성디스플레이가 오스트리아 반도체 기업 ams오스람의 최대주주가 되는 방안이 보도됐다.",
+        "기사에 구체적인 지분율, 인수 금액, 일정은 제시되지 않았다.",
+        "마이크로LED 기술 주도권 확보를 노린 움직임으로, 차세대 디스플레이 경쟁에 영향을 줄 수 있다."
+      ],
+      "category": "디스플레이",
+      "tags": [
+        "마이크로LED",
+        "ams오스람",
+        "지분 인수",
+        "차세대 디스플레이"
+      ],
+      "companies": [
+        "삼성디스플레이",
+        "ams오스람"
+      ],
+      "event_type": "인수합병",
+      "confirmed": false,
+      "parties": [
+        "삼성디스플레이",
+        "ams오스람"
+      ],
+      "importance": 3,
+      "importance_reason": "인수합병 2점, 관심 기업(삼성디스플레이) +1, 매체 8곳 보도 +1, 미확정 -1 → 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "both",
+      "first_seen": "2026-11-25T06:39:45Z",
+      "updated_at": "2026-11-26T01:14:43Z",
+      "articles": [
+        {
+          "key": "c46cf091bc998391",
+          "title": "Samsung Display makes its biggest microLED move yet, to acquire a 9.1% stake in ams OSRAM for $230 million",
+          "url": "https://www.oled-info.com/samsung-display-makes-its-biggest-microled-move-yet-acquire-91-stake-ams-osram",
+          "source": "OLED-info",
+          "lang": "en",
+          "published_at": "2026-11-25T06:39:45Z"
+        },
+        {
+          "key": "cd645a6a3bf976ff",
+          "title": "삼성디스플레이, 3천억원 투자해 오스람 최대주주 된다",
+          "url": "https://www.yna.co.kr/view/AKR20261125134400003",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-25T06:39:57Z"
+        },
+        {
+          "key": "7b6765e35072d3af",
+          "title": "삼성D, ams 오스람 최대주주 된다…마이크로LED 기술 확보",
+          "url": "https://www.dt.co.kr/article/12097194",
+          "source": "디지털타임스",
+          "lang": "ko",
+          "published_at": "2026-11-25T06:55:20Z"
+        },
+        {
+          "key": "0500f6faa8a4e2ac",
+          "title": "삼성D, ams오스람에 3000억 투자해 최대주주로",
+          "url": "https://www.thelec.kr/news/articleView.html?idxno=65901",
+          "source": "디일렉",
+          "lang": "ko",
+          "published_at": "2026-11-25T07:07:04Z"
+        },
+        {
+          "key": "8cb794cbe6042a9b",
+          "title": "삼성D, 2억1000만 유로 투자해 ams 오스람 최대주주 오른다",
+          "url": "https://www.inews24.com/view/2030380",
+          "source": "아이뉴스24",
+          "lang": "ko",
+          "published_at": "2026-11-25T07:12:40Z"
+        },
+        {
+          "key": "f9568d1d5281b7ce",
+          "title": "삼성디스플레이, ams오스람 최대주주 된다…마이크로 LED 기술 확보",
+          "url": "https://www.epnc.co.kr/news/articleView.html?idxno=410309",
+          "source": "테크월드뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-25T07:23:57Z"
+        },
+        {
+          "key": "3f2e87181c5a2bc8",
+          "title": "Samsung Display to become ams Osram’s largest shareholder",
+          "url": "https://www.koreaherald.com/article/10949386",
+          "source": "Korea Herald",
+          "lang": "en",
+          "published_at": "2026-11-25T08:43:11Z"
+        },
+        {
+          "key": "33182d30cd5b723f",
+          "title": "\"ams 오스람 최대주주로\"⋯삼성D, 마이크로 LED 주도권 노린다",
+          "url": "https://www.inews24.com/view/2030452",
+          "source": "아이뉴스24",
+          "lang": "ko",
+          "published_at": "2026-11-25T08:50:19Z"
+        },
+        {
+          "key": "e7310bdcbd6fa0cf",
+          "title": "Samsung Display to become ams OSRAM's largest shareholder in microLED push",
+          "url": "https://www.digitimes.com/news/a20261126PR200/sdc-microled-technology-investment-partnership.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-26T01:14:43Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
+    },
+    {
+      "id": "c20261126-1641",
+      "headline": "LG디스플레이 해외 특허 32.5% 증가, 중국 OLED 경쟁 확대 대응",
+      "summary": [
+        "LG디스플레이의 해외 특허 출원·등록이 32.5% 증가한 것으로 보도됐다.",
+        "중국 OLED 업체들의 사업 확대가 이 증가세의 배경으로 언급됐다.",
+        "기사 본문이 제공되지 않아 구체적 건수와 세부 내용은 확인하기 어렵다."
+      ],
+      "category": "디스플레이",
+      "tags": [
+        "OLED",
+        "해외 특허",
+        "중국 OLED",
+        "특허 경쟁"
+      ],
+      "companies": [
+        "LG디스플레이"
+      ],
+      "event_type": "소송·특허",
+      "confirmed": true,
+      "parties": [
+        "LG디스플레이"
+      ],
+      "importance": 4,
+      "importance_reason": "소송·특허 3점, 관심 기업(LG디스플레이) +1 → 4점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-26T00:06:54Z",
+      "updated_at": "2026-11-26T00:06:54Z",
+      "articles": [
+        {
+          "key": "417e830dd9cfe4fb",
+          "title": "LG Display's overseas patents rise 32.5% as Chinese OLED rivals expand",
+          "url": "https://www.digitimes.com/news/a20261125VL230/lg-display-patent-oled-panel-2026.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-26T00:06:54Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 4
     }
   ]
 }
