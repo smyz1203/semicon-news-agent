@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-27T16:14:59Z",
+  "updated_at": "2026-12-27T20:44:50Z",
   "issues": [
     {
       "id": "c20261130-1802",
@@ -3803,53 +3803,6 @@
       ],
       "type_checked": true,
       "importance_raw": 2
-    },
-    {
-      "id": "c20261127-1723",
-      "headline": "펭귄솔루션, 퇴역 서버 DDR4 재활용해 AI 서버용 메모리 공략",
-      "summary": [
-        "펭귄솔루션이 마벨과 협력해 퇴역 서버에 쓰이던 DDR4를 다시 활용하는 방안을 추진한다.",
-        "DDR5 가격이 높고 공급이 빠듯한 상황에서 8-DIMM 규모의 DDR4 CXL 제품이 언급됐다.",
-        "메모리 수급이 어려운 시기에 중고·재활용 DRAM이 AI 서버 대안으로 주목받을 수 있다."
-      ],
-      "category": "메모리",
-      "tags": [
-        "DDR4",
-        "CXL",
-        "DDR5",
-        "AI서버",
-        "메모리 재활용"
-      ],
-      "companies": [
-        "펭귄솔루션",
-        "마벨"
-      ],
-      "event_type": "시장 전망·통계",
-      "confirmed": false,
-      "parties": [
-        "펭귄솔루션",
-        "마벨"
-      ],
-      "importance": 1,
-      "importance_reason": "시장 전망·통계 2점, 미확정 -1 → 1점",
-      "status": "summarized",
-      "needs_summary": false,
-      "attempts": 0,
-      "region": "en",
-      "first_seen": "2026-11-27T19:17:00Z",
-      "updated_at": "2026-11-27T19:17:00Z",
-      "articles": [
-        {
-          "key": "3f1f24ee4833daff",
-          "title": "Penguin Revives Retired DDR4 for AI Servers",
-          "url": "https://www.eetimes.com/penguin-revives-retired-ddr4-for-ai-servers/",
-          "source": "EE Times",
-          "lang": "en",
-          "published_at": "2026-11-27T19:17:00Z"
-        }
-      ],
-      "type_checked": true,
-      "importance_raw": 1
     }
   ]
 }
