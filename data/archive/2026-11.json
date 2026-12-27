@@ -64090,6 +64090,463 @@
       ],
       "type_checked": true,
       "importance_raw": 2
+    },
+    {
+      "id": "c20261127-1694",
+      "headline": "2040년 HBM 36단·낸드 2000단 전망, 메모리 고단화 경쟁",
+      "summary": [
+        "2040년 HBM 적층 수가 최대 36단, 낸드플래시는 2000단에 이를 것이란 전망이 나왔다.",
+        "AI 반도체의 데이터 처리량이 늘면서 메모리 고단화 기술 경쟁이 빨라지고 있다.",
+        "발열 제어 기술의 중요성도 함께 커져 메모리 업계의 기술 과제가 될 전망이다."
+      ],
+      "category": "메모리",
+      "tags": [
+        "HBM",
+        "낸드플래시",
+        "고단화",
+        "발열 제어",
+        "AI 반도체"
+      ],
+      "companies": [],
+      "event_type": "시장 전망·통계",
+      "confirmed": true,
+      "parties": [],
+      "importance": 2,
+      "importance_reason": "시장 전망·통계 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-27T01:25:24Z",
+      "updated_at": "2026-11-27T01:25:24Z",
+      "articles": [
+        {
+          "key": "e1b3e8b31b878fff",
+          "title": "\"2040년 HBM 36단·낸드 2000단\"…메모리 기술 경쟁 가속",
+          "url": "https://www.inews24.com/view/2031103",
+          "source": "아이뉴스24",
+          "lang": "ko",
+          "published_at": "2026-11-27T01:25:24Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261127-1693",
+      "headline": "미국 301조 관세, 주요 반도체 시장 제외하나 베트남 변수",
+      "summary": [
+        "미국이 Section 301 관세를 부과하면서 주요 반도체 시장은 대상에서 빠졌다는 보도가 나왔다.",
+        "다만 기사 본문이 제공되지 않아 세부 품목과 관세율 등 구체적 수치는 확인되지 않는다.",
+        "대만의 2027년 전망에는 베트남 관련 불확실성이 남아 있어 공급망 재편 영향을 주시할 필요가 있다."
+      ],
+      "category": "정책/무역",
+      "tags": [
+        "Section 301 관세",
+        "반도체 관세",
+        "공급망",
+        "베트남",
+        "대만"
+      ],
+      "companies": [
+        "TSMC"
+      ],
+      "event_type": "시장 전망·통계",
+      "confirmed": false,
+      "parties": [],
+      "importance": 1,
+      "importance_reason": "시장 전망·통계 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-27T01:21:23Z",
+      "updated_at": "2026-11-27T01:21:23Z",
+      "articles": [
+        {
+          "key": "94d5f67433cb160a",
+          "title": "US Section 301 tariffs spare key chip markets, but Vietnam clouds Taiwan's 2027 outlook",
+          "url": "https://www.digitimes.com/news/a20261127PD210/taiwan-2027-manufacturing-investigation-chips.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-27T01:21:23Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261127-1691",
+      "headline": "민형배 시장, 서남권 반도체 메가프로젝트 추진 의지 밝혀",
+      "summary": [
+        "민형배 전남광주통합특별시장은 27일 서남권 반도체 메가 프로젝트의 취지를 밝혔다.",
+        "그는 수도권의 과잉 집중을 줄이는 것이 이 사업의 목적이라고 강조했다.",
+        "기사 본문이 잘려 있어 구체적인 투자 규모와 일정은 확인되지 않는다."
+      ],
+      "category": "정책/무역",
+      "tags": [
+        "서남권 반도체",
+        "메가 프로젝트",
+        "수도권 집중 완화",
+        "지역 균형발전"
+      ],
+      "companies": [],
+      "event_type": "지역·인프라",
+      "confirmed": false,
+      "parties": [],
+      "importance": 1,
+      "importance_reason": "지역·인프라 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-27T00:49:01Z",
+      "updated_at": "2026-11-27T00:49:01Z",
+      "articles": [
+        {
+          "key": "360bbe7f90787ef7",
+          "title": "민형배 시장 \"수도권 과잉집중 줄이자는 것이 서남권 반도체\"",
+          "url": "https://www.yna.co.kr/view/AKR20261127042400054",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-27T00:49:01Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261127-1690",
+      "headline": "화웨이, 한국 고객사에 Ascend AI칩 영업 추진",
+      "summary": [
+        "화웨이가 한국 고객사를 대상으로 Ascend AI 칩을 제안하고 있다는 보도가 나왔다.",
+        "기사 본문은 사진 출처 표기만 있어 구체적인 계약 규모나 일정은 확인되지 않는다.",
+        "국내 AI반도체 시장에서 엔비디아 외 대안 공급처 경쟁이 거론될 수 있는 사안이다."
+      ],
+      "category": "AI반도체",
+      "tags": [
+        "Ascend",
+        "AI반도체",
+        "화웨이",
+        "공급 제안"
+      ],
+      "companies": [
+        "화웨이"
+      ],
+      "event_type": "수주·공급",
+      "confirmed": false,
+      "parties": [
+        "화웨이"
+      ],
+      "importance": 2,
+      "importance_reason": "수주·공급 3점, 미확정 -1 → 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-26T23:57:02Z",
+      "updated_at": "2026-11-26T23:57:02Z",
+      "articles": [
+        {
+          "key": "1fff065178d3e665",
+          "title": "Huawei pitches Ascend AI chips to South Korean customers",
+          "url": "https://www.digitimes.com/news/a20261126VL214/huawei-ascend-chips-nvidia-atlas.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-26T23:57:02Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261126-1640",
+      "headline": "아이브이웍스, 글로벌 팁스 선정…GaN 재성장 기술 고도화",
+      "summary": [
+        "아이브이웍스가 중기부 글로벌 팁스 일반형 과제에 선정돼 48개월간 정부 개발 지원금 50억원을 받게 됐다.",
+        "질화갈륨 선택적 재성장 기술(reGaN)을 최대 12인치 웨이퍼에 적용하도록 고도화하고 전력·통신 반도체 수요기업과 공동 개발한다.",
+        "정부 지원으로 질화갈륨 웨이퍼 기술의 대구경화와 수요기업 협력이 가속될 전망이다."
+      ],
+      "category": "메모리",
+      "tags": [
+        "GaN",
+        "선택적 재성장",
+        "reGaN",
+        "에피웨이퍼",
+        "글로벌 팁스"
+      ],
+      "companies": [
+        "아이브이웍스"
+      ],
+      "event_type": "재무·주주",
+      "confirmed": true,
+      "parties": [
+        "아이브이웍스"
+      ],
+      "importance": 2,
+      "importance_reason": "재무·주주 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-25T23:40:00Z",
+      "updated_at": "2026-11-26T23:52:13Z",
+      "articles": [
+        {
+          "key": "d51fdd62a09dd4b9",
+          "title": "반도체 소재 스타트업 아이브이웍스, 중소벤처기업부 ‘글로벌 팁스’ 선정",
+          "url": "https://www.kipost.net/news/articleView.html?idxno=343678",
+          "source": "KIPOST",
+          "lang": "ko",
+          "published_at": "2026-11-25T23:40:00Z"
+        },
+        {
+          "key": "019f43d186ecea02",
+          "title": "아이브이웍스, 글로벌팁스 선정으로 50억원 자금 확보",
+          "url": "https://www.thelec.kr/news/articleView.html?idxno=65991",
+          "source": "디일렉",
+          "lang": "ko",
+          "published_at": "2026-11-26T23:52:13Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261126-1671",
+      "headline": "삼성전자, DX·DS 조직 개편으로 M&A·B2B 강화",
+      "summary": [
+        "삼성전자가 DX부문과 DS부문의 조직 개편과 후속 보직 인사를 단행했다.",
+        "DX부문은 코퍼레이트 디벨롭먼트그룹을 팀으로 격상했으며 새 조직은 다음 달 1일부터 가동된다.",
+        "M&A와 B2B 사업 조직을 키워 미래 성장동력 확보에 나선 것으로 업계는 보고 있다."
+      ],
+      "category": "실적/투자/시장",
+      "tags": [
+        "M&A",
+        "B2B",
+        "조직개편",
+        "DX부문",
+        "DS부문"
+      ],
+      "companies": [
+        "삼성전자"
+      ],
+      "event_type": "경영진 교체",
+      "confirmed": true,
+      "parties": [
+        "삼성전자"
+      ],
+      "importance": 5,
+      "importance_reason": "경영진 교체 3점, 관심 기업(삼성전자) +1, 매체 3곳 보도 +1 → 5점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-26T07:43:10Z",
+      "updated_at": "2026-11-26T23:51:58Z",
+      "articles": [
+        {
+          "key": "735afc5a865dfb6e",
+          "title": "삼성전자, M&A 조직 격상…미래 성장동력 확보에 힘 싣는다",
+          "url": "https://www.yna.co.kr/view/AKR20261126159700003",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-26T07:43:10Z"
+        },
+        {
+          "key": "760322646264e606",
+          "title": "'200조 실탄' 삼성전자, M&A 전담조직 신설",
+          "url": "https://www.dt.co.kr/article/12097543",
+          "source": "디지털타임스",
+          "lang": "ko",
+          "published_at": "2026-11-26T10:01:30Z"
+        },
+        {
+          "key": "12901c9ee187d913",
+          "title": "삼성전자, DX·DS 조직 개편…M&A·B2B 강화",
+          "url": "https://www.thelec.kr/news/articleView.html?idxno=65992",
+          "source": "디일렉",
+          "lang": "ko",
+          "published_at": "2026-11-26T23:51:58Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 5
+    },
+    {
+      "id": "c20261126-1688",
+      "headline": "트럼프 반도체 관세 200% 요구, 대만은 15% 상한 주장",
+      "summary": [
+        "트럼프 행정부가 반도체에 200% 관세를 요구했다는 보도가 나왔으며 대만은 상한을 15%로 주장했다.",
+        "기사 본문은 출처 표기만 있고 세부 내용이 없어 협상 일정이나 적용 범위는 확인되지 않는다.",
+        "관세 수준을 두고 미국과 대만의 입장 차가 드러나 반도체 무역 협상에 불확실성을 더한다."
+      ],
+      "category": "정책/무역",
+      "tags": [
+        "반도체 관세",
+        "관세 협상",
+        "대만",
+        "미국 통상정책"
+      ],
+      "companies": [
+        "TSMC"
+      ],
+      "event_type": "시장 전망·통계",
+      "confirmed": false,
+      "parties": [
+        "미국",
+        "대만"
+      ],
+      "importance": 1,
+      "importance_reason": "시장 전망·통계 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-26T22:41:23Z",
+      "updated_at": "2026-11-26T22:41:23Z",
+      "articles": [
+        {
+          "key": "7be84d7ddaa1d444",
+          "title": "Trump calls for 200% semiconductor tariff; Taiwan says cap is 15%",
+          "url": "https://www.digitimes.com/news/a20261126PD234/taiwan-investigation-overcapacity-2026-investment.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-26T22:41:23Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261126-1687",
+      "headline": "네덜란드, 미국 MATCH법에 반발…ASML 중국 사업 보호 나서",
+      "summary": [
+        "네덜란드 정부가 미국의 MATCH법 추진에 반대 입장을 밝혔다는 보도가 나왔다.",
+        "기사 본문이 사실상 비어 있어 법안의 구체적 내용과 일정은 확인되지 않는다.",
+        "ASML의 중국 사업이 장비 수출 규제 논의의 변수로 떠오른 점이 업계에 의미가 있다."
+      ],
+      "category": "정책/무역",
+      "tags": [
+        "MATCH법",
+        "반도체 장비 수출규제",
+        "ASML",
+        "중국 사업"
+      ],
+      "companies": [
+        "ASML"
+      ],
+      "event_type": "업계 일반",
+      "confirmed": false,
+      "parties": [
+        "ASML"
+      ],
+      "importance": 1,
+      "importance_reason": "업계 일반 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-26T22:40:56Z",
+      "updated_at": "2026-11-26T22:40:56Z",
+      "articles": [
+        {
+          "key": "407f38a2b9bb6351",
+          "title": "Netherlands pushes back on US MATCH Act to protect ASML's China business",
+          "url": "https://www.digitimes.com/news/a20261126PD231/netherlands-asml-business-dutch-equipment.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-26T22:40:56Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261126-1686",
+      "headline": "NTU, 엣지 AI용 트랜스포머 학습 프로세서 칩 2세대 개발",
+      "summary": [
+        "南洋理工대(NTU) 연구팀이 엣지 AI용 트랜스포머 학습 프로세서 칩 두 세대를 개발했다고 보도됐다.",
+        "기사 본문이 사진 출처 표기뿐이라 칩의 성능·공정·양산 일정 등 구체적 수치는 확인되지 않는다.",
+        "엣지 AI 학습 칩 연구 성과로, 상용화 단계와 산업 영향은 추가 정보가 나와야 판단할 수 있다."
+      ],
+      "category": "AI반도체",
+      "tags": [
+        "트랜스포머",
+        "엣지 AI",
+        "학습 프로세서",
+        "AI 칩"
+      ],
+      "companies": [
+        "南洋理工대학교"
+      ],
+      "event_type": "업계 일반",
+      "confirmed": true,
+      "parties": [
+        "南洋理工대(NTU)"
+      ],
+      "importance": 2,
+      "importance_reason": "업계 일반 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-26T22:38:34Z",
+      "updated_at": "2026-11-26T22:38:34Z",
+      "articles": [
+        {
+          "key": "174febf101c81c00",
+          "title": "NTU team develops two generations of Transformer learning processor chips for edge AI",
+          "url": "https://www.digitimes.com/news/a20261126PD226/efficiency-npu-ntu-data-nstc.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-26T22:38:34Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261126-1685",
+      "headline": "해커, 대만 반도체 공급망 겨냥 공격 보도",
+      "summary": [
+        "해커들이 대만의 반도체 공급망과 어업·식품 분야를 표적으로 삼은 것으로 보도됐다.",
+        "기사 본문이 없어 공격 규모, 피해 내용, 사용된 수법 등 구체적 수치는 확인할 수 없다.",
+        "반도체 공급망 보안 위협이 대만 산업 전반으로 번질 수 있다는 점에서 주의가 필요하다."
+      ],
+      "category": "정책/무역",
+      "tags": [
+        "사이버공격",
+        "공급망 보안",
+        "대만 반도체",
+        "해킹"
+      ],
+      "companies": [
+        "TSMC"
+      ],
+      "event_type": "소송·특허",
+      "confirmed": false,
+      "parties": [],
+      "importance": 2,
+      "importance_reason": "소송·특허 3점, 미확정 -1 → 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-26T22:33:19Z",
+      "updated_at": "2026-11-26T22:33:19Z",
+      "articles": [
+        {
+          "key": "5c1a688ae8d59489",
+          "title": "Hackers target Taiwan's semiconductor supply chain, fishing and food sectors",
+          "url": "https://www.digitimes.com/news/a20261126PD211/taiwan-automation-cybersecurity-government.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-26T22:33:19Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
     }
   ]
 }
