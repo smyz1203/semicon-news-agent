@@ -66287,6 +66287,358 @@
       ],
       "type_checked": true,
       "importance_raw": 2
+    },
+    {
+      "id": "c20261128-1733",
+      "headline": "리튬·희토류 너머, 반도체 공정의 숨은 병목 형석",
+      "summary": [
+        "영문 칼럼은 리튬과 희토류 외에 형석(fluorspar)이 반도체 생산의 숨은 병목이라고 짚었다.",
+        "기사 본문은 사진 크레딧만 제공돼 구체적 수치나 일정은 확인되지 않는다.",
+        "형석 공급 차질이 반도체 생산에 미칠 영향에 대한 시사점으로 읽을 수 있다."
+      ],
+      "category": "장비/소재/부품",
+      "tags": [
+        "형석",
+        "반도체 소재",
+        "공급망",
+        "희토류"
+      ],
+      "companies": [],
+      "event_type": "업계 일반",
+      "confirmed": false,
+      "parties": [],
+      "importance": 1,
+      "importance_reason": "업계 일반 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-28T07:20:57Z",
+      "updated_at": "2026-11-28T07:20:57Z",
+      "articles": [
+        {
+          "key": "876f0a9f016a5e47",
+          "title": "Column: Beyond lithium and rare earths, fluorspar is a hidden chokepoint for chip production",
+          "url": "https://www.digitimes.com/news/a20261127PD209/lithium-production-cobalt-materials-gallium.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-28T07:20:57Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261128-1732",
+      "headline": "PCB 공급 리스크, 칩 품귀 못지않은 위협으로 부상",
+      "summary": [
+        "영문 기사는 PCB(인쇄회로기판) 공급 리스크가 칩 부족에 맞먹을 수 있다는 관측을 전했다.",
+        "기사 본문은 사실상 크레딧 표기만 있어 구체적 수치나 기업 발표 내용은 확인되지 않는다.",
+        "AI·전자제품 성장의 다음 변수로 기판 공급망 병목이 주목받을 수 있다는 점이 산업적 의미다."
+      ],
+      "category": "장비/소재/부품",
+      "tags": [
+        "PCB",
+        "공급망 리스크",
+        "AI 서버",
+        "기판"
+      ],
+      "companies": [],
+      "event_type": "시장 전망·통계",
+      "confirmed": false,
+      "parties": [],
+      "importance": 1,
+      "importance_reason": "시장 전망·통계 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-28T07:20:38Z",
+      "updated_at": "2026-11-28T07:20:38Z",
+      "articles": [
+        {
+          "key": "4d775731676646bb",
+          "title": "PCB supply risks may rival chip shortages, threatening next wave of AI and electronics growth",
+          "url": "https://www.digitimes.com/news/a20261127PD226/pcb-demand-supply-chain-capacity-medical.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-28T07:20:38Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261128-1731",
+      "headline": "삼성·SK하이닉스, 서로 다른 D램 설계 방향 추진",
+      "summary": [
+        "삼성전자와 SK하이닉스가 D램 설계 방식을 서로 다르게 가져가는 흐름이 보도됐다.",
+        "기사 본문이 사진 크레딧만 있어 구체적인 설계 방식, 수치, 일정은 확인되지 않는다.",
+        "다만 주요 D램 기업의 기술 노선 차이가 드러난 만큼 향후 제품 경쟁력 비교의 관전 포인트가 될 수 있다."
+      ],
+      "category": "메모리",
+      "tags": [
+        "D램",
+        "설계",
+        "메모리 기술 경쟁"
+      ],
+      "companies": [
+        "삼성전자",
+        "SK하이닉스"
+      ],
+      "event_type": "업계 일반",
+      "confirmed": false,
+      "parties": [],
+      "importance": 1,
+      "importance_reason": "업계 일반 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-28T07:19:27Z",
+      "updated_at": "2026-11-28T07:19:27Z",
+      "articles": [
+        {
+          "key": "619e120783eab4a7",
+          "title": "Samsung, SK Hynix pursue different DRAM designs",
+          "url": "https://www.digitimes.com/news/a20261127VL215/samsung-dram-sk-hynix-data-production.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-28T07:19:27Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261128-1730",
+      "headline": "삼성, 로봇 칩 시장 엔비디아 도전 주저",
+      "summary": [
+        "삼성전자가 로봇용 칩 시장에서 엔비디아와 경쟁하는 데 소극적인 태도를 보이는 것으로 전해졌다.",
+        "기사 본문은 이미지 설명(Credit: Nvidia)만 제공되어 구체적인 수치와 일정은 확인되지 않는다.",
+        "로봇 칩 시장의 경쟁 구도가 주목받고 있으나 세부 전략은 추가 확인이 필요하다."
+      ],
+      "category": "AI반도체",
+      "tags": [
+        "로봇 칩",
+        "엔비디아",
+        "AI반도체",
+        "삼성전자"
+      ],
+      "companies": [
+        "삼성전자",
+        "엔비디아"
+      ],
+      "event_type": "업계 일반",
+      "confirmed": false,
+      "parties": [],
+      "importance": 1,
+      "importance_reason": "업계 일반 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-28T07:19:12Z",
+      "updated_at": "2026-11-28T07:19:12Z",
+      "articles": [
+        {
+          "key": "0a21c2fe2f0ca1cd",
+          "title": "Samsung hesitates to take on Nvidia in robot chips",
+          "url": "https://www.digitimes.com/news/a20261127VL217/samsung-robot-chips-nvidia-demand.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-28T07:19:12Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261128-1729",
+      "headline": "징차이, 2027년 점진적 회복 기대와 스마트 디스플레이 전략",
+      "summary": [
+        "징차이 옵토일렉트로닉스가 2027년 점진적 회복을 전망하며 Zero Code 스마트 디스플레이를 내세웠다고 보도됐다.",
+        "기사 본문은 사진 출처 표기만 있어 구체적 수치나 출시 일정은 확인되지 않는다.",
+        "다만 기사 제목 기준으로 보면 디스플레이 업계의 완만한 회복 흐름을 보여주는 사례로 볼 수 있다."
+      ],
+      "category": "디스플레이",
+      "tags": [
+        "Zero Code",
+        "스마트 디스플레이",
+        "2027 회복",
+        "징차이"
+      ],
+      "companies": [
+        "징차이 옵토일렉트로닉스"
+      ],
+      "event_type": "시장 전망·통계",
+      "confirmed": false,
+      "parties": [
+        "징차이 옵토일렉트로닉스"
+      ],
+      "importance": 1,
+      "importance_reason": "시장 전망·통계 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-28T07:18:10Z",
+      "updated_at": "2026-11-28T07:18:10Z",
+      "articles": [
+        {
+          "key": "6e786c2432f6d84c",
+          "title": "Jingcai eyes gradual 2027 recovery with Zero Code smart displays",
+          "url": "https://www.digitimes.com/news/a20261127PD204/2027-recovery-demand-equipment-2026.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-28T07:18:10Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261128-1728",
+      "headline": "프리베일런트, 삼성 이어 BOE도 OLED 특허 소송",
+      "summary": [
+        "NPE 프리베일런트디스플레이가 2026년 11월 19일 미국 텍사스 동부지법에 BOE를 상대로 특허 침해 소송을 냈다.",
+        "삼성 소송 대상 특허 4건 중 2건을 주장했으며, 특허는 대만 이노룩스에서 2026년 4월 넘겨받은 것이다.",
+        "배선 접점 설계 특허를 근거로 삼성·BOE의 OLED 패널이 무단 사용됐다고 주장해 업계 특허 분쟁이 확대되는 양상이다."
+      ],
+      "category": "정책/무역",
+      "tags": [
+        "OLED 특허",
+        "특허 소송",
+        "접점 설계",
+        "NPE",
+        "백플레인"
+      ],
+      "companies": [
+        "프리베일런트디스플레이",
+        "BOE",
+        "삼성디스플레이",
+        "삼성전자",
+        "이노룩스"
+      ],
+      "event_type": "소송·특허",
+      "confirmed": true,
+      "parties": [
+        "프리베일런트디스플레이",
+        "BOE"
+      ],
+      "importance": 3,
+      "importance_reason": "소송·특허 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-28T06:06:27Z",
+      "updated_at": "2026-11-28T06:06:27Z",
+      "articles": [
+        {
+          "key": "40e0afab078c5ecf",
+          "title": "After Samsung, Prevalent Display sues BOE over former Innolux OLED patents",
+          "url": "https://www.oled-info.com/after-samsung-prevalent-display-now-sues-boe-over-former-innolux-oled-patents",
+          "source": "OLED-info",
+          "lang": "en",
+          "published_at": "2026-11-28T06:06:27Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
+    },
+    {
+      "id": "c20261128-1727",
+      "headline": "BKM, CNS시스템즈 상대 '550 특허 침해 주장 기각",
+      "summary": [
+        "BKM이 CNS시스템즈를 상대로 낸 '550 특허 권리범위확인심판에서 특허심판원이 BKM 주장을 기각했다.",
+        "'552 특허 심판과 CNS시스템즈의 무효심판은 아직 심결이 나오지 않았으며 BKM은 항소할 수 있다.",
+        "반도체 특수배관 업체 간 특허 분쟁으로, 협력사 간 기술 다툼이 법적 공방으로 이어지는 모습이다."
+      ],
+      "category": "장비/소재/부품",
+      "tags": [
+        "특수배관",
+        "특허침해",
+        "권리범위확인심판",
+        "무효심판",
+        "스테인리스 이중구조 파이프"
+      ],
+      "companies": [
+        "BKM",
+        "CNS시스템즈",
+        "SK하이닉스"
+      ],
+      "event_type": "소송·특허",
+      "confirmed": true,
+      "parties": [
+        "BKM",
+        "CNS시스템즈"
+      ],
+      "importance": 3,
+      "importance_reason": "소송·특허 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-28T04:38:09Z",
+      "updated_at": "2026-11-28T04:38:09Z",
+      "articles": [
+        {
+          "key": "a40fcdab44aba758",
+          "title": "'SK하이닉스 협력사' BKM, CNS시스템즈의 특허 1건 침해 입증 무산",
+          "url": "https://zdnet.co.kr/view/?no=20261128131611",
+          "source": "ZDNet Korea",
+          "lang": "ko",
+          "published_at": "2026-11-28T04:38:09Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
+    },
+    {
+      "id": "c20261128-1726",
+      "headline": "중국 암시장 엔비디아 B300 서버 가격 5배 폭등",
+      "summary": [
+        "미국의 대중국 AI 반도체 우회 차단 강화로 중국 암시장에서 B300 서버 가격이 급등했다.",
+        "B300 칩 8개 탑재 서버가 대당 300만~340만 달러에 거래돼 미국 현지 55만 달러의 5~6배 수준이다.",
+        "중국 내 추가 반입이 어려워질 전망이어서 공급 차질과 투기성 거래 혼탁이 산업 공급망 불안으로 이어질 수 있다."
+      ],
+      "category": "정책/무역",
+      "tags": [
+        "B300",
+        "수출규제",
+        "AI서버",
+        "우회반입",
+        "암시장"
+      ],
+      "companies": [
+        "엔비디아",
+        "델",
+        "슈퍼마이크로"
+      ],
+      "event_type": "가격 동향",
+      "confirmed": false,
+      "parties": [],
+      "importance": 2,
+      "importance_reason": "가격 동향 3점, 미확정 -1 → 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-28T03:11:31Z",
+      "updated_at": "2026-11-28T03:11:31Z",
+      "articles": [
+        {
+          "key": "990dad115e4404d2",
+          "title": "中암시장서 엔비디아 'B300' 서버값 5배 폭등…대당 40억원 돌파",
+          "url": "https://zdnet.co.kr/view/?no=20261128113257",
+          "source": "ZDNet Korea",
+          "lang": "ko",
+          "published_at": "2026-11-28T03:11:31Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
     }
   ]
 }
