@@ -66639,6 +66639,52 @@
       ],
       "type_checked": true,
       "importance_raw": 2
+    },
+    {
+      "id": "c20261128-1734",
+      "headline": "블랙웰 서버, 앨리스 황 연계 중국 데이터센터서 발견",
+      "summary": [
+        "블룸버그는 중국 규제당국 제출 금융거래 서류를 분석해 블랙웰 서버 유입 정황을 보도했다.",
+        "중국 기업 두 곳이 앨리스 황과 연계된 상하이 데이터센터에 블랙웰 반도체를 설치한 것으로 확인됐다.",
+        "미국 대중국 수출통제 회피 논란이 재점화되어 엔비디아의 대중 공급 규제 대응에 부담이 될 전망이다."
+      ],
+      "category": "정책/무역",
+      "tags": [
+        "블랙웰",
+        "블랙웰 울트라",
+        "수출통제",
+        "밀반입",
+        "데이터센터"
+      ],
+      "companies": [
+        "엔비디아"
+      ],
+      "event_type": "소송·특허",
+      "confirmed": true,
+      "parties": [
+        "엔비디아",
+        "앨리스 황"
+      ],
+      "importance": 3,
+      "importance_reason": "소송·특허 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-28T09:48:36Z",
+      "updated_at": "2026-11-28T09:48:36Z",
+      "articles": [
+        {
+          "key": "dba539b82bc502a7",
+          "title": "\"밀반입 어렵다\"던 블랙웰 서버…앨리스 황 연계 中데이터센터서 발견",
+          "url": "https://www.thelec.kr/news/articleView.html?idxno=66037",
+          "source": "디일렉",
+          "lang": "ko",
+          "published_at": "2026-11-28T09:48:36Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
     }
   ]
 }
