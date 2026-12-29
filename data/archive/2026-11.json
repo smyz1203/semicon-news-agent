@@ -66685,6 +66685,286 @@
       ],
       "type_checked": true,
       "importance_raw": 3
+    },
+    {
+      "id": "c20261129-1740",
+      "headline": "엔비디아 GB300 서버, 중국 상하이 데이터센터서 발견",
+      "summary": [
+        "블룸버그는 중국 상하이 데이터센터에서 엔비디아 GB300 NVL72 서버 랙이 확인됐다고 보도했다.",
+        "서버 일련번호는 대만 기가바이트 제품으로 확인됐으며, 해당 데이터센터는 메가스피드와 거래 관계에 있다.",
+        "미국 수출통제상 허가 없이 중국 반출이 불가능한 제품이라 미 의회의 조사 요구가 거세질 전망이다."
+      ],
+      "category": "정책/무역",
+      "tags": [
+        "GB300",
+        "수출통제",
+        "그레이스 블랙웰",
+        "우회반출",
+        "메가스피드"
+      ],
+      "companies": [
+        "엔비디아",
+        "기가바이트",
+        "메가스피드",
+        "상하이쑤야오"
+      ],
+      "event_type": "수주·공급",
+      "confirmed": false,
+      "parties": [
+        "엔비디아",
+        "기가바이트",
+        "메가스피드"
+      ],
+      "importance": 2,
+      "importance_reason": "수주·공급 3점, 미확정 -1 → 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-29T00:12:32Z",
+      "updated_at": "2026-11-29T00:12:32Z",
+      "articles": [
+        {
+          "key": "5d500f8f6924bfcf",
+          "title": "\"GPU 우회반출 증거 없다\"던 젠슨 황... 중국서 'GB300' 발견",
+          "url": "https://zdnet.co.kr/view/?no=20261129025205",
+          "source": "ZDNet Korea",
+          "lang": "ko",
+          "published_at": "2026-11-29T00:12:32Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261126-1672",
+      "headline": "삼성디스플레이·ams오스람, 마이크로LED 전용라인 구축",
+      "summary": [
+        "삼성디스플레이가 ams오스람과 손잡고 마이크로 LED 전용 생산라인을 구축하기로 했다.",
+        "양사는 차세대 초소형 마이크로 LED 기술의 개발과 상용화에서 협력한다.",
+        "마이크로 LED 상용화 기반을 넓히는 움직임으로, 차세대 디스플레이 경쟁에 영향을 줄 전망이다."
+      ],
+      "category": "디스플레이",
+      "tags": [
+        "마이크로 LED",
+        "전용라인",
+        "차세대 디스플레이",
+        "공동 개발",
+        "상용화"
+      ],
+      "companies": [
+        "삼성디스플레이",
+        "ams오스람"
+      ],
+      "event_type": "설비 투자",
+      "confirmed": true,
+      "parties": [
+        "삼성디스플레이",
+        "ams오스람"
+      ],
+      "importance": 4,
+      "importance_reason": "설비 투자 3점, 관심 기업(삼성디스플레이) +1 → 4점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-26T07:45:00Z",
+      "updated_at": "2026-11-29T00:00:57Z",
+      "articles": [
+        {
+          "key": "00b164322f09bbfb",
+          "title": "ams오스람-삼성디스플레이, 차세대 초소형 마이크로LED 기술 개발·상용화 ‘맞손’",
+          "url": "https://www.epnc.co.kr/news/articleView.html?idxno=410363",
+          "source": "테크월드뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-26T07:45:00Z"
+        },
+        {
+          "key": "d5d672b168d01daf",
+          "title": "[안테나] 삼성디스플레이, ams오스람에 마이크로 LED 전용라인 구축",
+          "url": "https://www.kipost.net/news/articleView.html?idxno=343747",
+          "source": "KIPOST",
+          "lang": "ko",
+          "published_at": "2026-11-29T00:00:57Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 4
+    },
+    {
+      "id": "c20261128-1738",
+      "headline": "메모리 시장 규모 1년 새 4배 확대, 1조 달러 육박 전망",
+      "summary": [
+        "올해 전 세계 메모리 반도체 시장 규모가 전년 대비 4배 넘게 늘어날 전망이다.",
+        "AI 인프라 투자 급증이 성장의 배경으로 꼽히며 시장 규모는 1조 달러에 육박할 것으로 보인다.",
+        "메모리 업계의 공급 확대와 수익성 개선 흐름이 이어질 가능성이 커졌다."
+      ],
+      "category": "메모리",
+      "tags": [
+        "메모리 반도체",
+        "AI 인프라",
+        "시장 전망",
+        "HBM"
+      ],
+      "companies": [
+        "삼성전자",
+        "SK하이닉스",
+        "마이크론"
+      ],
+      "event_type": "시장 전망·통계",
+      "confirmed": false,
+      "parties": [],
+      "importance": 1,
+      "importance_reason": "시장 전망·통계 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-28T22:07:01Z",
+      "updated_at": "2026-11-28T22:07:01Z",
+      "articles": [
+        {
+          "key": "614f2843cdbdc745",
+          "title": "1년새 4배로 불어난 메모리 시장…올해 1조 달러 육박할 듯",
+          "url": "https://www.yna.co.kr/view/AKR20261127140200003",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-28T22:07:01Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261128-1737",
+      "headline": "메모리 초호황 과실, 주주 현금배당으로 환원",
+      "summary": [
+        "AI발 메모리 반도체 초호황의 수익이 주주들에게 돌아가기 시작했다고 보도됐다.",
+        "메모리 기업들이 이례적 규모의 현금배당을 실시하며 특수 실적을 주주 환원으로 잇고 있다.",
+        "메모리 업계의 수익 구조가 투자 확대에서 주주 환원 중심으로 옮겨가는 신호로 읽힌다."
+      ],
+      "category": "실적/투자/시장",
+      "tags": [
+        "메모리",
+        "AI 반도체",
+        "현금배당",
+        "주주환원"
+      ],
+      "companies": [],
+      "event_type": "재무·주주",
+      "confirmed": true,
+      "parties": [],
+      "importance": 2,
+      "importance_reason": "재무·주주 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-28T22:00:00Z",
+      "updated_at": "2026-11-28T22:00:00Z",
+      "articles": [
+        {
+          "key": "f40833264d820895",
+          "title": "[사이드B] 메모리 초호황의 과실, 이제 주주에게",
+          "url": "https://www.inews24.com/view/2031440",
+          "source": "아이뉴스24",
+          "lang": "ko",
+          "published_at": "2026-11-28T22:00:00Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261128-1736",
+      "headline": "삼성전자 메모리 조직 재정비, SK하이닉스 AI 메모리 강화 주목",
+      "summary": [
+        "삼성전자가 메모리 개발 지휘체계를 일원화하며 반도체 사업 전열을 재정비했다는 소식이다.",
+        "기사에 따르면 임원인사와 조직개편을 앞두고 있으나 구체적인 수치나 일정은 확인되지 않았다.",
+        "경쟁사 SK하이닉스도 AI 메모리 조직을 강화할지 관심이 쏠리며 업계 인력 재편 경쟁이 주목된다."
+      ],
+      "category": "메모리",
+      "tags": [
+        "메모리 개발 조직",
+        "임원인사",
+        "조직개편",
+        "AI 메모리"
+      ],
+      "companies": [
+        "삼성전자",
+        "SK하이닉스"
+      ],
+      "event_type": "경영진 교체",
+      "confirmed": false,
+      "parties": [
+        "삼성전자"
+      ],
+      "importance": 3,
+      "importance_reason": "경영진 교체 3점, 관심 기업(삼성전자) +1, 미확정 -1 → 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-28T21:37:00Z",
+      "updated_at": "2026-11-28T21:37:00Z",
+      "articles": [
+        {
+          "key": "9fccbe479401af9f",
+          "title": "삼성 반도체 전열 정비에 SK하이닉스도 AI 메모리 조직 강화하나",
+          "url": "https://www.yna.co.kr/view/AKR20261127101700003",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-28T21:37:00Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
+    },
+    {
+      "id": "c20261128-1735",
+      "headline": "반도체 관세 리스크 재부상, 삼성·SK 내년 전망 불확실",
+      "summary": [
+        "AI 수요에 힘입어 사상 최대 실적을 이어가는 국내 반도체 업계에 관세 리스크가 다시 부각됐다.",
+        "기사는 내년 경영 환경의 불확실성을 짚었으나 구체적 관세율이나 시행 일정은 제시되지 않았다.",
+        "관세 변수는 삼성전자와 SK하이닉스의 내년 사업 계획 수립에 부담 요인으로 작용할 전망이다."
+      ],
+      "category": "정책/무역",
+      "tags": [
+        "반도체 관세",
+        "AI 반도체",
+        "실적 전망",
+        "통상 리스크"
+      ],
+      "companies": [
+        "삼성전자",
+        "SK하이닉스"
+      ],
+      "event_type": "시장 전망·통계",
+      "confirmed": false,
+      "parties": [
+        "삼성전자",
+        "SK하이닉스"
+      ],
+      "importance": 2,
+      "importance_reason": "시장 전망·통계 2점, 관심 기업(SK하이닉스, 삼성전자) +1, 미확정 -1 → 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-28T20:31:20Z",
+      "updated_at": "2026-11-28T20:31:20Z",
+      "articles": [
+        {
+          "key": "bd9134ed282cd1be",
+          "title": "반도체 관세 리스크 재부상…삼성·SK 내년 셈법 '안갯속'",
+          "url": "https://www.yna.co.kr/view/AKR20261128000200003",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-28T20:31:20Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
     }
   ]
 }
