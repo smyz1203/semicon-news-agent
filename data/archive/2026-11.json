@@ -67328,6 +67328,56 @@
       ],
       "type_checked": true,
       "importance_raw": 2
+    },
+    {
+      "id": "c20261129-1749",
+      "headline": "SK하이닉스, 모노리식3D 특허 12건 전부 재심사 청구",
+      "summary": [
+        "SK하이닉스가 모노리식3D의 미국 특허 2건에 결정계 재심사를 추가 청구해 ITC 침해 주장 특허 12건 전부에 대응했다.",
+        "ITC는 첫 사건의 1차 결론을 2027년 4월 하순 발표하고 최종결론은 2027년 8월에 나올 예정이다.",
+        "수입금지 가능성이 걸린 분쟁이라 메모리·SSD 업계의 특허 리스크로 주목된다."
+      ],
+      "category": "정책/무역",
+      "tags": [
+        "특허침해",
+        "ITC",
+        "결정계 재심사",
+        "3D 낸드",
+        "HBM3",
+        "키오시아"
+      ],
+      "companies": [
+        "SK하이닉스",
+        "키오시아",
+        "모노리식3D",
+        "베인캐피털"
+      ],
+      "event_type": "소송·특허",
+      "confirmed": true,
+      "parties": [
+        "SK하이닉스",
+        "모노리식3D"
+      ],
+      "importance": 4,
+      "importance_reason": "소송·특허 3점, 관심 기업(SK하이닉스) +1 → 4점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-29T14:52:08Z",
+      "updated_at": "2026-11-29T14:52:08Z",
+      "articles": [
+        {
+          "key": "0cae3541f4d8d30b",
+          "title": "SK하이닉스, 모노리식3D 美ITC 쟁점특허 12건 모두 재심사 청구",
+          "url": "https://zdnet.co.kr/view/?no=20261129232733",
+          "source": "ZDNet Korea",
+          "lang": "ko",
+          "published_at": "2026-11-29T14:52:08Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 4
     }
   ]
 }

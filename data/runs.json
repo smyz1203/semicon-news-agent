@@ -1,34 +1,5 @@
 [
   {
-    "at": "2026-11-25T04:26:53Z",
-    "collected": 686,
-    "new": 45,
-    "relevant": 5,
-    "groups": 5,
-    "deferred": 0,
-    "irrelevant_by_ai": 0,
-    "new_issues": 5,
-    "summarized": 5,
-    "resummarized": 0,
-    "classified": 0,
-    "pending": 0,
-    "failed": 0,
-    "sources_ok": 18,
-    "sources_total": 18,
-    "ai_model": "claude/claude-haiku-5-5",
-    "ai_calls": 19,
-    "tokens": {
-      "calls": 19,
-      "input": 37109,
-      "output": 7375,
-      "cache_write": 13421,
-      "cache_read": 25822
-    },
-    "cost_usd": 0.0093,
-    "ai_stopped": null,
-    "alerts": []
-  },
-  {
     "at": "2026-11-25T06:12:59Z",
     "collected": 708,
     "new": 144,
@@ -3032,6 +3003,37 @@
     "at": "2026-12-29T11:05:39Z",
     "collected": 682,
     "new": 442,
+    "relevant": 0,
+    "groups": 119,
+    "deferred": 119,
+    "irrelevant_by_ai": 0,
+    "new_issues": 0,
+    "summarized": 0,
+    "resummarized": 0,
+    "classified": 0,
+    "pending": 0,
+    "failed": 0,
+    "sources_ok": 18,
+    "sources_total": 18,
+    "ai_model": "claude/claude-haiku-5-5",
+    "ai_calls": 0,
+    "tokens": {
+      "calls": 0,
+      "input": 0,
+      "output": 0,
+      "cache_write": 0,
+      "cache_read": 0
+    },
+    "cost_usd": 0.0,
+    "ai_stopped": "API 키 또는 모델 설정 문제 (AuthenticationError)",
+    "alerts": [
+      "AI 중단: API 키 또는 모델 설정 문제 (AuthenticationError)"
+    ]
+  },
+  {
+    "at": "2026-12-29T18:52:27Z",
+    "collected": 681,
+    "new": 143,
     "relevant": 0,
     "groups": 119,
     "deferred": 119,
