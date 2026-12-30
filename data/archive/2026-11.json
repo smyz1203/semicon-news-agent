@@ -69212,6 +69212,747 @@
       ],
       "type_checked": true,
       "importance_raw": 2
+    },
+    {
+      "id": "c20261130-1802",
+      "headline": "엔비디아, AI칩 위치 확인 의무화로 중국 우회 차단",
+      "summary": [
+        "엔비디아가 해외 판매 AI 반도체의 위치와 사용처 관리·감독을 강화하기로 했다.",
+        "기사에 제시된 세부 일정과 수치는 확인되지 않았으며 중국 기업의 제3국 경유 우회 구매를 막기 위한 조치로 풀이된다.",
+        "이는 미국 수출통제 실효성을 높이려는 움직임으로, AI 반도체 공급망 통제가 한층 강화되는 신호로 볼 수 있다."
+      ],
+      "category": "정책/무역",
+      "tags": [
+        "AI반도체",
+        "수출통제",
+        "위치확인",
+        "우회차단"
+      ],
+      "companies": [
+        "엔비디아"
+      ],
+      "event_type": "소송·특허",
+      "confirmed": true,
+      "parties": [
+        "엔비디아"
+      ],
+      "importance": 3,
+      "importance_reason": "소송·특허 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-30T14:19:38Z",
+      "updated_at": "2026-11-30T14:19:38Z",
+      "articles": [
+        {
+          "key": "a884418cfaa4e6f6",
+          "title": "엔비디아, 中 AI칩 우회로 차단…\"위치 확인 의무화\"",
+          "url": "https://www.inews24.com/view/2032154",
+          "source": "아이뉴스24",
+          "lang": "ko",
+          "published_at": "2026-11-30T14:19:38Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
+    },
+    {
+      "id": "c20261130-1766",
+      "headline": "공학한림원, 한국 메모리 골든타임 1~2년 경고",
+      "summary": [
+        "한국공학한림원 반도체특별위원회가 서울 양재 엘타워에서 '반도체 생존의 골든타임' 포럼을 열고 위기를 진단했다.",
+        "D램은 2028년, 낸드는 내년쯤 한국의 세계 1위 수성이 어려울 것이라는 전망과 HBM의 엔비디아 설계 주도 가능성이 제기됐다.",
+        "중국의 기술 격차 축소와 글로벌 공급망 경쟁으로 메모리 주도권 방어 전략 마련이 시급해졌다는 의미다."
+      ],
+      "category": "정책/무역",
+      "tags": [
+        "골든타임",
+        "메모리 경쟁",
+        "HBM",
+        "중국 추격",
+        "D램",
+        "낸드"
+      ],
+      "companies": [
+        "삼성전자",
+        "SK하이닉스",
+        "엔비디아"
+      ],
+      "event_type": "시장 전망·통계",
+      "confirmed": true,
+      "parties": [],
+      "importance": 3,
+      "importance_reason": "시장 전망·통계 2점, 매체 4곳 보도 +1 → 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-30T03:00:08Z",
+      "updated_at": "2026-11-30T10:32:57Z",
+      "articles": [
+        {
+          "key": "ee7cf551a1843a7f",
+          "title": "\"D램·HBM·낸드 수성 골든타임 1~2년…K-반도체 위기 경고\"",
+          "url": "https://www.yna.co.kr/view/AKR20261130086600017",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-30T03:00:08Z"
+        },
+        {
+          "key": "b886ef5d1f330112",
+          "title": "메모리 초호황 속 中 맹추격…\"낸드 1년·D램 2년이 골든타임\"[현장]",
+          "url": "https://www.inews24.com/view/2031957",
+          "source": "아이뉴스24",
+          "lang": "ko",
+          "published_at": "2026-11-30T08:03:10Z"
+        },
+        {
+          "key": "af61cdfd9351f382",
+          "title": "\"메모리 올인 韓반도체, 메모리도 위험하다\"",
+          "url": "https://www.thelec.kr/news/articleView.html?idxno=66092",
+          "source": "디일렉",
+          "lang": "ko",
+          "published_at": "2026-11-30T08:31:17Z"
+        },
+        {
+          "key": "dd3c645af08569ac",
+          "title": "[기획] 한림원 섬뜩한 경고 “K-칩 골든타임 2년”",
+          "url": "https://www.dt.co.kr/article/12098108",
+          "source": "디지털타임스",
+          "lang": "ko",
+          "published_at": "2026-11-30T10:32:57Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
+    },
+    {
+      "id": "c20261130-1799",
+      "headline": "11월 D램 상승세 지속, 낸드 가격은 2년 만에 하락 전환",
+      "summary": [
+        "11월 D램 가격은 AI 수요 확대로 상승을 이어가며 역대 최고치를 경신했다.",
+        "D램 상승 폭은 1.8%로 전월보다 둔화됐고, 낸드 범용제품 가격은 23개월 만에 떨어졌다.",
+        "고가 부담에 고객사가 대체 제품으로 옮겨 낸드 수요가 줄며 메모리 가격 흐름이 갈리고 있다."
+      ],
+      "category": "메모리",
+      "tags": [
+        "D램",
+        "낸드플래시",
+        "가격 동향",
+        "AI 수요"
+      ],
+      "companies": [],
+      "event_type": "가격 동향",
+      "confirmed": true,
+      "parties": [],
+      "importance": 3,
+      "importance_reason": "가격 동향 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-30T09:54:55Z",
+      "updated_at": "2026-11-30T10:26:16Z",
+      "articles": [
+        {
+          "key": "f7f99621049fce65",
+          "title": "낸드값 2년 만에 떨어졌다…D램도 상승폭 둔화",
+          "url": "https://www.dt.co.kr/article/12098098",
+          "source": "디지털타임스",
+          "lang": "ko",
+          "published_at": "2026-11-30T09:54:55Z"
+        },
+        {
+          "key": "468161f4dfa15ff9",
+          "title": "11월 D램 가격 1.8% 상승…낸드는 23개월 만에 하락 전환",
+          "url": "https://www.yna.co.kr/view/AKR20261130168000003",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-30T10:26:16Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
+    },
+    {
+      "id": "c20261130-1801",
+      "headline": "SK하이닉스, 미국 오하이오 D램 공장 연말 착공 검토",
+      "summary": [
+        "SK하이닉스가 미국 오하이오주 D램 팹의 연말 착공을 검토하는 것으로 전해졌다.",
+        "기사에는 구체적인 투자 규모나 세부 일정이 나와 있지 않으며, 본문도 현장 사진 캡션뿐이다.",
+        "미국 내 메모리 생산 거점 확보 움직임으로, 공급망 다변화 측면에서 의미가 있다."
+      ],
+      "category": "메모리",
+      "tags": [
+        "D램",
+        "오하이오 팹",
+        "미국 생산기지",
+        "공장 투자"
+      ],
+      "companies": [
+        "SK하이닉스",
+        "인텔"
+      ],
+      "event_type": "설비 투자",
+      "confirmed": false,
+      "parties": [
+        "SK하이닉스"
+      ],
+      "importance": 3,
+      "importance_reason": "설비 투자 3점, 관심 기업(SK하이닉스) +1, 미확정 -1 → 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-30T10:19:28Z",
+      "updated_at": "2026-11-30T10:19:28Z",
+      "articles": [
+        {
+          "key": "ed599c8ce37be645",
+          "title": "SK Hynix eyes year-end start for Ohio DRAM fab",
+          "url": "https://www.digitimes.com/news/a20261130VL221/sk-hynix-dram-fab-usa-manufacturing.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-30T10:19:28Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
+    },
+    {
+      "id": "c20261130-1800",
+      "headline": "엣지 AI 칩 출하 급증, 액션테크놀로지지 부상",
+      "summary": [
+        "IDC 보고서에 따르면 2026년 1분기 엣지 AI 칩 출하량이 전년 대비 110% 급증했다.",
+        "기사는 액션테크놀로지의 CIM 칩이 수백만 개 출하되며 경쟁사를 앞질렀다고 전한다.",
+        "AI 추론이 클라우드에서 엣지로 옮겨가면서 관련 칩 수요가 빠르게 커지는 흐름이다."
+      ],
+      "category": "AI반도체",
+      "tags": [
+        "엣지 AI",
+        "CIM",
+        "AI 추론",
+        "출하량"
+      ],
+      "companies": [
+        "액션테크놀로지"
+      ],
+      "event_type": "시장 전망·통계",
+      "confirmed": true,
+      "parties": [
+        "액션테크놀로지"
+      ],
+      "importance": 2,
+      "importance_reason": "시장 전망·통계 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-30T10:06:06Z",
+      "updated_at": "2026-11-30T10:06:06Z",
+      "articles": [
+        {
+          "key": "4379c584751637a6",
+          "title": "CIM Chips Hit Millions Shipped: Actions Technology Overtakes Rivals in Edge AI",
+          "url": "https://www.eetimes.com/cim-chips-hit-millions-shipped-actions-technology-overtakes-rivals-in-edge-ai/",
+          "source": "EE Times",
+          "lang": "en",
+          "published_at": "2026-11-30T10:06:06Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261130-1798",
+      "headline": "전영현 삼성전자 부회장, 초기업노조와 소통 나서",
+      "summary": [
+        "전영현 삼성전자 DS부문장이 초기업노조 집행부와 만나 반도체 사업 현황과 노사관계 의견을 나눴다.",
+        "기사에는 봉사 활동 일정과 구체적 대화 내용이 일부만 확인되며, 세부 수치는 제시되지 않았다.",
+        "노조와 경영진의 소통 행보로, 노사관계 안정 신호로 해석될 여지가 있다."
+      ],
+      "category": "실적/투자/시장",
+      "tags": [
+        "노사관계",
+        "DS부문",
+        "초기업노조",
+        "반도체 사업"
+      ],
+      "companies": [
+        "삼성전자"
+      ],
+      "event_type": "경영진 교체",
+      "confirmed": true,
+      "parties": [
+        "삼성전자",
+        "초기업노조"
+      ],
+      "importance": 4,
+      "importance_reason": "경영진 교체 3점, 관심 기업(삼성전자) +1 → 4점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-30T09:04:20Z",
+      "updated_at": "2026-11-30T09:04:20Z",
+      "articles": [
+        {
+          "key": "dae9cb078c6ad92a",
+          "title": "삼성전자 전영현, 초기업노조와 봉사…\"DS부문 경영 순조로워\"",
+          "url": "https://www.inews24.com/view/2032108",
+          "source": "아이뉴스24",
+          "lang": "ko",
+          "published_at": "2026-11-30T09:04:20Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 4
+    },
+    {
+      "id": "c20261130-1787",
+      "headline": "디스플레이협회, 올해 1314명 인재 양성해 목표 초과",
+      "summary": [
+        "한국디스플레이산업협회가 2026년 디스플레이 혁신인재양성 전략회의를 열고 올해 인력양성 성과를 공유했다.",
+        "디스플레이 아카데미는 올해 11월까지 예비취업자 465명과 재직자 849명, 총 1314명을 교육해 목표 800명의 164%를 달성했다.",
+        "디스플레이 업계의 현장 인력 수요에 맞춘 교육 체계가 2년 연속 목표를 넘기며 산업 인재 기반을 넓히고 있다."
+      ],
+      "category": "정책/무역",
+      "tags": [
+        "디스플레이 인재양성",
+        "디스플레이 아카데미",
+        "현장인력",
+        "산학협력"
+      ],
+      "companies": [
+        "한국디스플레이산업협회",
+        "삼성디스플레이",
+        "LG디스플레이",
+        "동진쎄미켐",
+        "AP시스템",
+        "뉴파워프라즈마"
+      ],
+      "event_type": "채용·인력",
+      "confirmed": true,
+      "parties": [
+        "한국디스플레이산업협회"
+      ],
+      "importance": 2,
+      "importance_reason": "채용·인력 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-30T07:28:13Z",
+      "updated_at": "2026-11-30T08:59:35Z",
+      "articles": [
+        {
+          "key": "0fb43de449535c4a",
+          "title": "디스플레이협회, 석·박사부터 현장인력까지 인재양성 확대",
+          "url": "https://www.thelec.kr/news/articleView.html?idxno=66088",
+          "source": "디일렉",
+          "lang": "ko",
+          "published_at": "2026-11-30T07:28:13Z"
+        },
+        {
+          "key": "4e41c898403482b3",
+          "title": "디스플레이산업협회, 올해 1314명 양성…2년 연속 목표 초과 달성",
+          "url": "https://www.inews24.com/view/2032007",
+          "source": "아이뉴스24",
+          "lang": "ko",
+          "published_at": "2026-11-30T08:59:35Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261130-1777",
+      "headline": "AI반도체 팹리스 협회, 시높시스와 설계 인재 양성 MOU",
+      "summary": [
+        "한국AI반도체팹리스산업협회와 시높시스코리아가 AI 반도체 전문인력 양성 업무협약을 체결했다.",
+        "양측은 AI 반도체 설계 교육과 기술 콘텐츠를 공동 개발하고 재직자·연구자·학생 대상 훈련을 운영한다.",
+        "국내 팹리스 기업의 설계 경쟁력을 높이고 인재 기반을 넓히는 계기가 될 전망이다."
+      ],
+      "category": "AI반도체",
+      "tags": [
+        "AI반도체",
+        "팹리스",
+        "설계 인재 양성",
+        "MOU",
+        "반도체 설계"
+      ],
+      "companies": [
+        "시높시스",
+        "한국AI반도체팹리스산업협회"
+      ],
+      "event_type": "채용·인력",
+      "confirmed": true,
+      "parties": [
+        "한국AI반도체팹리스산업협회",
+        "시높시스코리아"
+      ],
+      "importance": 2,
+      "importance_reason": "채용·인력 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-30T05:47:21Z",
+      "updated_at": "2026-11-30T08:59:18Z",
+      "articles": [
+        {
+          "key": "9a6a9b2120313e77",
+          "title": "시높시스, AI반도체팹리스협회와 설계 인재 양성 협력",
+          "url": "https://www.thelec.kr/news/articleView.html?idxno=66052",
+          "source": "디일렉",
+          "lang": "ko",
+          "published_at": "2026-11-30T05:47:21Z"
+        },
+        {
+          "key": "ea579ae2d1c4cd3f",
+          "title": "한국AI반도체팹리스산업협회·시높시스, 반도체 설계 전문인력 양성 협력",
+          "url": "https://www.inews24.com/view/2032102",
+          "source": "아이뉴스24",
+          "lang": "ko",
+          "published_at": "2026-11-30T08:59:18Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261130-1797",
+      "headline": "전남광주 4개 대학·교육청, 반도체 실습센터 구축",
+      "summary": [
+        "전남광주통합특별시교육청과 지역 4개 대학이 반도체 인재 양성 거점 구축에 협력하기로 했다.",
+        "기사에는 센터 규모, 운영 일정, 투자 금액 등 구체적 내용이 제시되지 않았다.",
+        "지역 차원에서 반도체 실무 인재를 키우려는 움직임으로, 지방 반도체 인력 기반 확충에 의미가 있다."
+      ],
+      "category": "메모리",
+      "tags": [
+        "반도체 인재 양성",
+        "공동실습센터",
+        "지역 인력"
+      ],
+      "companies": [],
+      "event_type": "채용·인력",
+      "confirmed": true,
+      "parties": [
+        "전남광주통합특별시교육청"
+      ],
+      "importance": 2,
+      "importance_reason": "채용·인력 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-30T08:55:52Z",
+      "updated_at": "2026-11-30T08:55:52Z",
+      "articles": [
+        {
+          "key": "e9b8d6927cbf96f0",
+          "title": "전남광주교육청, 4개 대학과 '반도체 공동실습센터' 구축",
+          "url": "https://www.yna.co.kr/view/AKR20261130158800054",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-30T08:55:52Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261130-1796",
+      "headline": "엔비디아, 자동차 AI 확대 및 산업 간 기술 공유 가속",
+      "summary": [
+        "엔비디아가 자동차 AI 사업을 강화하며 산업 간 기술 공유와 상용화를 중시하는 흐름이 나타났다.",
+        "기사 본문이 제목과 이미지 크레딧만 있어 구체적 수치나 일정, 계약 내용은 확인되지 않는다.",
+        "자동차 AI 시장에서 엔비디아의 영향력이 넓어지고 있다는 방향성을 보여주는 소식이다."
+      ],
+      "category": "AI반도체",
+      "tags": [
+        "자동차 AI",
+        "엔비디아",
+        "상용화",
+        "기술 공유"
+      ],
+      "companies": [
+        "엔비디아"
+      ],
+      "event_type": "업계 일반",
+      "confirmed": false,
+      "parties": [
+        "엔비디아"
+      ],
+      "importance": 1,
+      "importance_reason": "업계 일반 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-30T08:45:51Z",
+      "updated_at": "2026-11-30T08:45:51Z",
+      "articles": [
+        {
+          "key": "b49a1a64075fada7",
+          "title": "DIGITIMES Insight: Nvidia deepens automotive AI push as cross-industry tech sharing and commercialization take center stage",
+          "url": "https://www.digitimes.com/news/a20261130PD222/nvidia-automotive-autonomous-driving-data-center-training-digitimes.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-30T08:45:51Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261130-1795",
+      "headline": "삼성전자, 테일러 2공장 건설 착수 보도",
+      "summary": [
+        "삼성전자가 텍사스 테일러 캠퍼스에서 두 번째 반도체 공장 건설을 시작했다는 보도가 나왔다.",
+        "기사에는 공장 규모, 투자액, 가동 일정 등 구체적 수치가 제시되지 않았다.",
+        "미국 현지 생산 기반 확대로 해외 생산 거점 전략이 강화된다는 점에서 의미가 있다."
+      ],
+      "category": "장비/소재/부품",
+      "tags": [
+        "테일러 팹",
+        "텍사스 공장",
+        "파운드리",
+        "미국 생산"
+      ],
+      "companies": [
+        "삼성전자"
+      ],
+      "event_type": "설비 투자",
+      "confirmed": false,
+      "parties": [
+        "삼성전자"
+      ],
+      "importance": 3,
+      "importance_reason": "설비 투자 3점, 관심 기업(삼성전자) +1, 미확정 -1 → 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-30T08:37:22Z",
+      "updated_at": "2026-11-30T08:37:22Z",
+      "articles": [
+        {
+          "key": "7428f1432f1b7aef",
+          "title": "Samsung reportedly starts building second Texas chip fab",
+          "url": "https://www.digitimes.com/news/a20261130VL213/samsung-texas-fab-investment-production.html",
+          "source": "DigiTimes Asia",
+          "lang": "en",
+          "published_at": "2026-11-30T08:37:22Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
+    },
+    {
+      "id": "c20261130-1788",
+      "headline": "영우디에스피, 삼성디스플레이에 43억원 장비 공급",
+      "summary": [
+        "영우디에스피가 삼성디스플레이 베트남 법인과 디스플레이 장비 공급계약을 체결했다고 30일 공시했다.",
+        "계약금액은 43억6639만원으로 지난해 연결 매출액 805억원의 5.42%에 해당한다.",
+        "대형 고객사 수주로 OLED 검사장비 공급 실적이 이어지며 장비 업계의 수주 흐름에 의미가 있다."
+      ],
+      "category": "장비/소재/부품",
+      "tags": [
+        "디스플레이 검사장비",
+        "OLED",
+        "장비 공급계약",
+        "공시"
+      ],
+      "companies": [
+        "영우디에스피",
+        "삼성디스플레이"
+      ],
+      "event_type": "수주·공급",
+      "confirmed": true,
+      "parties": [
+        "영우디에스피",
+        "삼성디스플레이"
+      ],
+      "importance": 4,
+      "importance_reason": "수주·공급 3점, 관심 기업(삼성디스플레이) +1 → 4점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-30T07:28:26Z",
+      "updated_at": "2026-11-30T08:04:42Z",
+      "articles": [
+        {
+          "key": "4c24d37b93bcfa31",
+          "title": "영우디에스피, 삼성디스플레이와 44억원 장비 공급계약",
+          "url": "https://www.thelec.kr/news/articleView.html?idxno=66086",
+          "source": "디일렉",
+          "lang": "ko",
+          "published_at": "2026-11-30T07:28:26Z"
+        },
+        {
+          "key": "25045caef7281d84",
+          "title": "영우디에스피, 삼성디스플레이에 44억원 규모 장비 공급",
+          "url": "https://www.inews24.com/view/2032068",
+          "source": "아이뉴스24",
+          "lang": "ko",
+          "published_at": "2026-11-30T08:04:42Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 4
+    },
+    {
+      "id": "c20261130-1794",
+      "headline": "엔비디아 6대 고객사, 자체 AI칩 개발로 의존도 도전",
+      "summary": [
+        "엔비디아 매출의 약 60% 이상이 6대 고객사에 의존하며, 이들이 자체 AI 칩 개발에 나서고 있다.",
+        "구글·아마존은 이미 자체 실리콘을 상당수 보유했고, OpenAI는 Jalapeño 칩을 발표했으며 Anthropic도 설계팀을 꾸리고 있다.",
+        "고객사의 자체 칩 개발은 엔비디아의 시장 지배력을 약화시킬 수 있어 젠슨 황의 대응 전략이 주목된다."
+      ],
+      "category": "AI반도체",
+      "tags": [
+        "AI칩",
+        "자체 설계",
+        "엔비디아 의존도",
+        "Jalapeño",
+        "하이퍼스케일러"
+      ],
+      "companies": [
+        "엔비디아",
+        "아마존",
+        "구글",
+        "메타",
+        "마이크로소프트",
+        "OpenAI",
+        "Anthropic",
+        "AMD"
+      ],
+      "event_type": "수주·공급",
+      "confirmed": false,
+      "parties": [
+        "엔비디아",
+        "아마존",
+        "구글",
+        "메타",
+        "마이크로소프트",
+        "OpenAI",
+        "Anthropic"
+      ],
+      "importance": 2,
+      "importance_reason": "수주·공급 3점, 미확정 -1 → 2점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-30T08:01:48Z",
+      "updated_at": "2026-11-30T08:01:48Z",
+      "articles": [
+        {
+          "key": "19d63b24de40fbcb",
+          "title": "Strategic Challenges And Options For Nvidia",
+          "url": "https://semiengineering.com/strategic-challenges-and-options-for-nvidia/",
+          "source": "Semiconductor Engineering",
+          "lang": "en",
+          "published_at": "2026-11-30T08:01:48Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 2
+    },
+    {
+      "id": "c20261130-1793",
+      "headline": "RISC-V 커스터마이징과 표준화의 균형 논의",
+      "summary": [
+        "업계 전문가들이 RISC-V 맞춤형 AI 명령어와 생태계 표준화의 균형을 논의했다.",
+        "컴파일러 유연성, 표준 인터페이스, 시스템 수준 검증이 AI 가속의 핵심 과제로 꼽혔다.",
+        "맞춤형 명령어는 차별화를 주지만 벤더 종속과 생태계 파편화 위험을 함께 키운다."
+      ],
+      "category": "AI반도체",
+      "tags": [
+        "RISC-V",
+        "AI 가속기",
+        "컴파일러",
+        "하드웨어-소프트웨어 공동설계",
+        "설계 검증"
+      ],
+      "companies": [
+        "Quadric",
+        "Siemens EDA",
+        "SignatureIP",
+        "Breker"
+      ],
+      "event_type": "업계 일반",
+      "confirmed": false,
+      "parties": [],
+      "importance": 1,
+      "importance_reason": "업계 일반 2점, 미확정 -1 → 1점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "en",
+      "first_seen": "2026-11-30T08:01:28Z",
+      "updated_at": "2026-11-30T08:01:28Z",
+      "articles": [
+        {
+          "key": "4502b07383d828f1",
+          "title": "Balancing Customization And Standardization In RISC-V Designs",
+          "url": "https://semiengineering.com/balancing-customization-and-standardization-in-risc-v-designs/",
+          "source": "Semiconductor Engineering",
+          "lang": "en",
+          "published_at": "2026-11-30T08:01:28Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 1
+    },
+    {
+      "id": "c20261130-1792",
+      "headline": "삼성 자회사 반도체 기술유출 가담 혐의 로펌 대표 영장 청구",
+      "summary": [
+        "삼성전자 직원들이 자회사 세메스의 반도체 기술을 빼돌린 데 가담한 혐의로 대형 로펌 대표변호사가 구속 기로에 놓였다.",
+        "기사 요약문만 확인되어 영장 청구의 구체적 혐의 내용과 규모, 법원 판단 시점은 아직 알려지지 않았다.",
+        "기술 유출 사건이 법조계로 번지면서 국내 반도체 기술 보호 관리와 사법 대응 방향에 관심이 쏠릴 전망이다."
+      ],
+      "category": "정책/무역",
+      "tags": [
+        "기술유출",
+        "영장",
+        "세메스",
+        "산업기술 보호"
+      ],
+      "companies": [
+        "삼성전자",
+        "세메스"
+      ],
+      "event_type": "소송·특허",
+      "confirmed": false,
+      "parties": [
+        "삼성전자",
+        "세메스"
+      ],
+      "importance": 3,
+      "importance_reason": "소송·특허 3점, 관심 기업(삼성전자) +1, 미확정 -1 → 3점",
+      "status": "summarized",
+      "needs_summary": false,
+      "attempts": 0,
+      "region": "ko",
+      "first_seen": "2026-11-30T07:58:12Z",
+      "updated_at": "2026-11-30T07:58:12Z",
+      "articles": [
+        {
+          "key": "d63316ec703e4110",
+          "title": "'삼성 자회사 반도체 기술유출 가담' 혐의 로펌 대표변호사 영장",
+          "url": "https://www.yna.co.kr/view/AKR20261130146100004",
+          "source": "연합뉴스",
+          "lang": "ko",
+          "published_at": "2026-11-30T07:58:12Z"
+        }
+      ],
+      "type_checked": true,
+      "importance_raw": 3
     }
   ]
 }
