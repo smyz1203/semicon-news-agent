@@ -1,20 +1,7 @@
 {
   "version": 1,
-  "last_success_at": "2027-01-01T17:28:46Z",
+  "last_success_at": "2027-01-01T23:43:33Z",
   "seen": {
-    "c5c758cc9f6dbb5d": "2026-12-18T18:08:55Z",
-    "2eef07763c0e35fd": "2026-12-18T18:08:55Z",
-    "f5eae287df7be510": "2026-12-18T18:08:55Z",
-    "466930c568174089": "2026-12-18T18:08:55Z",
-    "3b44377b527b16eb": "2026-12-18T22:02:12Z",
-    "945ec646c0c8cfcd": "2026-12-18T22:02:12Z",
-    "81f1e64f667a9a02": "2026-12-18T22:02:12Z",
-    "0e29c3a2bf29a817": "2026-12-18T22:02:12Z",
-    "badb7d8799330685": "2026-12-18T22:02:12Z",
-    "dd1d121b5d1e787e": "2026-12-18T22:02:12Z",
-    "ddd482053f0f7f77": "2026-12-18T22:02:12Z",
-    "d486e67e2a90f4fb": "2026-12-18T22:02:12Z",
-    "b0c541bffbe58f85": "2026-12-18T22:02:12Z",
     "45f997d45afb57c6": "2026-12-19T01:20:58Z",
     "f43b48c9763fe674": "2026-12-19T01:20:58Z",
     "046878490890b56f": "2026-12-19T01:20:58Z",
@@ -5068,7 +5055,29 @@
     "5571be2cfd4f6764": "2027-01-01T17:28:46Z",
     "705ac7c230ae5961": "2027-01-01T17:28:46Z",
     "6dff39b1c1beb6d5": "2027-01-01T17:28:46Z",
-    "4a2d0c8decf8de8a": "2027-01-01T17:28:46Z"
+    "4a2d0c8decf8de8a": "2027-01-01T17:28:46Z",
+    "1c3e8bdb5524dde8": "2027-01-01T23:43:33Z",
+    "1cd9da0054a0f257": "2027-01-01T23:43:33Z",
+    "7a4984e66d25566c": "2027-01-01T23:43:33Z",
+    "f5da63823250ca17": "2027-01-01T23:43:33Z",
+    "c9f476606efb5654": "2027-01-01T23:43:33Z",
+    "41694e397e0badc5": "2027-01-01T23:43:33Z",
+    "3cc46fa1d59fc51d": "2027-01-01T23:43:33Z",
+    "188c95722810214a": "2027-01-01T23:43:33Z",
+    "925c9b22e6b9b856": "2027-01-01T23:43:33Z",
+    "e8b6d5157cfc3b0b": "2027-01-01T23:43:33Z",
+    "3d03a32e5bbddbec": "2027-01-01T23:43:33Z",
+    "da12188489615cb4": "2027-01-01T23:43:33Z",
+    "a770388f2af04fdd": "2027-01-01T23:43:33Z",
+    "395d5d4b9ebebf82": "2027-01-01T23:43:33Z",
+    "441971d5e1c64bb6": "2027-01-01T23:43:33Z",
+    "1f83d05f5f661b9f": "2027-01-01T23:43:33Z",
+    "a7a6920f2accbb36": "2027-01-01T23:43:33Z",
+    "d03270c25bece766": "2027-01-01T23:43:33Z",
+    "0bd84c07cc8d87e2": "2027-01-01T23:43:33Z",
+    "c457095b0233c3bb": "2027-01-01T23:43:33Z",
+    "c089b6eae5cc45b8": "2027-01-01T23:43:33Z",
+    "628d830c3410584f": "2027-01-01T23:43:33Z"
   },
   "sources": {
     "thelec-semi": {
@@ -5091,68 +5100,68 @@
     },
     "etnews": {
       "fail_streak": 0,
-      "last_checked_at": "2027-01-01T17:28:46Z",
-      "last_ok_at": "2027-01-01T17:28:46Z",
-      "last_new_at": "2027-01-01T17:28:46Z"
+      "last_checked_at": "2027-01-01T23:43:33Z",
+      "last_ok_at": "2027-01-01T23:43:33Z",
+      "last_new_at": "2027-01-01T23:43:33Z"
     },
     "kipost": {
       "fail_streak": 0,
-      "last_checked_at": "2027-01-01T17:28:46Z",
-      "last_ok_at": "2027-01-01T17:28:46Z",
-      "last_new_at": "2027-01-01T17:28:46Z"
+      "last_checked_at": "2027-01-01T23:43:33Z",
+      "last_ok_at": "2027-01-01T23:43:33Z",
+      "last_new_at": "2027-01-01T23:43:33Z"
     },
     "dt-ict": {
       "fail_streak": 0,
-      "last_checked_at": "2027-01-01T17:28:46Z",
-      "last_ok_at": "2027-01-01T17:28:46Z",
+      "last_checked_at": "2027-01-01T23:43:33Z",
+      "last_ok_at": "2027-01-01T23:43:33Z",
       "last_new_at": "2027-01-01T08:25:38Z"
     },
     "dt-industry": {
       "fail_streak": 0,
-      "last_checked_at": "2027-01-01T17:28:46Z",
-      "last_ok_at": "2027-01-01T17:28:46Z",
-      "last_new_at": "2027-01-01T17:28:46Z"
+      "last_checked_at": "2027-01-01T23:43:33Z",
+      "last_ok_at": "2027-01-01T23:43:33Z",
+      "last_new_at": "2027-01-01T23:43:33Z"
     },
     "yna-industry": {
       "fail_streak": 0,
-      "last_checked_at": "2027-01-01T17:28:46Z",
-      "last_ok_at": "2027-01-01T17:28:46Z",
-      "last_new_at": "2027-01-01T17:28:46Z"
+      "last_checked_at": "2027-01-01T23:43:33Z",
+      "last_ok_at": "2027-01-01T23:43:33Z",
+      "last_new_at": "2027-01-01T23:43:33Z"
     },
     "zdnet-kr": {
       "fail_streak": 0,
-      "last_checked_at": "2027-01-01T17:28:46Z",
-      "last_ok_at": "2027-01-01T17:28:46Z",
-      "last_new_at": "2027-01-01T17:28:46Z"
+      "last_checked_at": "2027-01-01T23:43:33Z",
+      "last_ok_at": "2027-01-01T23:43:33Z",
+      "last_new_at": "2027-01-01T23:43:33Z"
     },
     "semieng": {
       "fail_streak": 0,
-      "last_checked_at": "2027-01-01T17:28:46Z",
-      "last_ok_at": "2027-01-01T17:28:46Z",
-      "last_new_at": "2027-01-01T17:28:46Z"
+      "last_checked_at": "2027-01-01T23:43:33Z",
+      "last_ok_at": "2027-01-01T23:43:33Z",
+      "last_new_at": "2027-01-01T23:43:33Z"
     },
     "toms-semi": {
       "fail_streak": 0,
-      "last_checked_at": "2027-01-01T17:28:46Z",
-      "last_ok_at": "2027-01-01T17:28:46Z",
-      "last_new_at": "2027-01-01T17:28:46Z"
+      "last_checked_at": "2027-01-01T23:43:33Z",
+      "last_ok_at": "2027-01-01T23:43:33Z",
+      "last_new_at": "2027-01-01T23:43:33Z"
     },
     "oled-info": {
       "fail_streak": 0,
-      "last_checked_at": "2027-01-01T17:28:46Z",
-      "last_ok_at": "2027-01-01T17:28:46Z",
-      "last_new_at": "2027-01-01T17:28:46Z"
+      "last_checked_at": "2027-01-01T23:43:33Z",
+      "last_ok_at": "2027-01-01T23:43:33Z",
+      "last_new_at": "2027-01-01T23:43:33Z"
     },
     "trendforce-semi": {
       "fail_streak": 0,
-      "last_checked_at": "2027-01-01T17:28:46Z",
-      "last_ok_at": "2027-01-01T17:28:46Z",
-      "last_new_at": "2027-01-01T17:28:46Z"
+      "last_checked_at": "2027-01-01T23:43:33Z",
+      "last_ok_at": "2027-01-01T23:43:33Z",
+      "last_new_at": "2027-01-01T23:43:33Z"
     },
     "trendforce-display": {
       "fail_streak": 0,
-      "last_checked_at": "2027-01-01T17:28:46Z",
-      "last_ok_at": "2027-01-01T17:28:46Z",
+      "last_checked_at": "2027-01-01T23:43:33Z",
+      "last_ok_at": "2027-01-01T23:43:33Z",
       "last_new_at": "2026-11-18T08:29:03Z"
     },
     "thelec-en": {
@@ -5163,44 +5172,44 @@
     },
     "eetimes": {
       "fail_streak": 0,
-      "last_checked_at": "2027-01-01T17:28:46Z",
-      "last_ok_at": "2027-01-01T17:28:46Z",
-      "last_new_at": "2027-01-01T17:28:46Z"
+      "last_checked_at": "2027-01-01T23:43:33Z",
+      "last_ok_at": "2027-01-01T23:43:33Z",
+      "last_new_at": "2027-01-01T23:43:33Z"
     },
     "digitimes": {
       "fail_streak": 0,
-      "last_checked_at": "2027-01-01T17:28:46Z",
-      "last_ok_at": "2027-01-01T17:28:46Z",
-      "last_new_at": "2027-01-01T17:28:46Z"
+      "last_checked_at": "2027-01-01T23:43:33Z",
+      "last_ok_at": "2027-01-01T23:43:33Z",
+      "last_new_at": "2027-01-01T23:43:33Z"
     },
     "koreaherald": {
       "fail_streak": 0,
-      "last_checked_at": "2027-01-01T17:28:46Z",
-      "last_ok_at": "2027-01-01T17:28:46Z",
-      "last_new_at": "2027-01-01T17:28:46Z"
+      "last_checked_at": "2027-01-01T23:43:33Z",
+      "last_ok_at": "2027-01-01T23:43:33Z",
+      "last_new_at": "2027-01-01T23:43:33Z"
     },
     "thelec": {
       "fail_streak": 0,
-      "last_checked_at": "2027-01-01T17:28:46Z",
-      "last_ok_at": "2027-01-01T17:28:46Z",
-      "last_new_at": "2027-01-01T17:28:46Z"
+      "last_checked_at": "2027-01-01T23:43:33Z",
+      "last_ok_at": "2027-01-01T23:43:33Z",
+      "last_new_at": "2027-01-01T23:43:33Z"
     },
     "inews24-it": {
       "fail_streak": 0,
-      "last_checked_at": "2027-01-01T17:28:46Z",
-      "last_ok_at": "2027-01-01T17:28:46Z",
-      "last_new_at": "2027-01-01T17:28:46Z"
+      "last_checked_at": "2027-01-01T23:43:33Z",
+      "last_ok_at": "2027-01-01T23:43:33Z",
+      "last_new_at": "2027-01-01T23:43:33Z"
     },
     "epnc": {
       "fail_streak": 0,
-      "last_checked_at": "2027-01-01T17:28:46Z",
-      "last_ok_at": "2027-01-01T17:28:46Z",
-      "last_new_at": "2027-01-01T17:28:46Z"
+      "last_checked_at": "2027-01-01T23:43:33Z",
+      "last_ok_at": "2027-01-01T23:43:33Z",
+      "last_new_at": "2027-01-01T23:43:33Z"
     },
     "semidigest": {
       "fail_streak": 0,
-      "last_checked_at": "2027-01-01T17:28:46Z",
-      "last_ok_at": "2027-01-01T17:28:46Z",
+      "last_checked_at": "2027-01-01T23:43:33Z",
+      "last_ok_at": "2027-01-01T23:43:33Z",
       "last_new_at": "2026-12-25T19:52:37Z"
     }
   },
