@@ -1,34 +1,5 @@
 [
   {
-    "at": "2026-11-27T15:09:20Z",
-    "collected": 652,
-    "new": 215,
-    "relevant": 33,
-    "groups": 33,
-    "deferred": 0,
-    "irrelevant_by_ai": 6,
-    "new_issues": 20,
-    "summarized": 24,
-    "resummarized": 4,
-    "classified": 0,
-    "pending": 0,
-    "failed": 0,
-    "sources_ok": 18,
-    "sources_total": 18,
-    "ai_model": "claude/claude-haiku-5-5",
-    "ai_calls": 69,
-    "tokens": {
-      "calls": 69,
-      "input": 125373,
-      "output": 30624,
-      "cache_write": 10647,
-      "cache_read": 141255
-    },
-    "cost_usd": 0.0306,
-    "ai_stopped": null,
-    "alerts": []
-  },
-  {
     "at": "2026-11-27T23:29:03Z",
     "collected": 593,
     "new": 25,
@@ -3055,6 +3026,37 @@
     "relevant": 0,
     "groups": 75,
     "deferred": 75,
+    "irrelevant_by_ai": 0,
+    "new_issues": 0,
+    "summarized": 0,
+    "resummarized": 0,
+    "classified": 0,
+    "pending": 0,
+    "failed": 0,
+    "sources_ok": 18,
+    "sources_total": 18,
+    "ai_model": "claude/claude-haiku-5-5",
+    "ai_calls": 0,
+    "tokens": {
+      "calls": 0,
+      "input": 0,
+      "output": 0,
+      "cache_write": 0,
+      "cache_read": 0
+    },
+    "cost_usd": 0.0,
+    "ai_stopped": "API 키 또는 모델 설정 문제 (AuthenticationError)",
+    "alerts": [
+      "AI 중단: API 키 또는 모델 설정 문제 (AuthenticationError)"
+    ]
+  },
+  {
+    "at": "2027-01-01T17:28:46Z",
+    "collected": 334,
+    "new": 87,
+    "relevant": 0,
+    "groups": 66,
+    "deferred": 66,
     "irrelevant_by_ai": 0,
     "new_issues": 0,
     "summarized": 0,
